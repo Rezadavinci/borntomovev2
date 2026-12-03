@@ -1,0 +1,2291 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Born to Move – Unleash Your Full Potential | Sepatu & Perlengkapan Olahraga</title>
+  <meta name="description" content="Toko resmi Born to Move. Sepatu lari, training, trail, dan perlengkapan olahraga berteknologi tinggi dengan harga terjangkau. Belanja langsung online di website resmi.">
+  
+  <!-- Google Fonts: Inter, Bebas Neue & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN with Custom Configurations -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            btm: {
+              navy: '#0b132b',
+              dark: '#070b19',
+              blue: '#1c2541',
+              orange: '#ff5400',
+              orangeHover: '#e04a00',
+              teal: '#00f5d4',
+              gray: '#f4f6fb',
+              muted: '#64748b'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Bebas Neue', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    /* Custom Scrollbar & Utility */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    .badge-glow {
+      box-shadow: 0 0 15px rgba(255, 84, 0, 0.4);
+    }
+    .hero-glow {
+      background: radial-gradient(circle at 60% 40%, rgba(255, 84, 0, 0.18) 0%, rgba(11, 19, 43, 0) 70%);
+    }
+
+    /* Editorial Highlight Showcase Animations */
+    @keyframes highlightMarquee {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+    @keyframes floatWaveUp {
+      0%, 100% {
+        transform: translateY(-16px);
+      }
+      50% {
+        transform: translateY(10px);
+      }
+    }
+    @keyframes floatWaveDown {
+      0%, 100% {
+        transform: translateY(16px);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+    @keyframes kenBurnsSlow {
+      0%, 100% {
+        transform: scale(1.02) translate3d(0, 0, 0);
+      }
+      50% {
+        transform: scale(1.1) translate3d(-1.5%, -1.5%, 0);
+      }
+    }
+    @keyframes sheenSweep {
+      0% {
+        transform: translateX(-140%) skewX(-20deg);
+      }
+      45%, 100% {
+        transform: translateX(240%) skewX(-20deg);
+      }
+    }
+
+    .highlight-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: highlightMarquee 38s linear infinite;
+      will-change: transform;
+    }
+    .highlight-marquee-wrapper:hover .highlight-marquee-track,
+    .highlight-marquee-track.is-paused {
+      animation-play-state: paused;
+    }
+    .editorial-float-odd {
+      animation: floatWaveUp 5.6s ease-in-out infinite;
+    }
+    .editorial-float-even {
+      animation: floatWaveDown 5.6s ease-in-out infinite;
+    }
+    .editorial-card:hover {
+      animation-play-state: paused;
+      z-index: 20;
+    }
+    .editorial-img-motion {
+      animation: kenBurnsSlow 11s ease-in-out infinite;
+    }
+    .editorial-card:hover .editorial-img-motion {
+      animation-play-state: paused;
+      transform: scale(1.1);
+    }
+    .editorial-sheen {
+      animation: sheenSweep 6.5s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-btm-orange selection:text-white">
+
+  <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+  <div class="bg-btm-dark text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-3">
+        <span class="bg-btm-orange text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">Promo Spesial</span>
+        <span>🎉 Gratis Ongkir ke Seluruh Pulau Jawa & Garansi Tukar Ukuran 7 Hari!</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#lokasi" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-btm-orange"></i>
+          <span>Banjarsari, Surakarta</span>
+        </a>
+        <a href="https://wa.me/6282228634536" target="_blank" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span>WA: 0822-2863-4536</span>
+        </a>
+        <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="instagram" class="w-3.5 h-3.5 text-pink-400"></i>
+          <span>@caluci.store</span>
+        </a>
+        <button onclick="openSizeChartModal()" class="hover:text-btm-orange transition flex items-center gap-1">
+          <i data-lucide="ruler" class="w-3.5 h-3.5"></i>
+          <span>Panduan Ukuran</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER & NAV ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-11 h-11 rounded-xl bg-btm-navy flex items-center justify-center text-btm-orange group-hover:scale-105 transition shadow-md">
+          <i data-lucide="zap" class="w-6 h-6 stroke-[2.5]"></i>
+        </div>
+        <div>
+          <span class="font-display text-3xl tracking-wider text-btm-navy block leading-none">BORN TO MOVE</span>
+          <span class="text-[10px] uppercase font-bold tracking-widest text-btm-orange -mt-0.5 block">Unleash Your Potential</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center gap-7 font-semibold text-sm text-slate-700">
+        <a href="index.html" class="text-btm-orange transition py-1 border-b-2 border-btm-orange">Beranda</a>
+        
+        <!-- Brand Sepatu Dropdown -->
+        <div class="relative group">
+          <a href="koleksi.html" class="hover:text-btm-orange transition py-1 border-b-2 border-transparent hover:border-btm-orange flex items-center gap-1">
+            <span>Brand Sepatu</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform duration-200"></i>
+          </a>
+          <div class="absolute left-0 top-full pt-2 w-72 hidden group-hover:block z-50">
+            <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 p-3 space-y-1 text-xs">
+              <a href="koleksi.html?brand=nike" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-black"></span>NIKE (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <a href="koleksi.html?brand=adidas" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-blue-600"></span>ADIDAS (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <a href="koleksi.html?brand=new-balance" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-red-600"></span>NEW BALANCE (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <a href="koleksi.html?brand=puma" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-amber-600"></span>PUMA (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <a href="koleksi.html?brand=hoka" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-cyan-600"></span>HOKA (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <a href="koleksi.html?brand=asics" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>ASICS (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <div class="pt-2 border-t border-slate-100">
+                <a href="koleksi.html" class="block text-center py-2 bg-btm-navy text-white font-bold rounded-xl hover:bg-btm-orange transition">
+                  Katalog Semua Brand (36 Sepatu)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="koleksi.html" class="hover:text-btm-orange transition py-1 border-b-2 border-transparent hover:border-btm-orange">Katalog Lengkap</a>
+        <a href="tentang-kami.html" class="hover:text-btm-orange transition py-1 border-b-2 border-transparent hover:border-btm-orange">Tentang Kami</a>
+        <a href="blog.html" class="hover:text-btm-orange transition py-1 border-b-2 border-transparent hover:border-btm-orange">Edukasi & Blog</a>
+        <a href="garansi-retur.html" class="hover:text-btm-orange transition py-1 border-b-2 border-transparent hover:border-btm-orange">Garansi Retur</a>
+        <a href="kontak.html" class="hover:text-btm-orange transition py-1 border-b-2 border-transparent hover:border-btm-orange">Kontak</a>
+      </nav>
+
+      <!-- Right Header Actions (Search & Cart) -->
+      <div class="flex items-center gap-3">
+        <!-- Live Search Button -->
+        <button onclick="toggleSearchModal()" aria-label="Cari Produk" class="p-2.5 rounded-full text-slate-600 hover:text-btm-navy hover:bg-slate-100 transition">
+          <i data-lucide="search" class="w-5 h-5"></i>
+        </button>
+
+        <!-- Cart Button with Counter Badge -->
+        <button onclick="toggleCartDrawer()" aria-label="Keranjang Belanja" class="relative p-2.5 rounded-full bg-slate-100 text-btm-navy hover:bg-btm-navy hover:text-white transition flex items-center gap-2 px-3.5">
+          <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+          <span class="hidden sm:inline text-xs font-bold font-sans">Keranjang</span>
+          <span id="cartCountBadge" class="absolute -top-1.5 -right-1.5 bg-btm-orange text-white text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow">0</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button onclick="toggleMobileMenu()" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-lg text-slate-700 hover:bg-slate-100">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-5 shadow-lg">
+      <div class="flex flex-col gap-4 text-base font-semibold text-slate-800">
+        <a href="#katalog" onclick="toggleMobileMenu()" class="py-2 hover:text-btm-orange border-b border-slate-100">Koleksi Produk</a>
+        <a href="#kategori" onclick="toggleMobileMenu()" class="py-2 hover:text-btm-orange border-b border-slate-100">Kategori Pilihan</a>
+        <a href="#teknologi" onclick="toggleMobileMenu()" class="py-2 hover:text-btm-orange border-b border-slate-100">Teknologi Sepatu</a>
+        <a href="#tentang" onclick="toggleMobileMenu()" class="py-2 hover:text-btm-orange border-b border-slate-100">Tentang Born to Move</a>
+        <a href="#blog" onclick="toggleMobileMenu()" class="py-2 hover:text-btm-orange border-b border-slate-100">Tips & Panduan Perawatan</a>
+        <button onclick="openSizeChartModal(); toggleMobileMenu();" class="text-left py-2 text-btm-orange font-bold flex items-center gap-2">
+          <i data-lucide="ruler" class="w-4 h-4"></i> Panduan Ukuran Sepatu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative bg-btm-navy text-white overflow-hidden py-16 md:py-24 hero-glow">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Hero Copy -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/80 border border-slate-700 text-xs text-btm-teal font-semibold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-btm-teal animate-pulse"></span>
+            NEW ARRIVAL 2026 // BTM CARBON SERIES
+          </div>
+          
+          <h1 class="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl tracking-wider leading-[0.92] text-white">
+            UNLEASH <span class="text-transparent bg-clip-text bg-gradient-to-r from-btm-orange to-amber-400">YOUR FULL</span> POTENTIAL
+          </h1>
+          
+          <p class="text-slate-300 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 font-normal leading-relaxed">
+            Didesain khusus untuk pelari Indonesia. Kombinasi bantalan <strong>Cumulus PEBAX Foam</strong> dan pelat karbon responsif menghadirkan dorongan energi maksimal di setiap langkah.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
+            <a href="koleksi.html" class="w-full sm:w-auto px-8 py-4 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold rounded-xl shadow-lg shadow-orange-500/25 hover:shadow-orange-500/40 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+              <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+              <span>Belanja Sekarang di Web</span>
+            </a>
+            <a href="koleksi.html" class="w-full sm:w-auto px-8 py-4 bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold rounded-xl border border-slate-700 transition flex items-center justify-center gap-2">
+              <i data-lucide="layers" class="w-5 h-5"></i>
+              <span>Jelajahi Koleksi</span>
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="pt-8 border-t border-slate-800/80 grid grid-cols-3 gap-4 text-left max-w-md mx-auto lg:mx-0">
+            <div>
+              <div class="font-display text-2xl text-btm-orange">100%</div>
+              <div class="text-xs text-slate-400">Original & Bergaransi</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl text-btm-teal">7 HARI</div>
+              <div class="text-xs text-slate-400">Garansi Tukar Ukuran</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl text-white">SE-SOLO RAYA</div>
+              <div class="text-xs text-slate-400">Bebas Biaya Ongkir</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Visual Banner -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Glow Effect Ring -->
+            <div class="absolute -inset-4 bg-gradient-to-r from-btm-orange/30 to-btm-teal/20 rounded-3xl blur-2xl opacity-60"></div>
+            
+            <div class="relative bg-gradient-to-b from-slate-800 to-slate-900 border border-slate-700/80 rounded-3xl p-6 sm:p-8 shadow-2xl text-center overflow-hidden">
+              <span class="absolute top-4 right-4 bg-btm-orange text-white text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                Flagship Runner
+              </span>
+              
+              <!-- Hero Shoe Showcase Image -->
+              <div class="relative my-6 transform hover:scale-105 transition duration-500">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80" 
+                     alt="Sepatu Lari Born to Move Lunar" 
+                     class="w-full h-64 object-contain drop-shadow-[0_25px_25px_rgba(0,0,0,0.5)]">
+              </div>
+
+              <div class="text-left space-y-2 pt-2 border-t border-slate-800">
+                <div class="flex justify-between items-end">
+                  <div>
+                    <span class="text-xs font-semibold text-btm-teal uppercase tracking-wider">Carbon Plate Marathon</span>
+                    <h3 class="text-2xl font-bold text-white font-sans">BTM Lunar Pro Carbon</h3>
+                  </div>
+                  <div class="text-right">
+                    <span class="text-xs text-slate-400 line-through">Rp 1.899.000</span>
+                    <div class="text-1xl font-bold text-btm-orange">Rp 1.599.000</div>
+                  </div>
+                </div>
+                
+                <div class="flex items-center gap-2 pt-2">
+                  <button onclick="quickAddToCart(2, '42')" class="w-full py-3 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold rounded-xl transition flex items-center justify-center gap-2 shadow">
+                    <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                    <span>+ Masukkan ke Keranjang (Size 42)</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EDITORIAL HIGHLIGHT SEPATU SECTION (ANIMATED) ==================== -->
+  <section id="highlight-sepatu" class="relative overflow-hidden py-14 sm:py-20 bg-gradient-to-br from-[#521022] via-[#380b18] to-[#1a0a19] text-white border-b border-white/10">
+    <!-- Ambient Decorative Background Glows -->
+    <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full bg-rose-500/20 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-24 right-0 w-[420px] h-[420px] rounded-full bg-amber-500/10 blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div>
+        <span class="text-amber-300 font-bold text-[11px] uppercase tracking-[0.25em] block">Editorial Brand Highlights</span>
+        <h2 class="font-serif italic text-3xl sm:text-4xl lg:text-5xl text-white mt-1 tracking-wide">
+          Sepatu Pilihan Setiap Brand
+        </h2>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="text-xs text-white/70 hidden sm:inline">Arahkan kursor pada kartu untuk berhenti sejenak</span>
+        <button id="toggleHighlightBtn" onclick="toggleHighlightMotion()" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-white/25 backdrop-blur-md text-xs font-semibold text-white transition">
+          <i id="toggleHighlightIcon" data-lucide="pause" class="w-3.5 h-3.5"></i>
+          <span id="toggleHighlightLabel">Jeda Animasi</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Animated Staggered Horizontal Editorial Cards Track -->
+    <div class="highlight-marquee-wrapper relative w-full overflow-hidden py-6">
+      <!-- Edge Fade Masks -->
+      <div class="pointer-events-none hidden sm:block absolute inset-y-0 left-0 w-16 lg:w-28 bg-gradient-to-r from-[#450d1d] to-transparent z-30"></div>
+      <div class="pointer-events-none hidden sm:block absolute inset-y-0 right-0 w-16 lg:w-28 bg-gradient-to-l from-[#240a18] to-transparent z-30"></div>
+
+      <div id="highlightTrack" class="highlight-marquee-track items-center gap-6 lg:gap-7 px-6">
+        <!-- Rendered dynamically by renderHighlightShowcase() -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BRAND & KATEGORI SEPATU SECTION ==================== -->
+  <section id="kategori" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <span class="text-btm-orange font-bold text-xs uppercase tracking-widest block">Official Brand Showcase</span>
+          <h2 class="font-display text-4xl sm:text-5xl text-btm-navy mt-1">BRAND SEPATU TERKEMUKA & KATEGORI</h2>
+        </div>
+        <p class="text-slate-500 text-xs sm:text-sm max-w-lg mt-2 md:mt-0 leading-relaxed">
+          Pilih brand favorit Anda (<strong>NIKE, ADIDAS, NEW BALANCE, PUMA, HOKA, ASICS</strong>) lalu jelajahi spesifikasi sepatu untuk <strong>Road Running, Gym & Training, Trail, Sneakers, Basketball, hingga Futsal</strong>.
+        </p>
+      </div>
+
+      <!-- 6 Brand Cards Grid with Subcategories -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Brand 1: NIKE -->
+        <div class="bg-white rounded-3xl border border-slate-200 hover:border-slate-400 p-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1.5 bg-black text-white font-display text-xl tracking-wider rounded-xl shadow">NIKE</span>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm">Nike Athletic</h3>
+                  <span class="text-[11px] text-slate-400">Just Do It</span>
+                </div>
+              </div>
+              <span class="text-[11px] font-bold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full">6 Kategori</span>
+            </div>
+            <p class="text-xs text-slate-500 my-4 leading-relaxed">
+              Inovasi bantalan ganda Air Zoom dan busa ReactX untuk sensasi langkah melayang dan daya ledak tinggi.
+            </p>
+
+            <div class="space-y-1.5 pt-1">
+              <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">Pilih Kategori Sepatu:</div>
+              <div class="grid grid-cols-2 gap-2 text-xs font-semibold">
+                <a href="koleksi.html?brand=nike&cat=running" class="p-2 rounded-xl bg-slate-50 hover:bg-orange-50 hover:text-btm-orange border border-slate-200 transition flex items-center justify-between">
+                  <span>🏃 Road Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=nike&cat=training" class="p-2 rounded-xl bg-slate-50 hover:bg-orange-50 hover:text-btm-orange border border-slate-200 transition flex items-center justify-between">
+                  <span>🏋️ Gym & Training</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=nike&cat=trail" class="p-2 rounded-xl bg-slate-50 hover:bg-orange-50 hover:text-btm-orange border border-slate-200 transition flex items-center justify-between">
+                  <span>🏔️ Trail Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=nike&cat=sneakers" class="p-2 rounded-xl bg-slate-50 hover:bg-orange-50 hover:text-btm-orange border border-slate-200 transition flex items-center justify-between">
+                  <span>👟 Sneakers Casual</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=nike&cat=basketball" class="p-2 rounded-xl bg-slate-50 hover:bg-orange-50 hover:text-btm-orange border border-slate-200 transition flex items-center justify-between">
+                  <span>🏀 Basketball Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=nike&cat=futsal" class="p-2 rounded-xl bg-slate-50 hover:bg-orange-50 hover:text-btm-orange border border-slate-200 transition flex items-center justify-between">
+                  <span>⚽ Futsal Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="pt-5 mt-4 border-t border-slate-100">
+            <a href="koleksi.html?brand=nike" class="w-full py-2.5 bg-slate-900 hover:bg-btm-orange text-white text-xs font-bold rounded-xl transition flex items-center justify-center gap-1.5 shadow">
+              <span>Buka Semua Koleksi Nike</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Brand 2: ADIDAS -->
+        <div class="bg-white rounded-3xl border border-slate-200 hover:border-slate-400 p-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1.5 bg-blue-600 text-white font-display text-xl tracking-wider rounded-xl shadow">ADIDAS</span>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm">Adidas Performance</h3>
+                  <span class="text-[11px] text-slate-400">Impossible Is Nothing</span>
+                </div>
+              </div>
+              <span class="text-[11px] font-bold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full">6 Kategori</span>
+            </div>
+            <p class="text-xs text-slate-500 my-4 leading-relaxed">
+              Bantalan super Lightstrike Pro, batang energi EnergyRods, dan tapak karet ban Continental anti-licin.
+            </p>
+
+            <div class="space-y-1.5 pt-1">
+              <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">Pilih Kategori Sepatu:</div>
+              <div class="grid grid-cols-2 gap-2 text-xs font-semibold">
+                <a href="koleksi.html?brand=adidas&cat=running" class="p-2 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-blue-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏃 Road Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=adidas&cat=training" class="p-2 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-blue-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏋️ Gym & Training</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=adidas&cat=trail" class="p-2 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-blue-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏔️ Trail Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=adidas&cat=sneakers" class="p-2 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-blue-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>👟 Sneakers Casual</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=adidas&cat=basketball" class="p-2 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-blue-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏀 Basketball Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=adidas&cat=futsal" class="p-2 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-blue-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>⚽ Futsal Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="pt-5 mt-4 border-t border-slate-100">
+            <a href="koleksi.html?brand=adidas" class="w-full py-2.5 bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold rounded-xl transition flex items-center justify-center gap-1.5 shadow">
+              <span>Buka Semua Koleksi Adidas</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Brand 3: NEW BALANCE -->
+        <div class="bg-white rounded-3xl border border-slate-200 hover:border-slate-400 p-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1.5 bg-red-600 text-white font-display text-xl tracking-wider rounded-xl shadow">NEW BALANCE</span>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm">New Balance</h3>
+                  <span class="text-[11px] text-slate-400">Fearlessly Independent</span>
+                </div>
+              </div>
+              <span class="text-[11px] font-bold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full">6 Kategori</span>
+            </div>
+            <p class="text-xs text-slate-500 my-4 leading-relaxed">
+              Busa Fresh Foam X super empuk berdaya serap tinggi dan siluet streetwear retro terpopuler 550.
+            </p>
+
+            <div class="space-y-1.5 pt-1">
+              <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">Pilih Kategori Sepatu:</div>
+              <div class="grid grid-cols-2 gap-2 text-xs font-semibold">
+                <a href="koleksi.html?brand=new-balance&cat=running" class="p-2 rounded-xl bg-slate-50 hover:bg-red-50 hover:text-red-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏃 Road Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=new-balance&cat=training" class="p-2 rounded-xl bg-slate-50 hover:bg-red-50 hover:text-red-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏋️ Gym & Training</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=new-balance&cat=trail" class="p-2 rounded-xl bg-slate-50 hover:bg-red-50 hover:text-red-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏔️ Trail Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=new-balance&cat=sneakers" class="p-2 rounded-xl bg-slate-50 hover:bg-red-50 hover:text-red-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>👟 Sneakers Casual</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=new-balance&cat=basketball" class="p-2 rounded-xl bg-slate-50 hover:bg-red-50 hover:text-red-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏀 Basketball Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=new-balance&cat=futsal" class="p-2 rounded-xl bg-slate-50 hover:bg-red-50 hover:text-red-600 border border-slate-200 transition flex items-center justify-between">
+                  <span>⚽ Futsal Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="pt-5 mt-4 border-t border-slate-100">
+            <a href="koleksi.html?brand=new-balance" class="w-full py-2.5 bg-red-700 hover:bg-red-800 text-white text-xs font-bold rounded-xl transition flex items-center justify-center gap-1.5 shadow">
+              <span>Buka Semua Koleksi New Balance</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Brand 4: PUMA -->
+        <div class="bg-white rounded-3xl border border-slate-200 hover:border-slate-400 p-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1.5 bg-amber-600 text-white font-display text-xl tracking-wider rounded-xl shadow">PUMA</span>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm">Puma Motorsport & Speed</h3>
+                  <span class="text-[11px] text-slate-400">Forever Faster</span>
+                </div>
+              </div>
+              <span class="text-[11px] font-bold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full">6 Kategori</span>
+            </div>
+            <p class="text-xs text-slate-500 my-4 leading-relaxed">
+              Busa Nitro berinfus nitrogen yang super membal, outsole PUMAGRIP berdaya cengkeram tertinggi, dan gaya retro Suede.
+            </p>
+
+            <div class="space-y-1.5 pt-1">
+              <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">Pilih Kategori Sepatu:</div>
+              <div class="grid grid-cols-2 gap-2 text-xs font-semibold">
+                <a href="koleksi.html?brand=puma&cat=running" class="p-2 rounded-xl bg-slate-50 hover:bg-amber-50 hover:text-amber-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏃 Road Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=puma&cat=training" class="p-2 rounded-xl bg-slate-50 hover:bg-amber-50 hover:text-amber-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏋️ Gym & Training</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=puma&cat=trail" class="p-2 rounded-xl bg-slate-50 hover:bg-amber-50 hover:text-amber-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏔️ Trail Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=puma&cat=sneakers" class="p-2 rounded-xl bg-slate-50 hover:bg-amber-50 hover:text-amber-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>👟 Sneakers Casual</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=puma&cat=basketball" class="p-2 rounded-xl bg-slate-50 hover:bg-amber-50 hover:text-amber-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏀 Basketball Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=puma&cat=futsal" class="p-2 rounded-xl bg-slate-50 hover:bg-amber-50 hover:text-amber-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>⚽ Futsal Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="pt-5 mt-4 border-t border-slate-100">
+            <a href="koleksi.html?brand=puma" class="w-full py-2.5 bg-amber-700 hover:bg-amber-800 text-white text-xs font-bold rounded-xl transition flex items-center justify-center gap-1.5 shadow">
+              <span>Buka Semua Koleksi Puma</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Brand 5: HOKA -->
+        <div class="bg-white rounded-3xl border border-slate-200 hover:border-slate-400 p-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1.5 bg-cyan-600 text-white font-display text-xl tracking-wider rounded-xl shadow">HOKA</span>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm">Hoka One One</h3>
+                  <span class="text-[11px] text-slate-400">Fly Human Fly</span>
+                </div>
+              </div>
+              <span class="text-[11px] font-bold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full">6 Kategori</span>
+            </div>
+            <p class="text-xs text-slate-500 my-4 leading-relaxed">
+              Bantalan maksimalis ultra-tebal paling empuk di dunia pelindung lutut dan geometri Meta-Rocker otomatis.
+            </p>
+
+            <div class="space-y-1.5 pt-1">
+              <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">Pilih Kategori Sepatu:</div>
+              <div class="grid grid-cols-2 gap-2 text-xs font-semibold">
+                <a href="koleksi.html?brand=hoka&cat=running" class="p-2 rounded-xl bg-slate-50 hover:bg-cyan-50 hover:text-cyan-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏃 Road Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=hoka&cat=training" class="p-2 rounded-xl bg-slate-50 hover:bg-cyan-50 hover:text-cyan-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏋️ Gym & Training</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=hoka&cat=trail" class="p-2 rounded-xl bg-slate-50 hover:bg-cyan-50 hover:text-cyan-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏔️ Trail Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=hoka&cat=sneakers" class="p-2 rounded-xl bg-slate-50 hover:bg-cyan-50 hover:text-cyan-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>👟 Sneakers Casual</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=hoka&cat=basketball" class="p-2 rounded-xl bg-slate-50 hover:bg-cyan-50 hover:text-cyan-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏀 Basketball Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=hoka&cat=futsal" class="p-2 rounded-xl bg-slate-50 hover:bg-cyan-50 hover:text-cyan-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>⚽ Futsal Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="pt-5 mt-4 border-t border-slate-100">
+            <a href="koleksi.html?brand=hoka" class="w-full py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold rounded-xl transition flex items-center justify-center gap-1.5 shadow">
+              <span>Buka Semua Koleksi Hoka</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Brand 6: ASICS -->
+        <div class="bg-white rounded-3xl border border-slate-200 hover:border-slate-400 p-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1.5 bg-indigo-600 text-white font-display text-xl tracking-wider rounded-xl shadow">ASICS</span>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm">Asics Japan</h3>
+                  <span class="text-[11px] text-slate-400">Sound Mind, Sound Body</span>
+                </div>
+              </div>
+              <span class="text-[11px] font-bold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full">6 Kategori</span>
+            </div>
+            <p class="text-xs text-slate-500 my-4 leading-relaxed">
+              Teknologi PureGEL peredam kejut paling halus di dunia, busa FF BLAST+, dan kestabilan biomekanik Jepang.
+            </p>
+
+            <div class="space-y-1.5 pt-1">
+              <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">Pilih Kategori Sepatu:</div>
+              <div class="grid grid-cols-2 gap-2 text-xs font-semibold">
+                <a href="koleksi.html?brand=asics&cat=running" class="p-2 rounded-xl bg-slate-50 hover:bg-indigo-50 hover:text-indigo-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏃 Road Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=asics&cat=training" class="p-2 rounded-xl bg-slate-50 hover:bg-indigo-50 hover:text-indigo-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏋️ Gym & Training</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=asics&cat=trail" class="p-2 rounded-xl bg-slate-50 hover:bg-indigo-50 hover:text-indigo-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏔️ Trail Running</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=asics&cat=sneakers" class="p-2 rounded-xl bg-slate-50 hover:bg-indigo-50 hover:text-indigo-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>👟 Sneakers Casual</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=asics&cat=basketball" class="p-2 rounded-xl bg-slate-50 hover:bg-indigo-50 hover:text-indigo-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>🏀 Basketball Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+                <a href="koleksi.html?brand=asics&cat=futsal" class="p-2 rounded-xl bg-slate-50 hover:bg-indigo-50 hover:text-indigo-700 border border-slate-200 transition flex items-center justify-between">
+                  <span>⚽ Futsal Shoes</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="pt-5 mt-4 border-t border-slate-100">
+            <a href="koleksi.html?brand=asics" class="w-full py-2.5 bg-indigo-700 hover:bg-indigo-800 text-white text-xs font-bold rounded-xl transition flex items-center justify-center gap-1.5 shadow">
+              <span>Buka Semua Koleksi Asics</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== MAIN PRODUCT CATALOG & DIRECT ORDER ==================== -->
+  <section id="katalog" class="py-20 bg-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="bg-orange-100 text-btm-orange text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Katalog Resmi Multi-Brand 2026</span>
+        <h2 class="font-display text-4xl sm:text-5xl text-btm-navy mt-3">KATALOG SEPATU MULTI-BRAND RESMI</h2>
+        <p class="text-slate-600 text-xs sm:text-sm mt-2">
+          Pilih berdasarkan <strong>Brand</strong> favorit dan <strong>Jenis Kategori Sepatu</strong> kebutuhan Anda. Tersedia size 39 hingga 45 dengan checkout mandiri & direct order ke WhatsApp.
+        </p>
+      </div>
+
+      <!-- Dua Tingkat Filter: 1. Brand, 2. Kategori Sepatu -->
+      <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm mb-10 space-y-4">
+        
+        <!-- Baris 1: Filter Brand -->
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 pb-4 border-b border-slate-100">
+          <div class="flex items-center gap-2">
+            <i data-lucide="tag" class="w-4 h-4 text-btm-orange"></i>
+            <span class="text-xs font-bold text-slate-800 uppercase tracking-wider">1. Pilih Brand Sepatu:</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-2" id="brandFilterButtons">
+            <button onclick="setBrandFilter('all')" id="brand-btn-all" class="brand-filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-btm-navy text-white shadow transition">
+              Semua Brand (36)
+            </button>
+            <button onclick="setBrandFilter('nike')" id="brand-btn-nike" class="brand-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              NIKE (6)
+            </button>
+            <button onclick="setBrandFilter('adidas')" id="brand-btn-adidas" class="brand-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              ADIDAS (6)
+            </button>
+            <button onclick="setBrandFilter('new-balance')" id="brand-btn-new-balance" class="brand-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              NEW BALANCE (6)
+            </button>
+            <button onclick="setBrandFilter('puma')" id="brand-btn-puma" class="brand-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              PUMA (6)
+            </button>
+            <button onclick="setBrandFilter('hoka')" id="brand-btn-hoka" class="brand-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              HOKA (6)
+            </button>
+            <button onclick="setBrandFilter('asics')" id="brand-btn-asics" class="brand-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              ASICS (6)
+            </button>
+          </div>
+        </div>
+
+        <!-- Baris 2: Filter Jenis Kategori -->
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 pt-1">
+          <div class="flex items-center gap-2">
+            <i data-lucide="layers" class="w-4 h-4 text-btm-teal"></i>
+            <span class="text-xs font-bold text-slate-800 uppercase tracking-wider">2. Jenis Kategori Sepatu:</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-2" id="catFilterButtons">
+            <button onclick="setCatFilter('all')" id="cat-btn-all" class="cat-filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-bold bg-btm-orange text-white shadow transition">
+              Semua Kategori
+            </button>
+            <button onclick="setCatFilter('running')" id="cat-btn-running" class="cat-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              🏃 Road Running
+            </button>
+            <button onclick="setCatFilter('training')" id="cat-btn-training" class="cat-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              🏋️ Gym & Training
+            </button>
+            <button onclick="setCatFilter('trail')" id="cat-btn-trail" class="cat-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              🏔️ Trail Running
+            </button>
+            <button onclick="setCatFilter('sneakers')" id="cat-btn-sneakers" class="cat-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              👟 Sneakers Casual
+            </button>
+            <button onclick="setCatFilter('basketball')" id="cat-btn-basketball" class="cat-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              🏀 Basketball Shoes
+            </button>
+            <button onclick="setCatFilter('futsal')" id="cat-btn-futsal" class="cat-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              ⚽ Futsal Shoes
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Active Filter Indicator Banner -->
+      <div id="filterIndicator" class="mb-6 flex items-center justify-between text-xs text-slate-600 bg-white px-4 py-2.5 rounded-2xl border border-slate-200">
+        <div>Menampilkan: <strong id="filterIndicatorText" class="text-btm-orange">Semua Brand & Semua Kategori (36 Produk)</strong></div>
+        <button onclick="resetFilters()" class="text-xs text-btm-orange hover:underline font-bold flex items-center gap-1">
+          <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+          <span>Reset Filter</span>
+        </button>
+      </div>
+
+      <!-- Products Grid Container (Rendered by JS) -->
+      <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Injected via JavaScript -->
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ==================== WHY BORN TO MOVE (TECHNOLOGY) ==================== -->
+  <section id="teknologi" class="py-20 bg-btm-navy text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-btm-teal font-bold text-xs uppercase tracking-widest">Engineering & Innovation</span>
+        <h2 class="font-display text-4xl sm:text-5xl text-white mt-2">DIBUAT UNTUK PERFORMA TANPA BATAS</h2>
+        <p class="text-slate-300 text-sm mt-3">
+          Setiap milimeter sepatu Born to Move melewati uji biomekanik untuk memastikan responsivitas, kenyamanan, dan daya tahan optimal.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Tech 1 -->
+        <div class="bg-slate-800/60 border border-slate-700/60 p-8 rounded-2xl hover:border-btm-orange transition duration-300">
+          <div class="w-14 h-14 rounded-xl bg-orange-500/10 text-btm-orange flex items-center justify-center mb-6">
+            <i data-lucide="activity" class="w-7 h-7"></i>
+          </div>
+          <h3 class="text-xl font-bold font-sans text-white mb-2">Cumulus PEBAX Foam</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Bantalan *supercritical* berbobot sangat ringan dengan pengembalian energi (*energy return*) mencapai 85% di setiap pendaratan kaki.
+          </p>
+        </div>
+
+        <!-- Tech 2 -->
+        <div class="bg-slate-800/60 border border-slate-700/60 p-8 rounded-2xl hover:border-btm-teal transition duration-300">
+          <div class="w-14 h-14 rounded-xl bg-teal-500/10 text-btm-teal flex items-center justify-center mb-6">
+            <i data-lucide="wind" class="w-7 h-7"></i>
+          </div>
+          <h3 class="text-xl font-bold font-sans text-white mb-2">Engineered Mono-Mesh</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Sirkulasi udara maksimal untuk iklim tropis Indonesia, menjaga kaki tetap sejuk, kering, dan bebas lecet bahkan dalam lari jarak jauh.
+          </p>
+        </div>
+
+        <!-- Tech 3 -->
+        <div class="bg-slate-800/60 border border-slate-700/60 p-8 rounded-2xl hover:border-btm-orange transition duration-300">
+          <div class="w-14 h-14 rounded-xl bg-orange-500/10 text-btm-orange flex items-center justify-center mb-6">
+            <i data-lucide="shield-check" class="w-7 h-7"></i>
+          </div>
+          <h3 class="text-xl font-bold font-sans text-white mb-2">Ultra-Grip Traction Outsole</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Karet vulkanisir dengan pola tapak terarah memberikan cengkeraman kokoh di aspal basah, lantai gym, maupun batuan licin di alam terbuka.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT & BRAND PHILOSOPHY ==================== -->
+  <section id="tentang" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        <div class="relative">
+          <div class="rounded-3xl overflow-hidden shadow-2xl">
+            <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=80" 
+                 alt="Komunitas Born to Move" class="w-full h-[450px] object-cover">
+          </div>
+          <div class="absolute -bottom-6 -right-6 bg-btm-navy text-white p-6 rounded-2xl shadow-xl hidden sm:block max-w-xs border border-slate-700">
+            <span class="text-btm-orange text-xs font-bold uppercase tracking-wider block">Est. 2024 • Solo, ID</span>
+            <p class="text-sm font-semibold mt-1">"Setiap Langkah Berarti. Kami percaya semua orang dilahirkan untuk bergerak."</p>
+          </div>
+        </div>
+
+        <div class="space-y-6">
+          <span class="text-btm-orange font-bold text-xs uppercase tracking-widest">Tentang Born to Move</span>
+          <h2 class="font-display text-4xl sm:text-5xl text-btm-navy leading-tight">
+            DARI SURAKARTA UNTUK PELARI SELURUH NUSANTARA
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Lahir pada tahun 2024 di Surakarta (Solo), <strong>Born to Move (BTM)</strong> didirikan dengan satu misi sederhana: menghadirkan perlengkapan olahraga berteknologi tinggi dan berstandar internasional tanpa harga yang memberatkan.
+          </p>
+          
+          <div class="space-y-4 pt-2">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-orange-100 text-btm-orange flex items-center justify-center shrink-0 font-bold">1</div>
+              <div>
+                <h4 class="font-bold text-slate-800 text-base">Kualitas Tanpa Kompromi</h4>
+                <p class="text-slate-500 text-sm">Material premium yang lolos uji ketahanan lebih dari 800 kilometer lari maraton.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-teal-100 text-teal-700 flex items-center justify-center shrink-0 font-bold">2</div>
+              <div>
+                <h4 class="font-bold text-slate-800 text-base">Inovasi yang Relevan</h4>
+                <p class="text-slate-500 text-sm">Dirancang dengan anatomi kaki masyarakat Indonesia (wide toe-box & arch support).</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-slate-100 text-btm-navy flex items-center justify-center shrink-0 font-bold">3</div>
+              <div>
+                <h4 class="font-bold text-slate-800 text-base">Komunitas & Dukungan Nyata</h4>
+                <p class="text-slate-500 text-sm">Kami mendukung ruang gerak yang inklusif untuk pelari santai hingga atlet maraton.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== REVIEWS / SOCIAL PROOF ==================== -->
+  <section class="py-20 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-btm-orange font-bold text-xs uppercase tracking-widest">Ulasan Pelari</span>
+        <h2 class="font-display text-4xl sm:text-5xl text-btm-navy mt-1">DIPERCAYA LEBIH DARI 5.000+ ATLET & RUNNER</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Review 1 -->
+        <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-200/80 flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="flex text-amber-400 gap-1">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            </div>
+            <p class="text-slate-700 text-sm leading-relaxed italic">
+              "BTM Lunar Pro Carbon benar-benar kejutan besar. Bantalannya super responsif dan pelat karbonnya kerasa banget dorongannya waktu long run 21k. Worth every penny!"
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-6 border-t border-slate-100 mt-6">
+            <div class="w-10 h-10 rounded-full bg-btm-navy text-white font-bold flex items-center justify-center text-sm">RA</div>
+            <div>
+              <div class="font-bold text-slate-900 text-sm">Rian Adiputra</div>
+              <div class="text-xs text-slate-500">Marathon Finisher • Jakarta</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-200/80 flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="flex text-amber-400 gap-1">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            </div>
+            <p class="text-slate-700 text-sm leading-relaxed italic">
+              "BTM Noir Blush enak banget buat daily trainer 5k-10k. Toe-box nya lega, pas banget buat kaki lebar orang Asia. Desainnya juga keren buat dipake nongkrong abis lari."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-6 border-t border-slate-100 mt-6">
+            <div class="w-10 h-10 rounded-full bg-btm-orange text-white font-bold flex items-center justify-center text-sm">DW</div>
+            <div>
+              <div class="font-bold text-slate-900 text-sm">Dina Wulandari</div>
+              <div class="text-xs text-slate-500">Pelari Rekreasional • Solo</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-200/80 flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="flex text-amber-400 gap-1">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            </div>
+            <p class="text-slate-700 text-sm leading-relaxed italic">
+              "Proses checkout di websitenya praktis dan cepat! Pas barang sampai ukurannya pas banget sesuai panduan size chart. Dapat garansi tukar juga jadi gak ragu beli online."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-6 border-t border-slate-100 mt-6">
+            <div class="w-10 h-10 rounded-full bg-teal-600 text-white font-bold flex items-center justify-center text-sm">FB</div>
+            <div>
+              <div class="font-bold text-slate-900 text-sm">Fajar Baskoro</div>
+              <div class="text-xs text-slate-500">CrossFit & Gym • Surabaya</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BLOG & RUNNING TIPS ==================== -->
+  <section id="blog" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <span class="text-btm-orange font-bold text-xs uppercase tracking-widest block">Edukasi & Wawasan</span>
+          <h2 class="font-display text-4xl sm:text-5xl text-btm-navy">TIPS & ARTIKEL RESMI</h2>
+        </div>
+        <p class="text-slate-500 text-sm max-w-md mt-2 md:mt-0">
+          Panduan praktis untuk merawat performa sepatu dan teknik lari yang sehat.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Blog 1 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+          <div class="h-48 overflow-hidden bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=600&q=80" 
+                 alt="Cara Merawat Sepatu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-semibold text-btm-orange">Perawatan Sepatu</span>
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-btm-orange transition">
+              Cara Merawat Sepatu Olahraga Agar Awet & Bantalan Tetap Empuk
+            </h3>
+            <p class="text-slate-500 text-xs line-clamp-2 leading-relaxed">
+              Hindari mencuci sepatu di mesin cuci dan jangan menjemur langsung di bawah terik matahari terik agar foam tidak mengeras.
+            </p>
+          </div>
+        </article>
+
+        <!-- Blog 2 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+          <div class="h-48 overflow-hidden bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1452626038306-9aae5e071dd3?auto=format&fit=crop&w=600&q=80" 
+                 alt="Tips Memilih Sepatu Lari" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-semibold text-btm-teal">Panduan Lari</span>
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-btm-orange transition">
+              Tips Memilih Sepatu Lari yang Tepat Berdasarkan Bentuk Kaki
+            </h3>
+            <p class="text-slate-500 text-xs line-clamp-2 leading-relaxed">
+              Ketahui apakah telapak kaki Anda memiliki pronasi normal, overpronation, atau supinasi sebelum menentukan bantalan sepatu.
+            </p>
+          </div>
+        </article>
+
+        <!-- Blog 3 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition group">
+          <div class="h-48 overflow-hidden bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80" 
+                 alt="Teknologi Foam Sepatu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-semibold text-btm-orange">Teknologi Sepatu</span>
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-btm-orange transition">
+              Mengenal Perbedaan PEBAX Foam vs EVA Tradisional
+            </h3>
+            <p class="text-slate-500 text-xs line-clamp-2 leading-relaxed">
+              Mengapa pelari maraton modern beralih ke bantalan PEBAX dan bagaimana dampaknya terhadap penghematan energi otot betis.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LOCATION & STORE INFO ==================== -->
+  <section id="lokasi" class="py-16 bg-slate-100 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <div class="lg:col-span-7 space-y-4">
+          <span class="bg-orange-100 text-btm-orange text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Toko Fisik & Workshop</span>
+          <h2 class="font-display text-3xl sm:text-4xl text-btm-navy">KUNJUNGI KAMI DI SURAKARTA</h2>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Ingin mencoba langsung ukuran sepatu atau berkonsultasi mengenai tipe bantalan yang cocok untuk latihan Anda? Kunjungi store dan workshop resmi Born to Move di Solo.
+          </p>
+          
+          <div class="pt-2 space-y-2 text-sm text-slate-700">
+            <div class="flex items-center gap-3">
+              <i data-lucide="map-pin" class="w-5 h-5 text-btm-orange shrink-0"></i>
+              <span>Kec. Banjarsari, Kota Surakarta, Jawa Tengah 57139</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <i data-lucide="clock" class="w-5 h-5 text-btm-teal shrink-0"></i>
+              <span>Buka Setiap Hari: 09.00 - 21.00 WIB</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <i data-lucide="mail" class="w-5 h-5 text-slate-400 shrink-0"></i>
+              <span>Email Resmi: <strong>BornToMove@gmail.com</strong></span>
+            </div>
+          </div>
+
+          <div class="pt-4 flex flex-wrap gap-3">
+            <a href="https://maps.google.com/?q=Banjarsari,+Surakarta" target="_blank" class="px-5 py-2.5 bg-btm-navy hover:bg-slate-800 text-white text-xs font-bold rounded-xl transition flex items-center gap-2">
+              <i data-lucide="navigation" class="w-4 h-4 text-btm-teal"></i>
+              <span>Buka Petunjuk Arah Google Maps</span>
+            </a>
+            <a href="https://wa.me/6282228634536" target="_blank" class="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition flex items-center gap-2 shadow">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>WhatsApp Admin (0822-2863-4536)</span>
+            </a>
+            <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="px-5 py-2.5 bg-gradient-to-r from-pink-500 via-rose-500 to-amber-500 hover:opacity-90 text-white text-xs font-bold rounded-xl transition flex items-center gap-2 shadow">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+              <span>DM Instagram @caluci.store</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl overflow-hidden border border-slate-200 h-64 shadow-inner relative">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.158315570077!2d110.8123!3d-7.5574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a166299999999%3A0x0!2sBanjarsari%2C+Surakarta!5e0!3m2!1sid!2sid!4v1600000000000" 
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSIONAL CLEAN FOOTER ==================== -->
+  <footer class="bg-btm-dark text-slate-400 pt-16 pb-12 border-t border-slate-800 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Brand Bio -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-10 h-10 rounded-xl bg-btm-orange flex items-center justify-center text-white font-bold">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <span class="font-display text-2xl tracking-wider text-white">BORN TO MOVE</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed pr-6">
+            Brand alas kaki dan pakaian performa olahraga asli Indonesia. Menggabungkan inovasi bantalan termutakhir dengan kenyamanan ergonomis untuk menemani setiap langkah dan pencapaian terbaik Anda.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://wa.me/6282228634536" target="_blank" class="w-9 h-9 rounded-lg bg-emerald-700 hover:bg-emerald-600 text-white transition flex items-center justify-center" title="WhatsApp 0822-2863-4536">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+            <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-gradient-to-tr hover:from-amber-500 hover:via-rose-500 hover:to-purple-600 text-slate-300 hover:text-white transition flex items-center justify-center" title="Instagram @caluci.store">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:BornToMove@gmail.com" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-btm-teal hover:text-btm-navy text-slate-300 transition flex items-center justify-center">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Brand Links -->
+        <div>
+          <h4 class="text-white font-bold text-sm tracking-wide uppercase mb-4 font-sans">Brand Sepatu Resmi</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="koleksi.html?brand=nike" class="hover:text-btm-orange transition">NIKE Official (6 Kategori)</a></li>
+            <li><a href="koleksi.html?brand=adidas" class="hover:text-btm-orange transition">ADIDAS Performance</a></li>
+            <li><a href="koleksi.html?brand=new-balance" class="hover:text-btm-orange transition">NEW BALANCE Fresh Foam</a></li>
+            <li><a href="koleksi.html?brand=puma" class="hover:text-btm-orange transition">PUMA Nitro Running</a></li>
+            <li><a href="koleksi.html?brand=hoka" class="hover:text-btm-orange transition">HOKA One One</a></li>
+            <li><a href="koleksi.html?brand=asics" class="hover:text-btm-orange transition">ASICS PureGEL Japan</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Care & Services -->
+        <div>
+          <h4 class="text-white font-bold text-sm tracking-wide uppercase mb-4 font-sans">Layanan Pembeli</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><button onclick="openSizeChartModal()" class="hover:text-btm-orange transition">Panduan Ukuran (Size Chart)</button></li>
+            <li><a href="kontak.html" class="hover:text-btm-orange transition">Lokasi Store & Offline Fitting</a></li>
+            <li><a href="garansi-retur.html" class="hover:text-btm-orange transition">Garansi Tukar Ukuran 7 Hari</a></li>
+            <li><a href="kontak.html#faq" class="hover:text-btm-orange transition">Pusat Bantuan (FAQ)</a></li>
+            <li><a href="tentang-kami.html#komunitas" class="hover:text-btm-orange transition">BTM Running Club Solo</a></li>
+          </ul>
+        </div>
+
+        <!-- Security & Payment Methods -->
+        <div>
+          <h4 class="text-white font-bold text-sm tracking-wide uppercase mb-4 font-sans">Metode Pembayaran</h4>
+          <p class="text-xs text-slate-400 mb-3">Transaksi online aman langsung di web resmi:</p>
+          <div class="flex flex-wrap gap-2 text-[11px] font-bold">
+            <span class="px-2 py-1 bg-slate-800 text-slate-200 rounded">BCA</span>
+            <span class="px-2 py-1 bg-slate-800 text-slate-200 rounded">Mandiri</span>
+            <span class="px-2 py-1 bg-slate-800 text-slate-200 rounded">BRI</span>
+            <span class="px-2 py-1 bg-slate-800 text-slate-200 rounded">QRIS</span>
+            <span class="px-2 py-1 bg-slate-800 text-slate-200 rounded">GoPay / OVO</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+        <p>© 2026 <strong>Born to Move</strong>. All rights reserved. Brand Resmi Surakarta, Indonesia.</p>
+        <div class="flex items-center gap-6">
+          <span class="text-emerald-400 flex items-center gap-1 font-medium">
+            <i data-lucide="shield-check" class="w-4 h-4"></i> Pembayaran Terenkripsi & Aman
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- ==================== INTERACTIVE E-COMMERCE MODALS ===================== -->
+  <!-- ========================================================================= -->
+
+  <!-- 1. SLIDE-OVER SHOPPING CART DRAWER -->
+  <div id="cartDrawerBackdrop" onclick="toggleCartDrawer()" class="fixed inset-0 bg-slate-950/60 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+  <div id="cartDrawer" class="fixed top-0 right-0 w-full sm:w-[420px] h-full bg-white z-50 shadow-2xl flex flex-col transform translate-x-full transition-transform duration-300">
+    
+    <!-- Cart Header -->
+    <div class="p-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div class="flex items-center gap-2">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-btm-navy"></i>
+        <h3 class="font-bold text-slate-900 text-lg">Keranjang Belanja</h3>
+        <span id="cartDrawerCount" class="bg-btm-navy text-white text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+      </div>
+      <button onclick="toggleCartDrawer()" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200 transition">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Free Shipping Bar -->
+    <div class="bg-orange-50 px-5 py-3 border-b border-orange-100 text-xs">
+      <div class="flex justify-between font-semibold text-btm-orange mb-1">
+        <span>Bebas Ongkir Se-Jawa!</span>
+        <span id="freeShippingNotice">Aktif untuk pesanan ini</span>
+      </div>
+      <div class="w-full bg-orange-200 h-1.5 rounded-full overflow-hidden">
+        <div class="bg-btm-orange h-full rounded-full w-full"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items Scroll Area -->
+    <div id="cartItemsList" class="flex-1 overflow-y-auto p-5 space-y-4">
+      <!-- Injected by renderCart() -->
+    </div>
+
+    <!-- Cart Footer & Checkout Action -->
+    <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-3">
+      <!-- Promo Voucher Input -->
+      <div class="flex gap-2">
+        <input type="text" id="voucherInput" placeholder="Kode Promo (cth: BORNTOMOVE)" class="flex-1 px-3 py-2 text-xs border border-slate-300 rounded-lg uppercase font-semibold focus:outline-none focus:border-btm-orange">
+        <button onclick="applyVoucher()" class="px-4 py-2 bg-slate-800 hover:bg-btm-navy text-white text-xs font-bold rounded-lg transition">
+          Pakai
+        </button>
+      </div>
+      <div id="voucherAlert" class="hidden text-[11px] font-semibold text-emerald-600"></div>
+
+      <!-- Subtotal Calculation -->
+      <div class="space-y-1.5 text-xs text-slate-600 pt-2 border-t border-slate-200">
+        <div class="flex justify-between">
+          <span>Subtotal Produk</span>
+          <span id="cartSubtotalText" class="font-bold text-slate-800">Rp 0</span>
+        </div>
+        <div class="flex justify-between text-emerald-600">
+          <span>Diskon Voucher</span>
+          <span id="cartDiscountText">- Rp 0</span>
+        </div>
+        <div class="flex justify-between text-sm font-bold text-btm-navy pt-2 border-t border-slate-200">
+          <span>Total Pembayaran</span>
+          <span id="cartTotalText" class="text-base text-btm-orange">Rp 0</span>
+        </div>
+      </div>
+
+      <button onclick="openCheckoutModal()" id="btnProceedCheckout" class="w-full py-3.5 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-orange-500/25">
+        <span>Lanjut ke Form Checkout Web</span>
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </button>
+      <button onclick="toggleCartDrawer()" class="w-full py-2 text-slate-500 hover:text-slate-800 text-xs font-semibold">
+        Lanjut Pilih Produk Lain
+      </button>
+    </div>
+  </div>
+
+  <!-- 2. DIRECT CHECKOUT MODAL (TRANSAKSI DI WEBSITE) -->
+  <div id="checkoutModalBackdrop" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl w-full max-w-2xl shadow-2xl overflow-hidden my-8">
+      
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-btm-navy text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="credit-card" class="w-5 h-5 text-btm-orange"></i>
+          <h3 class="font-bold text-lg font-sans">Checkout & Pembayaran Langsung</h3>
+        </div>
+        <button onclick="closeCheckoutModal()" class="text-slate-400 hover:text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Checkout Form -->
+      <form id="checkoutForm" onsubmit="handleCheckoutSubmit(event)" class="p-6 sm:p-8 space-y-6 max-h-[80vh] overflow-y-auto">
+        
+        <!-- Step 1: Data Pembeli -->
+        <div>
+          <h4 class="text-xs font-extrabold text-btm-orange uppercase tracking-wider mb-3 flex items-center gap-1.5">
+            <span class="w-5 h-5 rounded-full bg-btm-orange text-white flex items-center justify-center text-[10px]">1</span>
+            Data Penerima Paket
+          </h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Lengkap *</label>
+              <input type="text" id="buyerName" required placeholder="cth: Bagus Pratama" class="w-full px-3.5 py-2.5 text-xs border border-slate-300 rounded-xl focus:outline-none focus:border-btm-orange">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">No. WhatsApp / HP *</label>
+              <input type="tel" id="buyerPhone" required placeholder="cth: 08123456789" class="w-full px-3.5 py-2.5 text-xs border border-slate-300 rounded-xl focus:outline-none focus:border-btm-orange">
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Alamat Lengkap Pengiriman *</label>
+              <textarea id="buyerAddress" required rows="2" placeholder="Nama jalan, nomor rumah, RT/RW, kelurahan, kecamatan" class="w-full px-3.5 py-2.5 text-xs border border-slate-300 rounded-xl focus:outline-none focus:border-btm-orange"></textarea>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Kota / Kabupaten *</label>
+              <input type="text" id="buyerCity" required placeholder="cth: Surakarta / Jakarta Selatan" class="w-full px-3.5 py-2.5 text-xs border border-slate-300 rounded-xl focus:outline-none focus:border-btm-orange">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Kode Pos *</label>
+              <input type="text" id="buyerPostal" required placeholder="cth: 57139" class="w-full px-3.5 py-2.5 text-xs border border-slate-300 rounded-xl focus:outline-none focus:border-btm-orange">
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Layanan Kurir Pengiriman -->
+        <div class="border-t border-slate-200 pt-5">
+          <h4 class="text-xs font-extrabold text-btm-orange uppercase tracking-wider mb-3 flex items-center gap-1.5">
+            <span class="w-5 h-5 rounded-full bg-btm-orange text-white flex items-center justify-center text-[10px]">2</span>
+            Pilihan Kurir Pengiriman
+          </h4>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <label class="border-2 border-btm-orange bg-orange-50/40 p-3 rounded-xl cursor-pointer flex flex-col justify-between">
+              <div class="flex items-center gap-2">
+                <input type="radio" name="shippingCourier" value="JNE" checked onchange="updateShippingCost(0)" class="text-btm-orange">
+                <span class="font-bold text-xs text-slate-800">JNE Reguler</span>
+              </div>
+              <div class="text-[11px] text-emerald-600 font-bold mt-1">Gratis (Promo Jawa)</div>
+            </label>
+            <label class="border border-slate-200 p-3 rounded-xl cursor-pointer flex flex-col justify-between hover:border-slate-300">
+              <div class="flex items-center gap-2">
+                <input type="radio" name="shippingCourier" value="SiCepat" onchange="updateShippingCost(0)" class="text-btm-orange">
+                <span class="font-bold text-xs text-slate-800">SiCepat BEST</span>
+              </div>
+              <div class="text-[11px] text-emerald-600 font-bold mt-1">Gratis (Promo)</div>
+            </label>
+            <label class="border border-slate-200 p-3 rounded-xl cursor-pointer flex flex-col justify-between hover:border-slate-300">
+              <div class="flex items-center gap-2">
+                <input type="radio" name="shippingCourier" value="J&T" onchange="updateShippingCost(0)" class="text-btm-orange">
+                <span class="font-bold text-xs text-slate-800">J&T Express</span>
+              </div>
+              <div class="text-[11px] text-emerald-600 font-bold mt-1">Gratis (Promo)</div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Step 3: Metode Pembayaran -->
+        <div class="border-t border-slate-200 pt-5">
+          <h4 class="text-xs font-extrabold text-btm-orange uppercase tracking-wider mb-3 flex items-center gap-1.5">
+            <span class="w-5 h-5 rounded-full bg-btm-orange text-white flex items-center justify-center text-[10px]">3</span>
+            Metode Pembayaran
+          </h4>
+          <div class="space-y-2">
+            <label class="border border-slate-200 p-3.5 rounded-xl flex items-center justify-between cursor-pointer hover:border-btm-orange">
+              <div class="flex items-center gap-3">
+                <input type="radio" name="paymentMethod" value="Transfer Bank BCA" checked class="text-btm-orange">
+                <div>
+                  <div class="font-bold text-xs text-slate-800">Bank Central Asia (BCA)</div>
+                  <div class="text-[11px] text-slate-500">Transfer Manual / Mobile Banking</div>
+                </div>
+              </div>
+              <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-0.5 rounded">BCA</span>
+            </label>
+            <label class="border border-slate-200 p-3.5 rounded-xl flex items-center justify-between cursor-pointer hover:border-btm-orange">
+              <div class="flex items-center gap-3">
+                <input type="radio" name="paymentMethod" value="Transfer Bank Mandiri" class="text-btm-orange">
+                <div>
+                  <div class="font-bold text-xs text-slate-800">Bank Mandiri</div>
+                  <div class="text-[11px] text-slate-500">Livin' by Mandiri / ATM</div>
+                </div>
+              </div>
+              <span class="text-xs font-bold text-amber-600 bg-amber-50 px-2 py-0.5 rounded">MANDIRI</span>
+            </label>
+            <label class="border border-slate-200 p-3.5 rounded-xl flex items-center justify-between cursor-pointer hover:border-btm-orange">
+              <div class="flex items-center gap-3">
+                <input type="radio" name="paymentMethod" value="QRIS / GoPay / ShopeePay" class="text-btm-orange">
+                <div>
+                  <div class="font-bold text-xs text-slate-800">QRIS All Payment</div>
+                  <div class="text-[11px] text-slate-500">Scan via GoPay, OVO, ShopeePay, Dana, BCA Mobile</div>
+                </div>
+              </div>
+              <span class="text-xs font-bold text-slate-800 bg-slate-100 px-2 py-0.5 rounded">QRIS</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Order Summary Review -->
+        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-2 text-xs">
+          <div class="font-bold text-slate-800 text-sm mb-1">Ringkasan Biaya Pesanan:</div>
+          <div class="flex justify-between text-slate-600">
+            <span>Total Item Produk:</span>
+            <span id="checkoutSummaryItems">0 Pasang</span>
+          </div>
+          <div class="flex justify-between text-slate-600">
+            <span>Subtotal:</span>
+            <span id="checkoutSummarySubtotal">Rp 0</span>
+          </div>
+          <div class="flex justify-between text-emerald-600">
+            <span>Diskon:</span>
+            <span id="checkoutSummaryDiscount">- Rp 0</span>
+          </div>
+          <div class="flex justify-between text-slate-600">
+            <span>Biaya Pengiriman (Ongkir):</span>
+            <span class="text-emerald-600 font-bold">GRATIS</span>
+          </div>
+          <div class="flex justify-between text-base font-extrabold text-btm-navy pt-2 border-t border-slate-200">
+            <span>Total Tagihan Akhir:</span>
+            <span id="checkoutSummaryFinal" class="text-btm-orange">Rp 0</span>
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="w-full py-4 bg-btm-orange hover:bg-btm-orangeHover text-white font-extrabold rounded-2xl transition shadow-xl shadow-orange-500/30 flex items-center justify-center gap-2 text-sm">
+          <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+          <span>Konfirmasi Pesanan & Dapatkan Invoice</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. ORDER SUCCESS & INVOICE MODAL -->
+  <div id="invoiceModalBackdrop" class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl w-full max-w-lg shadow-2xl overflow-hidden p-6 sm:p-8 text-center space-y-5 my-8">
+      
+      <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto shadow-inner">
+        <i data-lucide="check" class="w-9 h-9 stroke-[3]"></i>
+      </div>
+
+      <div>
+        <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full uppercase tracking-wider">Transaksi Berhasil Dibuat</span>
+        <h3 class="text-2xl font-display text-btm-navy mt-2">TERIMA KASIH ATAS PESANAN ANDA!</h3>
+        <p class="text-slate-500 text-xs mt-1">Invoice pesanan resmi Anda telah tercatat langsung di sistem Born to Move.</p>
+      </div>
+
+      <!-- Invoice Box -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-left text-xs space-y-2.5">
+        <div class="flex justify-between pb-2 border-b border-slate-200">
+          <span class="text-slate-500">Nomor Invoice:</span>
+          <span id="invOrderId" class="font-mono font-bold text-slate-800">#BTM-20261118-8421</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-500">Nama Penerima:</span>
+          <span id="invBuyerName" class="font-bold text-slate-800">-</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-500">Metode Pembayaran:</span>
+          <span id="invPaymentMethod" class="font-bold text-btm-navy">-</span>
+        </div>
+        <div class="flex justify-between pb-2 border-b border-slate-200">
+          <span class="text-slate-500">Total Pembayaran:</span>
+          <span id="invTotalAmount" class="font-extrabold text-btm-orange text-sm">Rp 0</span>
+        </div>
+        
+        <!-- Bank Transfer Details -->
+        <div class="bg-white p-3 rounded-xl border border-slate-200 space-y-1">
+          <div class="text-[11px] text-slate-500 font-medium">Silakan transfer sesuai nominal ke rekening resmi:</div>
+          <div class="font-bold text-slate-900 text-sm">BCA: 015-888-2024</div>
+          <div class="text-xs text-slate-600">a.n. PT BORN TO MOVE INDONESIA</div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="space-y-2 pt-2">
+        <button onclick="sendOrderToWhatsApp()" class="w-full py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition flex items-center justify-center gap-2 text-xs shadow-md">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Konfirmasi Pesanan ke WhatsApp (0822-2863-4536)</span>
+        </button>
+        <button onclick="closeInvoiceModal()" class="w-full py-3 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold rounded-xl transition text-xs">
+          Selesai & Kembali ke Beranda
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. SIZE CHART GUIDE MODAL -->
+  <div id="sizeChartModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl w-full max-w-lg shadow-2xl p-6 sm:p-8 space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+        <div class="flex items-center gap-2">
+          <i data-lucide="ruler" class="w-5 h-5 text-btm-orange"></i>
+          <h3 class="font-bold text-lg text-slate-900 font-sans">Panduan Ukuran Sepatu (Size Chart)</h3>
+        </div>
+        <button onclick="closeSizeChartModal()" class="text-slate-400 hover:text-slate-700">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <p class="text-xs text-slate-500">
+        Ukur panjang telapak kaki Anda dari ujung tumit hingga ujung jari terpanjang menggunakan penggaris (dalam centimeter).
+      </p>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-left border border-slate-200 rounded-xl overflow-hidden">
+          <thead class="bg-btm-navy text-white uppercase text-[10px]">
+            <tr>
+              <th class="p-3">EU Size</th>
+              <th class="p-3">US Men</th>
+              <th class="p-3">UK</th>
+              <th class="p-3 font-bold text-btm-teal">Panjang Kaki (CM)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-slate-700">
+            <tr class="hover:bg-slate-50"><td class="p-3 font-bold">39</td><td class="p-3">6.5</td><td class="p-3">6.0</td><td class="p-3 font-bold">24.5 cm</td></tr>
+            <tr class="hover:bg-slate-50"><td class="p-3 font-bold">40</td><td class="p-3">7.0</td><td class="p-3">6.5</td><td class="p-3 font-bold">25.0 cm</td></tr>
+            <tr class="hover:bg-slate-50"><td class="p-3 font-bold">41</td><td class="p-3">8.0</td><td class="p-3">7.5</td><td class="p-3 font-bold">26.0 cm</td></tr>
+            <tr class="hover:bg-slate-50"><td class="p-3 font-bold">42</td><td class="p-3">8.5</td><td class="p-3">8.0</td><td class="p-3 font-bold">26.5 cm</td></tr>
+            <tr class="hover:bg-slate-50"><td class="p-3 font-bold">43</td><td class="p-3">9.5</td><td class="p-3">9.0</td><td class="p-3 font-bold">27.5 cm</td></tr>
+            <tr class="hover:bg-slate-50"><td class="p-3 font-bold">44</td><td class="p-3">10.0</td><td class="p-3">9.5</td><td class="p-3 font-bold">28.0 cm</td></tr>
+            <tr class="hover:bg-slate-50"><td class="p-3 font-bold">45</td><td class="p-3">11.0</td><td class="p-3">10.5</td><td class="p-3 font-bold">29.0 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="bg-orange-50 text-btm-orange text-xs p-3 rounded-xl flex items-center gap-2">
+        <i data-lucide="info" class="w-4 h-4 shrink-0"></i>
+        <span>Tips: Jika bentuk kaki Anda cenderung lebar (*wide feet*), kami sarankan naik 1 ukuran (*up-size*).</span>
+      </div>
+
+      <button onclick="closeSizeChartModal()" class="w-full py-3 bg-btm-navy text-white text-xs font-bold rounded-xl hover:bg-slate-800 transition">
+        Tutup Panduan
+      </button>
+    </div>
+  </div>
+
+  <!-- 5. SEARCH MODAL -->
+  <div id="searchModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden flex items-start justify-center pt-24 p-4">
+    <div class="bg-white rounded-3xl w-full max-w-xl shadow-2xl p-6 space-y-4">
+      <div class="flex items-center gap-3 border-b border-slate-200 pb-3">
+        <i data-lucide="search" class="w-5 h-5 text-slate-400"></i>
+        <input type="text" id="liveSearchInput" oninput="handleSearch(this.value)" placeholder="Cari nama sepatu (cth: Lunar, Noir, Trail)..." class="w-full text-sm font-semibold text-slate-800 focus:outline-none">
+        <button onclick="toggleSearchModal()" class="text-slate-400 hover:text-slate-700">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="searchResults" class="max-h-64 overflow-y-auto space-y-2 text-xs">
+        <div class="text-slate-400 text-center py-4">Ketik nama produk untuk mencari langsung...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- ==================== FRONTEND JAVASCRIPT APP LOGIC ====================== -->
+  <!-- ========================================================================= -->
+  <script src="js/products-data.js"></script>
+  <script>
+    // --- 1. PRODUCT DATABASE ---
+    const products = BTM_PRODUCTS.map(p => ({
+      ...p,
+      image: p.mainImage
+    }));
+
+    // --- 2. STATE MANAGEMENT ---
+    let cart = [];
+    try {
+      const saved = localStorage.getItem('btm_cart_items_v1');
+      if (saved) cart = JSON.parse(saved);
+    } catch (e) {
+      cart = [];
+    }
+
+    let selectedSizes = {}; // { productId: "42" }
+    let appliedDiscount = 0; // nominal diskon
+    let currentVoucherCode = "";
+    let lastGeneratedOrder = null;
+
+    // Format Rupiah Helper
+    function formatRupiah(amount) {
+      return new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', minimumFractionDigits: 0 }).format(amount);
+    }
+
+    // --- 3. RENDER PRODUCTS ---
+    function renderProducts(items) {
+      const container = document.getElementById('productGrid');
+      if (!items || items.length === 0) {
+        container.innerHTML = `<div class="col-span-full py-12 text-center text-slate-500 font-semibold">Tidak ada produk di kategori ini.</div>`;
+        return;
+      }
+
+      container.innerHTML = items.map(product => {
+        // default selected size
+        if (!selectedSizes[product.id]) {
+          selectedSizes[product.id] = product.sizes[0];
+        }
+
+        return `
+          <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            
+            <!-- Card Image Area -->
+            <div class="relative bg-slate-100 p-6 flex items-center justify-center overflow-hidden h-60">
+              <span class="absolute top-4 left-4 bg-btm-navy text-white text-[10px] font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider">
+                ${product.tag}
+              </span>
+              <button onclick="openSizeChartModal()" class="absolute top-4 right-4 bg-white/80 hover:bg-white text-slate-600 p-1.5 rounded-full transition" title="Panduan Ukuran">
+                <i data-lucide="ruler" class="w-4 h-4"></i>
+              </button>
+              
+              <a href="produk-detail.html?id=${product.id}" class="w-full h-full flex items-center justify-center">
+                <img src="${product.image}" 
+                     alt="${product.name}" 
+                     class="w-full h-44 object-contain group-hover:scale-110 transition duration-500">
+              </a>
+            </div>
+
+            <!-- Card Content Area -->
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+              
+              <div>
+                <!-- Brand & Category Badges -->
+                <div class="flex items-center justify-between gap-1 mb-1.5">
+                  <div class="flex items-center gap-1.5 flex-wrap">
+                    <span class="bg-slate-900 text-white font-extrabold px-2 py-0.5 rounded text-[10px] tracking-wider uppercase">${product.brand}</span>
+                    <span class="text-btm-orange font-bold text-[10px] uppercase tracking-wider">${product.categoryLabel}</span>
+                  </div>
+                  <span class="flex items-center gap-1 font-semibold text-amber-500 text-xs shrink-0">
+                    <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i> ${product.rating} (${product.reviewsCount})
+                  </span>
+                </div>
+
+                <!-- Product Name -->
+                <h3 class="font-bold text-slate-900 text-lg group-hover:text-btm-orange transition leading-snug">
+                  <a href="produk-detail.html?id=${product.id}">${product.name}</a>
+                </h3>
+                <p class="text-xs text-slate-500 line-clamp-2 mt-1 leading-relaxed">
+                  ${product.description}
+                </p>
+              </div>
+
+              <!-- Size Selector Buttons -->
+              <div>
+                <div class="text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-2 flex justify-between">
+                  <span>Pilih Ukuran:</span>
+                  <span class="text-btm-orange font-mono font-bold" id="size-label-${product.id}">Size ${selectedSizes[product.id]}</span>
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  ${product.sizes.map(size => `
+                    <button onclick="selectProductSize(${product.id}, '${size}')" 
+                            id="btn-size-${product.id}-${size}"
+                            class="px-2.5 py-1 text-xs font-bold rounded-lg border transition ${selectedSizes[product.id] === size ? 'bg-btm-navy text-white border-btm-navy' : 'bg-slate-100 text-slate-700 border-slate-200 hover:border-slate-400'}">
+                      ${size}
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Pricing & Action Buttons -->
+              <div class="pt-3 border-t border-slate-100">
+                <div class="flex items-baseline justify-between mb-3">
+                  <div>
+                    <span class="text-xs text-slate-400 line-through">${formatRupiah(product.originalPrice)}</span>
+                    <div class="text-xl font-extrabold text-slate-900">${formatRupiah(product.price)}</div>
+                  </div>
+                  <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">Hemat 20%</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2">
+                  <button onclick="addToCart(${product.id})" class="w-full py-2.5 bg-slate-100 hover:bg-btm-navy hover:text-white text-btm-navy font-bold rounded-xl text-xs transition flex items-center justify-center gap-1.5">
+                    <i data-lucide="plus" class="w-4 h-4"></i>
+                    <span>Keranjang</span>
+                  </button>
+                  <button onclick="buyNowDirect(${product.id})" class="w-full py-2.5 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow">
+                    <span>Beli Sekarang</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // Select Size in Product Card
+    function selectProductSize(productId, size) {
+      selectedSizes[productId] = size;
+      const label = document.getElementById(`size-label-${productId}`);
+      if (label) label.textContent = `Size ${size}`;
+
+      const product = products.find(p => p.id === productId);
+      if (product) {
+        product.sizes.forEach(s => {
+          const btn = document.getElementById(`btn-size-${productId}-${s}`);
+          if (btn) {
+            if (s === size) {
+              btn.className = "px-2.5 py-1 text-xs font-bold rounded-lg border transition bg-btm-navy text-white border-btm-navy";
+            } else {
+              btn.className = "px-2.5 py-1 text-xs font-bold rounded-lg border transition bg-slate-100 text-slate-700 border-slate-200 hover:border-slate-400";
+            }
+          }
+        });
+      }
+    }
+
+    // --- DUAL FILTER LOGIC: BRAND & KATEGORI SEPATU ---
+    let activeBrandFilter = 'all';
+    let activeCatFilter = 'all';
+
+    function setBrandFilter(brand) {
+      activeBrandFilter = brand;
+      document.querySelectorAll('.brand-filter-btn').forEach(btn => {
+        btn.className = "brand-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition";
+      });
+      const activeBtn = document.getElementById(`brand-btn-${brand}`);
+      if (activeBtn) {
+        activeBtn.className = "brand-filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-btm-navy text-white shadow transition";
+      }
+      applyDualFilters();
+    }
+
+    function setCatFilter(cat) {
+      activeCatFilter = cat;
+      document.querySelectorAll('.cat-filter-btn').forEach(btn => {
+        btn.className = "cat-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition";
+      });
+      const activeBtn = document.getElementById(`cat-btn-${cat}`);
+      if (activeBtn) {
+        activeBtn.className = "cat-filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-bold bg-btm-orange text-white shadow transition";
+      }
+      applyDualFilters();
+    }
+
+    function applyDualFilters() {
+      let filtered = products;
+
+      if (activeBrandFilter !== 'all') {
+        filtered = filtered.filter(p => p.brandSlug === activeBrandFilter);
+      }
+      if (activeCatFilter !== 'all') {
+        filtered = filtered.filter(p => p.category === activeCatFilter);
+      }
+
+      const brandObj = BTM_BRANDS.find(b => b.slug === activeBrandFilter);
+      const catObj = BTM_CATEGORIES.find(c => c.id === activeCatFilter);
+      const brandName = brandObj ? brandObj.name : "Semua Brand";
+      const catName = catObj ? catObj.name : "Semua Kategori";
+
+      const indicator = document.getElementById('filterIndicatorText');
+      if (indicator) {
+        indicator.textContent = `${brandName} • ${catName} (${filtered.length} Produk Ditemukan)`;
+      }
+
+      renderProducts(filtered);
+    }
+
+    function resetFilters() {
+      setBrandFilter('all');
+      setCatFilter('all');
+    }
+
+    // Backward compatibility alias
+    function filterProducts(category) {
+      setCatFilter(category);
+    }
+
+    // --- 4. CART LOGIC ---
+    function addToCart(productId) {
+      const product = products.find(p => p.id === productId);
+      if (!product) return;
+
+      const size = selectedSizes[productId] || product.sizes[0];
+      const cartItemId = `${product.id}-${size}`;
+
+      const existing = cart.find(item => item.cartItemId === cartItemId);
+      if (existing) {
+        existing.quantity += 1;
+      } else {
+        cart.push({
+          cartItemId: cartItemId,
+          productId: product.id,
+          name: product.name,
+          price: product.price,
+          size: size,
+          image: product.image,
+          quantity: 1
+        });
+      }
+
+      updateCartUI();
+      openCartDrawer();
+    }
+
+    function quickAddToCart(productId, size) {
+      selectedSizes[productId] = size;
+      addToCart(productId);
+    }
+
+    function buyNowDirect(productId) {
+      addToCart(productId);
+      openCheckoutModal();
+    }
+
+    function updateCartQuantity(cartItemId, delta) {
+      const item = cart.find(i => i.cartItemId === cartItemId);
+      if (!item) return;
+
+      item.quantity += delta;
+      if (item.quantity <= 0) {
+        cart = cart.filter(i => i.cartItemId !== cartItemId);
+      }
+      updateCartUI();
+    }
+
+    function removeCartItem(cartItemId) {
+      cart = cart.filter(i => i.cartItemId !== cartItemId);
+      updateCartUI();
+    }
+
+    function calculateCartTotals() {
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+      const total = Math.max(0, subtotal - appliedDiscount);
+      return { subtotal, total };
+    }
+
+    function updateCartUI() {
+      try {
+        localStorage.setItem('btm_cart_items_v1', JSON.stringify(cart));
+      } catch (e) {}
+
+      const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+      document.getElementById('cartCountBadge').textContent = totalItems;
+      document.getElementById('cartDrawerCount').textContent = totalItems;
+
+      const container = document.getElementById('cartItemsList');
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="h-64 flex flex-col items-center justify-center text-center text-slate-400 space-y-3">
+            <i data-lucide="shopping-bag" class="w-12 h-12 stroke-1"></i>
+            <p class="text-sm font-semibold text-slate-600">Keranjang Belanja Masih Kosong</p>
+            <p class="text-xs text-slate-400">Pilih sepatu favorit Anda dan rasakan langkah ringannya!</p>
+          </div>
+        `;
+        document.getElementById('btnProceedCheckout').disabled = true;
+        document.getElementById('btnProceedCheckout').classList.add('opacity-50', 'cursor-not-allowed');
+      } else {
+        container.innerHTML = cart.map(item => `
+          <div class="flex items-center gap-3 bg-slate-50 p-3 rounded-2xl border border-slate-200">
+            <img src="${item.image}" alt="${item.name}" class="w-16 h-16 object-contain bg-white rounded-xl p-1 border">
+            <div class="flex-1 min-w-0">
+              <h4 class="text-xs font-bold text-slate-800 truncate">${item.name}</h4>
+              <div class="text-[11px] text-slate-500 font-semibold mt-0.5">Ukuran: <span class="text-btm-navy font-bold">Size ${item.size}</span></div>
+              <div class="text-xs font-extrabold text-btm-orange mt-1">${formatRupiah(item.price)}</div>
+            </div>
+            
+            <!-- Quantity Stepper -->
+            <div class="flex items-center gap-1.5 bg-white border border-slate-200 rounded-lg p-1">
+              <button onclick="updateCartQuantity('${item.cartItemId}', -1)" class="w-6 h-6 flex items-center justify-center text-slate-600 hover:bg-slate-100 rounded font-bold text-xs">-</button>
+              <span class="w-5 text-center text-xs font-bold text-slate-800">${item.quantity}</span>
+              <button onclick="updateCartQuantity('${item.cartItemId}', 1)" class="w-6 h-6 flex items-center justify-center text-slate-600 hover:bg-slate-100 rounded font-bold text-xs">+</button>
+            </div>
+
+            <!-- Remove Button -->
+            <button onclick="removeCartItem('${item.cartItemId}')" class="text-slate-400 hover:text-red-500 p-1" title="Hapus">
+              <i data-lucide="trash-2" class="w-4 h-4"></i>
+            </button>
+          </div>
+        `).join('');
+
+        document.getElementById('btnProceedCheckout').disabled = false;
+        document.getElementById('btnProceedCheckout').classList.remove('opacity-50', 'cursor-not-allowed');
+      }
+
+      const { subtotal, total } = calculateCartTotals();
+      document.getElementById('cartSubtotalText').textContent = formatRupiah(subtotal);
+      document.getElementById('cartDiscountText').textContent = `- ${formatRupiah(appliedDiscount)}`;
+      document.getElementById('cartTotalText').textContent = formatRupiah(total);
+
+      lucide.createIcons();
+    }
+
+    function applyVoucher() {
+      const code = document.getElementById('voucherInput').value.trim().toUpperCase();
+      const alertBox = document.getElementById('voucherAlert');
+      
+      if (code === "BORNTOMOVE" || code === "BTM10") {
+        const { subtotal } = calculateCartTotals();
+        appliedDiscount = Math.round(subtotal * 0.1); // diskon 10%
+        currentVoucherCode = code;
+        alertBox.textContent = `✓ Voucher ${code} aktif! Diskon 10% (${formatRupiah(appliedDiscount)}) diterapkan.`;
+        alertBox.className = "text-[11px] font-semibold text-emerald-600 block";
+      } else {
+        alertBox.textContent = `✕ Kode voucher tidak valid. Coba gunakan 'BORNTOMOVE'`;
+        alertBox.className = "text-[11px] font-semibold text-red-500 block";
+      }
+      updateCartUI();
+    }
+
+    // --- 5. MODAL & DRAWER TOGGLES ---
+    function toggleCartDrawer() {
+      const drawer = document.getElementById('cartDrawer');
+      const backdrop = document.getElementById('cartDrawerBackdrop');
+      
+      if (drawer.classList.contains('translate-x-full')) {
+        openCartDrawer();
+      } else {
+        closeCartDrawer();
+      }
+    }
+
+    function openCartDrawer() {
+      const drawer = document.getElementById('cartDrawer');
+      const backdrop = document.getElementById('cartDrawerBackdrop');
+      backdrop.classList.remove('hidden');
+      setTimeout(() => drawer.classList.remove('translate-x-full'), 10);
+    }
+
+    function closeCartDrawer() {
+      const drawer = document.getElementById('cartDrawer');
+      const backdrop = document.getElementById('cartDrawerBackdrop');
+      drawer.classList.add('translate-x-full');
+      setTimeout(() => backdrop.classList.add('hidden'), 300);
+    }
+
+    function openCheckoutModal() {
+      if (cart.length === 0) {
+        alert("Keranjang Anda masih kosong. Silakan pilih produk terlebih dahulu.");
+        return;
+      }
+      closeCartDrawer();
+      
+      const { subtotal, total } = calculateCartTotals();
+      const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+
+      document.getElementById('checkoutSummaryItems').textContent = `${totalItems} Pasang Produk`;
+      document.getElementById('checkoutSummarySubtotal').textContent = formatRupiah(subtotal);
+      document.getElementById('checkoutSummaryDiscount').textContent = `- ${formatRupiah(appliedDiscount)}`;
+      document.getElementById('checkoutSummaryFinal').textContent = formatRupiah(total);
+
+      document.getElementById('checkoutModalBackdrop').classList.remove('hidden');
+    }
+
+    function closeCheckoutModal() {
+      document.getElementById('checkoutModalBackdrop').classList.add('hidden');
+    }
+
+    function openSizeChartModal() {
+      document.getElementById('sizeChartModal').classList.remove('hidden');
+    }
+
+    function closeSizeChartModal() {
+      document.getElementById('sizeChartModal').classList.add('hidden');
+    }
+
+    function toggleSearchModal() {
+      const modal = document.getElementById('searchModal');
+      modal.classList.toggle('hidden');
+      if (!modal.classList.contains('hidden')) {
+        document.getElementById('liveSearchInput').focus();
+      }
+    }
+
+    function handleSearch(query) {
+      const resultsContainer = document.getElementById('searchResults');
+      if (!query || query.trim() === "") {
+        resultsContainer.innerHTML = `<div class="text-slate-400 text-center py-4">Ketik nama produk untuk mencari langsung...</div>`;
+        return;
+      }
+
+      const match = products.filter(p => p.name.toLowerCase().includes(query.toLowerCase()));
+      if (match.length === 0) {
+        resultsContainer.innerHTML = `<div class="text-slate-500 text-center py-4 font-semibold">Tidak ditemukan produk '${query}'.</div>`;
+      } else {
+        resultsContainer.innerHTML = match.map(p => `
+          <div onclick="toggleSearchModal(); addToCart(${p.id});" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-100 cursor-pointer border border-slate-100">
+            <img src="${p.image}" alt="${p.name}" class="w-12 h-12 object-contain bg-white rounded-lg">
+            <div class="flex-1">
+              <div class="font-bold text-slate-800 text-xs">${p.name}</div>
+              <div class="text-btm-orange font-bold text-xs">${formatRupiah(p.price)}</div>
+            </div>
+            <span class="text-[10px] font-bold bg-btm-navy text-white px-2 py-1 rounded">Beli</span>
+          </div>
+        `).join('');
+      }
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+
+    // --- 6. CHECKOUT FORM SUBMISSION & INVOICE GENERATOR ---
+    function handleCheckoutSubmit(event) {
+      event.preventDefault();
+
+      const buyerName = document.getElementById('buyerName').value.trim();
+      const buyerPhone = document.getElementById('buyerPhone').value.trim();
+      const buyerAddress = document.getElementById('buyerAddress').value.trim();
+      const buyerCity = document.getElementById('buyerCity').value.trim();
+      const buyerPostal = document.getElementById('buyerPostal').value.trim();
+      const courier = document.querySelector('input[name="shippingCourier"]:checked').value;
+      const paymentMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+
+      const { subtotal, total } = calculateCartTotals();
+      const randomOrderId = `#BTM-${new Date().getFullYear()}${String(new Date().getMonth()+1).padStart(2, '0')}${String(new Date().getDate()).padStart(2, '0')}-${Math.floor(1000 + Math.random() * 9000)}`;
+
+      // Save order state
+      lastGeneratedOrder = {
+        orderId: randomOrderId,
+        buyerName,
+        buyerPhone,
+        buyerAddress: `${buyerAddress}, ${buyerCity} ${buyerPostal}`,
+        courier,
+        paymentMethod,
+        items: [...cart],
+        subtotal,
+        discount: appliedDiscount,
+        total
+      };
+
+      // Populate Invoice Modal
+      document.getElementById('invOrderId').textContent = randomOrderId;
+      document.getElementById('invBuyerName').textContent = buyerName;
+      document.getElementById('invPaymentMethod').textContent = paymentMethod;
+      document.getElementById('invTotalAmount').textContent = formatRupiah(total);
+
+      // Close Checkout & Open Invoice
+      closeCheckoutModal();
+      document.getElementById('invoiceModalBackdrop').classList.remove('hidden');
+
+      // Empty Cart after successful transaction
+      cart = [];
+      appliedDiscount = 0;
+      updateCartUI();
+    }
+
+    function closeInvoiceModal() {
+      document.getElementById('invoiceModalBackdrop').classList.add('hidden');
+    }
+
+    const BTM_WHATSAPP_NUMBER = "6282228634536";
+    const BTM_WHATSAPP_URL = "https://wa.me/6282228634536";
+    const BTM_INSTAGRAM_DM_URL = "https://ig.me/m/caluci.store";
+    const BTM_INSTAGRAM_PROFILE_URL = "https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==";
+    const BTM_INSTAGRAM_URL = BTM_INSTAGRAM_DM_URL;
+
+    function sendOrderToWhatsApp() {
+      if (!lastGeneratedOrder) {
+        window.open(BTM_WHATSAPP_URL, '_blank');
+        return;
+      }
+
+      const itemsText = lastGeneratedOrder.items.map((i, idx) => 
+        `${idx + 1}. ${i.name} (Size: ${i.size}) x${i.quantity} = ${formatRupiah(i.price * i.quantity)}`
+      ).join('\n');
+
+      const waMessage = 
+`Halo Admin Born to Move, saya ingin konfirmasi pesanan dari website:
+No. Invoice: ${lastGeneratedOrder.orderId}
+
+Data Penerima:
+Nama: ${lastGeneratedOrder.buyerName}
+No. HP: ${lastGeneratedOrder.buyerPhone}
+Alamat: ${lastGeneratedOrder.buyerAddress}
+Kurir: ${lastGeneratedOrder.courier} (Gratis Ongkir)
+
+Rincian Produk:
+${itemsText}
+
+Total Tagihan: ${formatRupiah(lastGeneratedOrder.total)}
+Metode Pembayaran: ${lastGeneratedOrder.paymentMethod}
+
+Mohon segera diproses untuk pengiriman. Terima kasih!`;
+
+      try {
+        navigator.clipboard.writeText(waMessage);
+      } catch (err) {}
+
+      const waUrl = `https://api.whatsapp.com/send?phone=${BTM_WHATSAPP_NUMBER}&text=${encodeURIComponent(waMessage)}`;
+      window.open(waUrl, '_blank');
+    }
+
+    function sendOrderToInstagram() {
+      sendOrderToWhatsApp();
+    }
+
+    function btmAddToCart(productId, size = '42', quantity = 1) {
+      for (let i = 0; i < quantity; i++) {
+        quickAddToCart(productId, size);
+      }
+    }
+
+    // --- EDITORIAL HIGHLIGHT SEPATU DATA & ANIMATION ---
+    const HIGHLIGHT_SHOES = [
+      {
+        id: 1,
+        brand: "NIKE",
+        category: "Road Running",
+        title: "Air Zoom Pegasus 41",
+        desc: "Bantalan ganda Air Zoom dan busa ReactX untuk sensasi langkah melayang & dorongan eksplosif.",
+        priceFormatted: "Rp 2.099.000",
+        image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 10,
+        brand: "ADIDAS",
+        category: "Sneakers Casual",
+        title: "Samba OG Classic",
+        desc: "Siluet streetwear legendaris berbahan kulit premium dengan sol karet gum anti-slip sepanjang masa.",
+        priceFormatted: "Rp 1.700.000",
+        image: "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 16,
+        brand: "NEW BALANCE",
+        category: "Sneakers Casual",
+        title: "NB 550 Vintage",
+        desc: "Gaya basket klasik era 1989 yang timeless dengan detail kulit berkelas dan kenyamanan harian optimal.",
+        priceFormatted: "Rp 1.999.000",
+        image: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 19,
+        brand: "PUMA",
+        category: "Road Running",
+        title: "Velocity Nitro 3",
+        desc: "Busa Nitro berinfus nitrogen super membal berpadu outsole PUMAGRIP berdaya cengkeram tertinggi.",
+        priceFormatted: "Rp 1.899.000",
+        image: "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 25,
+        brand: "HOKA",
+        category: "Road Running",
+        title: "Clifton 9 Ultra Plush",
+        desc: "Bantalan maksimalis ultra-tebal pelindung lutut dengan geometri Meta-Rocker otomatis.",
+        priceFormatted: "Rp 2.599.000",
+        image: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 34,
+        brand: "ASICS",
+        category: "Sneakers Casual",
+        title: "Gel-Kayano 14",
+        desc: "Estetika lari Y2K dengan teknologi PureGEL paling halus dan sistem stabilitas TRUSSTIC Jepang.",
+        priceFormatted: "Rp 2.399.000",
+        image: "https://images.unsplash.com/photo-1579338559194-a162d19bf842?auto=format&fit=crop&w=900&q=85"
+      }
+    ];
+
+    function buildHighlightCard(item, index) {
+      const floatClass = index % 2 === 0 ? 'editorial-float-odd' : 'editorial-float-even';
+      const delaySec = (index % 6) * 0.55;
+      return `
+        <div class="editorial-card ${floatClass} group relative w-[255px] sm:w-[275px] lg:w-[290px] h-[415px] sm:h-[455px] shrink-0 rounded-[24px] overflow-hidden border border-white/15 bg-slate-900 shadow-[0_22px_50px_-12px_rgba(0,0,0,0.75)] transition-all duration-500 hover:scale-[1.03] hover:border-white/40 hover:shadow-[0_30px_60px_-10px_rgba(255,84,0,0.35)]" style="animation-delay: -${delaySec}s;">
+          <img src="${item.image}" alt="${item.brand} ${item.title}" class="editorial-img-motion absolute inset-0 w-full h-full object-cover transition-transform duration-700" loading="lazy">
+          
+          <!-- Animated Specular Light Sweep -->
+          <div class="pointer-events-none absolute inset-0 overflow-hidden">
+            <div class="editorial-sheen absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/15 to-transparent" style="animation-delay: ${index * 0.9}s;"></div>
+          </div>
+
+          <!-- Editorial Dark Gradient Overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/45 to-black/15 group-hover:from-[#1f0711]/95 transition-colors duration-500"></div>
+
+          <!-- Top Minimal Brand Badge -->
+          <div class="absolute top-4 left-4 z-10">
+            <span class="px-3 py-1 rounded-full bg-black/35 backdrop-blur-md border border-white/20 text-[10px] font-bold tracking-[0.2em] uppercase text-white/95">${item.brand}</span>
+          </div>
+
+          <!-- Bottom Editorial Copy & Explore Button -->
+          <div class="absolute bottom-0 inset-x-0 p-5 sm:p-6 z-10">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-[10px] uppercase tracking-[0.18em] text-amber-300/90 font-semibold">${item.category}</span>
+              <span class="text-[11px] font-extrabold text-amber-300">${item.priceFormatted}</span>
+            </div>
+            <h3 class="font-serif italic text-2xl sm:text-[26px] font-bold text-white leading-[1.15] drop-shadow-md">
+              ${item.title}
+            </h3>
+            <p class="text-xs text-slate-200/90 leading-relaxed mt-2 line-clamp-2">
+              ${item.desc}
+            </p>
+            <div class="mt-4 flex items-center gap-2.5">
+              <a href="produk-detail.html?id=${item.id}" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/20 hover:bg-white text-white hover:text-slate-900 backdrop-blur-md border border-white/35 text-[11px] font-bold tracking-[0.14em] uppercase transition-all duration-300 shadow-lg">
+                <span>EXPLORE</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1"></i>
+              </a>
+              <button onclick="quickAddToCart(${item.id}, '42')" title="Tambah ke Keranjang (Size 42)" class="w-9 h-9 rounded-full bg-white/15 hover:bg-btm-orange text-white backdrop-blur-md border border-white/30 flex items-center justify-center transition-all duration-300 shadow-lg">
+                <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderHighlightShowcase() {
+      const track = document.getElementById('highlightTrack');
+      if (!track) return;
+      const allCards = [...HIGHLIGHT_SHOES, ...HIGHLIGHT_SHOES];
+      track.innerHTML = allCards.map((item, idx) => buildHighlightCard(item, idx)).join('');
+    }
+
+    function toggleHighlightMotion() {
+      const track = document.getElementById('highlightTrack');
+      const label = document.getElementById('toggleHighlightLabel');
+      const icon = document.getElementById('toggleHighlightIcon');
+      if (!track || !label) return;
+
+      const isPaused = track.classList.toggle('is-paused');
+      label.textContent = isPaused ? 'Putar Animasi' : 'Jeda Animasi';
+      if (icon) {
+        icon.setAttribute('data-lucide', isPaused ? 'play' : 'pause');
+        lucide.createIcons();
+      }
+    }
+
+    // --- INITIALIZE ON PAGE LOAD ---
+    document.addEventListener('DOMContentLoaded', () => {
+      renderHighlightShowcase();
+      renderProducts(products);
+      updateCartUI();
+      lucide.createIcons();
+    });
+
+    window.addEventListener('focus', () => {
+      try {
+        const saved = localStorage.getItem('btm_cart_items_v1');
+        if (saved) cart = JSON.parse(saved);
+        updateCartUI();
+      } catch (e) {}
+    });
+  </script>
+
+  <!-- Floating Back-to-Top & WhatsApp Direct Action -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col items-center gap-2.5">
+    <a href="#" aria-label="Kembali ke Atas" class="w-10 h-10 rounded-full bg-slate-900/80 hover:bg-btm-orange text-white backdrop-blur-md border border-white/25 shadow-lg flex items-center justify-center transition transform hover:-translate-y-0.5">
+      <i data-lucide="arrow-up" class="w-4 h-4"></i>
+    </a>
+    <a href="https://wa.me/6282228634536" target="_blank" title="Chat WhatsApp Born to Move (0822-2863-4536)" class="w-13 h-13 p-3.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-2xl shadow-emerald-500/40 flex items-center justify-center transition transform hover:scale-110">
+      <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+  </div>
+</body>
+</html>

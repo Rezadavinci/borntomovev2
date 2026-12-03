@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang Kami – Born to Move | Brand Sepatu Performa Asal Solo</title>
+  <meta name="description" content="Kisah perjalanan Born to Move (BTM), brand sepatu performa olahraga asal Banjarsari, Surakarta. Mengembangkan teknologi bantalan PEBAX dan pelat karbon untuk pelari Indonesia.">
+  
+  <!-- Google Fonts: Inter & Bebas Neue -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            btm: {
+              navy: '#0b132b',
+              dark: '#070b19',
+              blue: '#1c2541',
+              orange: '#ff5400',
+              orangeHover: '#e04a00',
+              teal: '#00f5d4',
+              gray: '#f4f6fb',
+              muted: '#64748b'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Bebas Neue', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-btm-orange selection:text-white flex flex-col min-h-screen">
+
+  <!-- ==================== TOP BAR ==================== -->
+  <div class="bg-btm-dark text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-3">
+        <span class="bg-btm-orange text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">Official Guarantee</span>
+        <span>🔥 100% Original & Garansi Tukar Ukuran 7 Hari Bebas Biaya</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="kontak.html" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-btm-orange"></i>
+          <span>Banjarsari, Surakarta</span>
+        </a>
+        <a href="https://wa.me/6282228634536" target="_blank" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span>WA: 0822-2863-4536</span>
+        </a>
+        <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="instagram" class="w-3.5 h-3.5 text-pink-400"></i>
+          <span>@caluci.store</span>
+        </a>
+        <button onclick="openSizeChartModal()" class="hover:text-btm-orange transition flex items-center gap-1">
+          <i data-lucide="ruler" class="w-3.5 h-3.5"></i>
+          <span>Panduan Ukuran</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-2.5 group">
+        <div class="w-11 h-11 rounded-xl bg-btm-navy flex items-center justify-center text-btm-orange group-hover:scale-105 transition shadow-md">
+          <i data-lucide="zap" class="w-6 h-6 stroke-[2.5]"></i>
+        </div>
+        <div>
+          <span class="font-display text-3xl tracking-wider text-btm-navy block leading-none">BORN TO MOVE</span>
+          <span class="text-[10px] uppercase font-bold tracking-widest text-btm-orange -mt-0.5 block">Official Store</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center gap-7 font-semibold text-sm text-slate-700">
+        <a href="index.html" class="hover:text-btm-orange transition py-1">Beranda</a>
+        
+        <!-- Brand Sepatu Dropdown -->
+        <div class="relative group">
+          <a href="koleksi.html" class="hover:text-btm-orange transition py-1 flex items-center gap-1">
+            <span>Brand Sepatu</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform duration-200"></i>
+          </a>
+          <div class="absolute left-0 top-full pt-2 w-72 hidden group-hover:block z-50">
+            <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 p-3 space-y-1 text-xs">
+              <a href="koleksi.html?brand=nike" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-black"></span>NIKE (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <a href="koleksi.html?brand=adidas" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-blue-600"></span>ADIDAS (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <a href="koleksi.html?brand=new-balance" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-red-600"></span>NEW BALANCE (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <a href="koleksi.html?brand=puma" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-amber-600"></span>PUMA (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <a href="koleksi.html?brand=hoka" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-cyan-600"></span>HOKA (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <a href="koleksi.html?brand=asics" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 transition font-bold text-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>ASICS (6 Kategori)</span>
+                <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+              </a>
+              <div class="pt-2 border-t border-slate-100">
+                <a href="koleksi.html" class="block text-center py-2 bg-btm-navy text-white font-bold rounded-xl hover:bg-btm-orange transition">
+                  Katalog Semua Brand (36 Sepatu)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="koleksi.html" class="hover:text-btm-orange transition py-1">Katalog Lengkap</a>
+        <a href="tentang-kami.html" class="text-btm-orange transition py-1 border-b-2 border-btm-orange">Tentang Kami</a>
+        <a href="blog.html" class="hover:text-btm-orange transition py-1">Edukasi & Blog</a>
+        <a href="garansi-retur.html" class="hover:text-btm-orange transition py-1">Garansi Retur</a>
+        <a href="kontak.html" class="hover:text-btm-orange transition py-1">Kontak</a>
+      </nav>
+
+      <!-- Right Actions (Cart & Button) -->
+      <div class="flex items-center gap-3">
+        <button onclick="openCartDrawer()" aria-label="Keranjang Belanja" class="relative p-2.5 rounded-full bg-slate-100 text-btm-navy hover:bg-btm-navy hover:text-white transition flex items-center gap-2 px-3.5">
+          <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+          <span class="hidden sm:inline text-xs font-bold font-sans">Keranjang</span>
+          <span id="cartCountBadge" class="absolute -top-1.5 -right-1.5 bg-btm-orange text-white text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow">0</span>
+        </button>
+
+        <a href="koleksi.html" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 bg-btm-orange hover:bg-btm-orangeHover text-white text-xs font-bold rounded-xl transition shadow">
+          <span>Belanja Sekarang</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION: BRAND STORY ==================== -->
+  <section class="bg-btm-navy text-white relative overflow-hidden py-20 lg:py-28">
+    <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-btm-orange/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -left-20 -top-20 w-96 h-96 bg-btm-teal/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-slate-800/80 border border-slate-700/80 px-3.5 py-1.5 rounded-full text-xs font-semibold text-btm-teal">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-btm-orange"></i>
+            <span>Lahir & Dikembangkan di Surakarta, Indonesia</span>
+          </div>
+
+          <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl leading-none text-white">
+            KITA LAHIR <br>
+            <span class="text-btm-orange">UNTUK TERUS BERGERAK.</span>
+          </h1>
+
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
+            Born to Move (BTM) berawal dari keyakinan sederhana di jalanan kota Solo: setiap manusia memiliki potensi gerak tak terbatas. Kami merancang perlengkapan performa berstandar internasional tanpa kompromi, agar setiap langkah pelari Indonesia lebih ringan, cepat, dan percaya diri.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="koleksi.html" class="px-6 py-3.5 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold text-xs uppercase tracking-wider rounded-xl transition shadow-lg flex items-center gap-2">
+              <span>Jelajahi Koleksi Sepatu</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="#komunitas" class="px-6 py-3.5 bg-slate-800/80 hover:bg-slate-700 text-slate-200 font-bold text-xs uppercase tracking-wider rounded-xl transition border border-slate-700 flex items-center gap-2">
+              <i data-lucide="users" class="w-4 h-4 text-btm-teal"></i>
+              <span>Gabung BTM Running Club</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900 group">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=80" 
+                 alt="Born to Move Running Culture" class="w-full h-96 lg:h-[460px] object-cover group-hover:scale-105 transition duration-700 opacity-80">
+            <div class="absolute inset-0 bg-gradient-to-t from-btm-navy via-transparent to-transparent"></div>
+            
+            <div class="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-slate-900/90 backdrop-blur-md border border-slate-700/80 text-xs space-y-1">
+              <div class="text-btm-orange font-bold uppercase tracking-widest text-[10px]">Filosofi Gerak</div>
+              <p class="text-slate-200 font-semibold italic">"Bukan tentang seberapa jauh jaraknya, tapi keberanian untuk mengambil langkah pertama."</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MILESTONE / STATS ==================== -->
+  <section class="bg-white py-12 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-slate-100">
+        
+        <div class="p-4">
+          <div class="font-display text-4xl sm:text-5xl text-btm-navy">100%</div>
+          <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mt-1">Teknologi Lokal Bersaing</p>
+        </div>
+
+        <div class="p-4">
+          <div class="font-display text-4xl sm:text-5xl text-btm-orange">14+</div>
+          <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mt-1">Koleksi Sepatu & Apparel</p>
+        </div>
+
+        <div class="p-4">
+          <div class="font-display text-4xl sm:text-5xl text-btm-teal">7 HARI</div>
+          <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mt-1">Garansi Tukar Ukuran Gratis</p>
+        </div>
+
+        <div class="p-4">
+          <div class="font-display text-4xl sm:text-5xl text-btm-navy">1.200+</div>
+          <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mt-1">Member BTM Running Club</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3 PILAR UTAMA BORN TO MOVE ==================== -->
+  <section class="py-20 bg-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="bg-orange-100 text-btm-orange text-xs font-extrabold px-3.5 py-1 rounded-full uppercase tracking-wider">Komitmen Kami</span>
+        <h2 class="font-display text-4xl sm:text-5xl text-btm-navy mt-3">3 PILAR UTAMA BORN TO MOVE</h2>
+        <p class="text-slate-600 text-sm mt-2">
+          Fondasi yang menuntun kami dalam setiap proses riset bantalan, penjahitan bahan, hingga pengiriman ke tangan Anda.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Pilar 1 -->
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-orange-50 text-btm-orange flex items-center justify-center font-display text-2xl">
+              01
+            </div>
+            <h3 class="font-bold text-xl text-slate-900 font-sans">Kualitas Tanpa Kompromi</h3>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+              Kami menolak jalan pintas material murah. Dari busa *Supercritical PEBAX*, pelat karbon elastis, hingga benang rajut berdaya tahan tinggi, setiap komponen diuji secara mekanis dan di lapangan aspal untuk daya cengkeram dan kenyamanan tertinggi.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-btm-orange flex items-center gap-1">
+            <span>Uji Lab Biomekanik</span>
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+          </div>
+        </div>
+
+        <!-- Pilar 2 -->
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center font-display text-2xl">
+              02
+            </div>
+            <h3 class="font-bold text-xl text-slate-900 font-sans">Inovasi yang Relevan & Terjangkau</h3>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+              Sepatu berteknologi mutakhir tidak boleh eksklusif hanya untuk segelintir atlet elite dengan harga jutaan tak terjangkau. Kami memangkas rantai distribusi panjang agar pelari di seluruh Indonesia bisa merasakan sepatu balap berpelat karbon dengan harga rasional.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-teal-700 flex items-center gap-1">
+            <span>Harga Ramah Pelari Lokal</span>
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+          </div>
+        </div>
+
+        <!-- Pilar 3 -->
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-blue-50 text-btm-navy flex items-center justify-center font-display text-2xl">
+              03
+            </div>
+            <h3 class="font-bold text-xl text-slate-900 font-sans">Komunitas yang Saling Mendukung</h3>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+              Born to Move bukan hanya tentang menjual sepatu. Kami membangun ekosistem lari yang inklusif lewat *BTM Running Club* di Surakarta: wadah bagi pemula yang baru belajar joging hingga maratonis kawakan untuk berlari bersama tanpa intimidasi.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-btm-navy flex items-center gap-1">
+            <span>Inklusif & Saling Mendukung</span>
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== TEKNOLOGI & INOVASI BIOMEKANIK ==================== -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        <div class="space-y-6">
+          <span class="bg-teal-50 text-teal-800 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Laboratorium Biomekanik Solo</span>
+          <h2 class="font-display text-4xl sm:text-5xl text-btm-navy">
+            INOVASI UNTUK ANATOMI KAKI TROPIS
+          </h2>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Kaki masyarakat Indonesia umumnya memiliki profil *forefoot* yang sedikit lebih lebar dan beradaptasi dengan cuaca panas serta lembap. Sepatu Born to Move dirancang khusus dengan memperhatikan faktor ini:
+          </p>
+
+          <div class="space-y-4">
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+              <div class="w-10 h-10 rounded-xl bg-btm-orange text-white flex items-center justify-center shrink-0">
+                <i data-lucide="zap" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">Cumulus PEBAX Cushioning</h4>
+                <p class="text-slate-600 text-xs mt-1 leading-relaxed">Bantalan busa supercritical dengan densitas rendah memberikan *energy return* 85% tanpa rasa berat di telapak kaki.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+              <div class="w-10 h-10 rounded-xl bg-btm-teal text-btm-navy flex items-center justify-center shrink-0">
+                <i data-lucide="wind" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">High-Circulation Engineered Mesh</h4>
+                <p class="text-slate-600 text-xs mt-1 leading-relaxed">Pori-pori mikro terarah membuang panas kaki dengan cepat, mencegah keringat menumpuk dan menurunkan risiko lecet.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+              <div class="w-10 h-10 rounded-xl bg-btm-navy text-white flex items-center justify-center shrink-0">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">Carbon-Composite Propulsion Plate</h4>
+                <p class="text-slate-600 text-xs mt-1 leading-relaxed">Pelat komposit karbon di seri BTM Lunar Pro memicu tolakan kinetik instan saat transisi tumit-ke-jari.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+          <div class="space-y-4">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Sepatu Lari BTM" class="rounded-3xl shadow-md h-56 w-full object-cover">
+            <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=600&q=80" alt="Material Gym BTM" class="rounded-3xl shadow-md h-64 w-full object-cover">
+          </div>
+          <div class="space-y-4 pt-8">
+            <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=600&q=80" alt="Carbon Plate Tech" class="rounded-3xl shadow-md h-64 w-full object-cover">
+            <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=600&q=80" alt="Trail Grip Tech" class="rounded-3xl shadow-md h-56 w-full object-cover">
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== BTM RUNNING CLUB SURAKARTA ==================== -->
+  <section id="komunitas" class="py-20 bg-btm-navy text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-btm-teal font-extrabold text-xs uppercase tracking-widest">Komunitas Lari Resmi</span>
+        <h2 class="font-display text-4xl sm:text-5xl text-white mt-2">BTM RUNNING CLUB SURAKARTA</h2>
+        <p class="text-slate-300 text-sm mt-3">
+          Lari bersama setiap minggu di Solo. Gratis, terbuka untuk semua umur, dan tanpa batasan pace lari.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Jadwal 1 -->
+        <div class="bg-slate-800/80 border border-slate-700/80 p-6 rounded-3xl space-y-4">
+          <div class="flex items-center justify-between text-xs text-btm-orange font-bold uppercase tracking-wider">
+            <span>Rabu Malam (19.00 WIB)</span>
+            <span class="bg-orange-500/10 px-2 py-0.5 rounded text-[10px]">Night Run</span>
+          </div>
+          <h3 class="font-bold text-xl text-white font-sans">Solo Heritage Night Run</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Rute 5 km santai melintasi Benteng Vastenburg, Pasar Gede, dan Koridor Gatot Subroto. Cocok untuk melepas penat setelah rutinitas kerja.
+          </p>
+          <div class="text-xs text-slate-400 flex items-center gap-1.5 pt-2 border-t border-slate-700">
+            <i data-lucide="map-pin" class="w-4 h-4 text-btm-teal"></i>
+            <span>Titik Kumpul: Halaman Balai Kota Solo</span>
+          </div>
+        </div>
+
+        <!-- Jadwal 2 -->
+        <div class="bg-slate-800/80 border border-slate-700/80 p-6 rounded-3xl space-y-4">
+          <div class="flex items-center justify-between text-xs text-btm-teal font-bold uppercase tracking-wider">
+            <span>Minggu Pagi (06.00 WIB)</span>
+            <span class="bg-teal-500/10 px-2 py-0.5 rounded text-[10px]">CFD Run</span>
+          </div>
+          <h3 class="font-bold text-xl text-white font-sans">Car Free Day Easy 7K</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Berlari di sepanjang Jalan Slamet Riyadi yang bebas kendaraan. Dilanjutkan dengan sesi pendinginan, sharing nutrisi, dan sarapan bersama.
+          </p>
+          <div class="text-xs text-slate-400 flex items-center gap-1.5 pt-2 border-t border-slate-700">
+            <i data-lucide="map-pin" class="w-4 h-4 text-btm-teal"></i>
+            <span>Titik Kumpul: Depan Loji Gandrung Solo</span>
+          </div>
+        </div>
+
+        <!-- Jadwal 3 -->
+        <div class="bg-slate-800/80 border border-slate-700/80 p-6 rounded-3xl space-y-4">
+          <div class="flex items-center justify-between text-xs text-amber-400 font-bold uppercase tracking-wider">
+            <span>Sabtu Pagi (06.30 WIB)</span>
+            <span class="bg-amber-500/10 px-2 py-0.5 rounded text-[10px]">Track Workout</span>
+          </div>
+          <h3 class="font-bold text-xl text-white font-sans">Interval & Speed Drill</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Sesi latihan kecepatan terarah didampingi pelatih berlisensi di lintasan sintetis Stadion Manahan Solo untuk persiapan race day.
+          </p>
+          <div class="text-xs text-slate-400 flex items-center gap-1.5 pt-2 border-t border-slate-700">
+            <i data-lucide="map-pin" class="w-4 h-4 text-btm-teal"></i>
+            <span>Titik Kumpul: Gate B Stadion Manahan</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Gabung Komunitas Form Box -->
+      <div class="mt-12 bg-btm-blue/60 border border-slate-700 p-8 rounded-3xl max-w-3xl mx-auto text-center space-y-4">
+        <h3 class="font-display text-3xl text-white">INGIN BERGABUNG DENGAN BTM RUNNING CLUB?</h3>
+        <p class="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto">
+          Dapatkan jersey komunitas, voucher diskon 15% setiap pembelian sepatu BTM, dan akses grup pelatihan bersama pacer berpengalaman.
+        </p>
+        <div class="pt-2 flex flex-col sm:flex-row justify-center gap-3">
+          <a href="https://wa.me/6282228634536" 
+             target="_blank"
+             class="px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition shadow flex items-center justify-center gap-2">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Gabung via WA (0822-2863-4536)</span>
+          </a>
+          <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" 
+             target="_blank"
+             class="px-6 py-3 bg-gradient-to-r from-pink-500 via-rose-500 to-amber-500 hover:opacity-95 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition shadow flex items-center justify-center gap-2">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+            <span>Instagram @caluci.store</span>
+          </a>
+          <a href="kontak.html" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs uppercase tracking-wider rounded-xl transition border border-slate-700 flex items-center justify-center gap-2">
+            <i data-lucide="map-pin" class="w-4 h-4 text-btm-teal"></i>
+            <span>Kunjungi Toko di Banjarsari Solo</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER GLOBAL ==================== -->
+  <footer class="bg-btm-dark text-slate-400 text-xs pt-16 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Col 1: Brand Info -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-10 h-10 rounded-xl bg-btm-navy flex items-center justify-center text-btm-orange border border-slate-700">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <span class="font-display text-2xl tracking-wider text-white">BORN TO MOVE</span>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed max-w-sm">
+            Brand sepatu performa olahraga asal Surakarta. Menghadirkan inovasi bantalan supercritical PEBAX, carbon plate, dan material berdaya tahan tinggi untuk langkah terbaik Anda.
+          </p>
+          <div class="text-xs text-slate-300 space-y-1">
+            <div class="flex items-center gap-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-btm-orange shrink-0"></i>
+              <span>Kec. Banjarsari, Kota Surakarta, Jawa Tengah 57133</span>
+            </div>
+            <a href="https://wa.me/6282228634536" target="_blank" class="flex items-center gap-2 hover:text-btm-orange transition">
+              <i data-lucide="phone" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+              <span>WhatsApp: +62 822-2863-4536</span>
+            </a>
+            <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="flex items-center gap-2 hover:text-btm-orange transition">
+              <i data-lucide="instagram" class="w-4 h-4 text-pink-400 shrink-0"></i>
+              <span>Instagram: @caluci.store</span>
+            </a>
+            <div class="flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-slate-400 shrink-0"></i>
+              <span>BornToMove@gmail.com</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://wa.me/6282228634536" target="_blank" class="w-9 h-9 rounded-lg bg-emerald-700 hover:bg-emerald-600 text-white transition flex items-center justify-center" title="WhatsApp 0822-2863-4536">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+            <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-gradient-to-tr hover:from-amber-500 hover:via-rose-500 hover:to-purple-600 text-slate-300 hover:text-white transition flex items-center justify-center" title="Instagram @caluci.store">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:BornToMove@gmail.com" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-btm-teal hover:text-btm-navy text-slate-300 transition flex items-center justify-center">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigasi Cepat -->
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Navigasi Cepat</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-btm-orange transition">Beranda</a></li>
+            <li><a href="koleksi.html" class="hover:text-btm-orange transition">Katalog Semua Produk</a></li>
+            <li><a href="tentang-kami.html" class="hover:text-btm-orange transition text-btm-orange">Tentang Kami</a></li>
+            <li><a href="blog.html" class="hover:text-btm-orange transition">Edukasi & Blog</a></li>
+            <li><a href="kontak.html" class="hover:text-btm-orange transition">Hubungi Kami</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Kategori Produk -->
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Kategori Koleksi</h4>
+          <ul class="space-y-2">
+            <li><a href="koleksi.html?cat=running" class="hover:text-btm-orange transition">Road Running Shoes</a></li>
+            <li><a href="koleksi.html?cat=training" class="hover:text-btm-orange transition">Gym & Training Shoes</a></li>
+            <li><a href="koleksi.html?cat=trail" class="hover:text-btm-orange transition">Trail Running</a></li>
+            <li><a href="koleksi.html?cat=sneakers" class="hover:text-btm-orange transition">Sneakers Casual Sport</a></li>
+            <li><a href="koleksi.html?cat=apparel" class="hover:text-btm-orange transition">Sport Apparel & Kaos Kaki</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Layanan & Garansi -->
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Bantuan & Legal</h4>
+          <ul class="space-y-2">
+            <li><a href="garansi-retur.html" class="hover:text-btm-orange transition">Garansi Tukar Ukuran 7 Hari</a></li>
+            <li><button onclick="openSizeChartModal()" class="hover:text-btm-orange transition text-left">Panduan Ukuran (Size Chart)</button></li>
+            <li><a href="kontak.html#faq" class="hover:text-btm-orange transition">Pertanyaan Umum (FAQ)</a></li>
+            <li><a href="kontak.html" class="hover:text-btm-orange transition">Lokasi Toko Fisik Solo</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
+        <div>&copy; 2026 Born to Move. All rights reserved. Surakarta, Indonesia.</div>
+        <div class="flex gap-6">
+          <a href="garansi-retur.html" class="hover:underline">Kebijakan Privasi</a>
+          <a href="garansi-retur.html" class="hover:underline">Syarat & Ketentuan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SHARED CART DRAWER ==================== -->
+  <div id="cartDrawerBackdrop" onclick="closeCartDrawer()" class="fixed inset-0 bg-black/60 z-50 transition-opacity duration-300 hidden"></div>
+  <div id="cartDrawer" class="fixed top-0 right-0 h-full w-full sm:w-[420px] bg-white z-50 shadow-2xl flex flex-col justify-between transform translate-x-full transition-transform duration-300 ease-in-out">
+    <div class="p-6 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div class="flex items-center gap-2">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-btm-orange"></i>
+        <h3 class="font-bold text-slate-900 text-base">Keranjang Belanja</h3>
+        <span class="bg-btm-navy text-white text-xs px-2 py-0.5 rounded-full font-mono" id="cartDrawerCount">0</span>
+      </div>
+      <button onclick="closeCartDrawer()" class="text-slate-400 hover:text-slate-800 p-1">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <div class="p-6 flex-1 overflow-y-auto space-y-4" id="cartItemsList"></div>
+
+    <div class="p-6 border-t border-slate-200 bg-slate-50 space-y-4">
+      <div class="space-y-1.5 text-xs">
+        <div class="flex justify-between text-slate-500">
+          <span>Subtotal</span>
+          <span class="font-bold text-slate-800" id="cartSubtotalText">Rp 0</span>
+        </div>
+        <div class="flex justify-between text-emerald-600 font-semibold">
+          <span>Diskon Promo</span>
+          <span id="cartDiscountText">- Rp 0</span>
+        </div>
+        <div class="flex justify-between text-base font-extrabold text-slate-900 pt-2 border-t border-slate-200">
+          <span>Total Bayar</span>
+          <span class="text-btm-orange font-mono" id="cartTotalText">Rp 0</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2">
+        <a href="koleksi.html" class="w-full py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl text-xs text-center transition">
+          Lanjut Belanja
+        </a>
+        <button onclick="openCheckoutModal()" id="btnProceedCheckout" class="w-full py-3 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold rounded-xl text-xs transition shadow flex items-center justify-center gap-1.5">
+          <span>Checkout Web</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Chart Modal -->
+  <div id="sizeChartModal" class="fixed inset-0 bg-black/60 z-50 items-center justify-center p-4 hidden flex">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <div class="flex items-center gap-2">
+          <i data-lucide="ruler" class="w-5 h-5 text-btm-orange"></i>
+          <h3 class="font-bold text-slate-900 text-base">Panduan Ukuran Sepatu (EU / US / CM)</h3>
+        </div>
+        <button onclick="closeSizeChartModal()" class="text-slate-400 hover:text-slate-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-center border-collapse">
+          <thead><tr class="bg-slate-100 font-bold"><th class="p-2.5">EU Size</th><th class="p-2.5">US Men</th><th class="p-2.5">UK</th><th class="p-2.5">Panjang Kaki (CM)</th></tr></thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="p-2.5 font-bold">39</td><td class="p-2.5">6.5</td><td class="p-2.5">6.0</td><td class="p-2.5 font-bold">24.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">40</td><td class="p-2.5">7.0</td><td class="p-2.5">6.5</td><td class="p-2.5 font-bold">25.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">41</td><td class="p-2.5">8.0</td><td class="p-2.5">7.5</td><td class="p-2.5 font-bold">26.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">42</td><td class="p-2.5">8.5</td><td class="p-2.5">8.0</td><td class="p-2.5 font-bold">26.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">43</td><td class="p-2.5">9.5</td><td class="p-2.5">9.0</td><td class="p-2.5 font-bold">27.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">44</td><td class="p-2.5">10.0</td><td class="p-2.5">9.5</td><td class="p-2.5 font-bold">28.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">45</td><td class="p-2.5">11.0</td><td class="p-2.5">10.5</td><td class="p-2.5 font-bold">29.0 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button onclick="closeSizeChartModal()" class="w-full py-3 bg-btm-navy text-white text-xs font-bold rounded-xl hover:bg-slate-800 transition">Tutup Panduan</button>
+    </div>
+  </div>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    lucide.createIcons();
+    function openSizeChartModal() { document.getElementById('sizeChartModal').classList.remove('hidden'); }
+    function closeSizeChartModal() { document.getElementById('sizeChartModal').classList.add('hidden'); }
+  </script>
+</body>
+</html>

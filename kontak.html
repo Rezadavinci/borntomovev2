@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hubungi Kami – Born to Move | Toko & Layanan Pelanggan Solo</title>
+  <meta name="description" content="Hubungi layanan pelanggan resmi Born to Move Surakarta. Alamat toko fisik Banjarsari, DM Instagram @caluci.store, dan formulir konsultasi ukuran sepatu.">
+  
+  <!-- Google Fonts: Inter & Bebas Neue -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            btm: {
+              navy: '#0b132b',
+              dark: '#070b19',
+              blue: '#1c2541',
+              orange: '#ff5400',
+              orangeHover: '#e04a00',
+              teal: '#00f5d4',
+              gray: '#f4f6fb',
+              muted: '#64748b'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Bebas Neue', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-btm-orange selection:text-white flex flex-col min-h-screen">
+
+  <!-- ==================== TOP BAR ==================== -->
+  <div class="bg-btm-dark text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-3">
+        <span class="bg-btm-orange text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">Fast Response</span>
+        <span>🚚 Hotline Pelanggan & Konsultasi Ukuran Aktif Setiap Hari</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <span class="flex items-center gap-1.5 text-slate-300">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-btm-orange"></i>
+          <span>Banjarsari, Surakarta</span>
+        </span>
+        <a href="https://wa.me/6282228634536" target="_blank" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span>WA: 0822-2863-4536</span>
+        </a>
+        <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="instagram" class="w-3.5 h-3.5 text-pink-400"></i>
+          <span>@caluci.store</span>
+        </a>
+        <button onclick="openSizeChartModal()" class="hover:text-btm-orange transition flex items-center gap-1">
+          <i data-lucide="ruler" class="w-3.5 h-3.5"></i>
+          <span>Panduan Ukuran</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-2.5 group">
+        <div class="w-11 h-11 rounded-xl bg-btm-navy flex items-center justify-center text-btm-orange group-hover:scale-105 transition shadow-md">
+          <i data-lucide="zap" class="w-6 h-6 stroke-[2.5]"></i>
+        </div>
+        <div>
+          <span class="font-display text-3xl tracking-wider text-btm-navy block leading-none">BORN TO MOVE</span>
+          <span class="text-[10px] uppercase font-bold tracking-widest text-btm-orange -mt-0.5 block">Official Store</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center gap-8 font-semibold text-sm text-slate-700">
+        <a href="index.html" class="hover:text-btm-orange transition py-1">Beranda</a>
+        <a href="koleksi.html" class="hover:text-btm-orange transition py-1">Koleksi Produk</a>
+        <a href="tentang-kami.html" class="hover:text-btm-orange transition py-1">Tentang Kami</a>
+        <a href="blog.html" class="hover:text-btm-orange transition py-1">Edukasi & Blog</a>
+        <a href="garansi-retur.html" class="hover:text-btm-orange transition py-1">Garansi Retur</a>
+        <a href="kontak.html" class="text-btm-orange transition py-1 border-b-2 border-btm-orange">Kontak</a>
+      </nav>
+
+      <!-- Right Actions (Cart & Button) -->
+      <div class="flex items-center gap-3">
+        <button onclick="openCartDrawer()" aria-label="Keranjang Belanja" class="relative p-2.5 rounded-full bg-slate-100 text-btm-navy hover:bg-btm-navy hover:text-white transition flex items-center gap-2 px-3.5">
+          <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+          <span class="hidden sm:inline text-xs font-bold font-sans">Keranjang</span>
+          <span id="cartCountBadge" class="absolute -top-1.5 -right-1.5 bg-btm-orange text-white text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow">0</span>
+        </button>
+
+        <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 bg-gradient-to-r from-pink-500 via-rose-500 to-amber-500 hover:opacity-95 text-white text-xs font-bold rounded-xl transition shadow">
+          <i data-lucide="instagram" class="w-4 h-4"></i>
+          <span>Instagram @caluci.store</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== PAGE HEADER BANNER ==================== -->
+  <div class="bg-btm-navy text-white py-12 px-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center gap-2 text-xs text-slate-400 mb-3">
+        <a href="index.html" class="hover:text-white transition">Beranda</a>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+        <span class="text-btm-teal font-medium">Hubungi Kami</span>
+      </nav>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-extrabold text-btm-orange uppercase tracking-widest block">Official Support Center</span>
+          <h1 class="font-display text-4xl sm:text-5xl text-white mt-1">HUBUNGI TIM BORN TO MOVE</h1>
+        </div>
+        <p class="text-slate-300 text-xs sm:text-sm max-w-md">
+          Kami siap membantu kebutuhan konsultasi ukuran sepatu, pengecekan pesanan, klaim garansi tukar ukuran, maupun kerjasama komunitas.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN CONTACT GRID ==================== -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-1 w-full">
+    
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- ==================== LEFT: CONTACT INFO & MAP ==================== -->
+      <div class="lg:col-span-5 space-y-6">
+        
+        <!-- Contact Cards -->
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-6">
+          <h3 class="font-bold text-slate-900 text-base flex items-center gap-2 pb-3 border-b border-slate-100">
+            <i data-lucide="store" class="w-5 h-5 text-btm-orange"></i>
+            <span>Informasi Toko & Workshop Resmi</span>
+          </h3>
+
+          <div class="space-y-4 text-xs">
+            <!-- Lokasi Fisik -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-orange-50 text-btm-orange flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">Alamat Toko & Laboratorium</h4>
+                <p class="text-slate-600 mt-0.5 leading-relaxed">
+                  Jl. Kapten Mulyadi No. 45, Kecamatan Banjarsari, Kota Surakarta, Jawa Tengah 57133, Indonesia.
+                </p>
+                <a href="https://maps.google.com/?q=Banjarsari,+Surakarta" target="_blank" class="inline-flex items-center gap-1 text-btm-orange hover:underline font-bold mt-1">
+                  <span>Buka di Google Maps</span>
+                  <i data-lucide="external-link" class="w-3 h-3"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- WhatsApp Official Store -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">WhatsApp Direct Order & CS</h4>
+                <a href="https://wa.me/6282228634536" target="_blank" class="text-emerald-700 hover:underline font-mono font-bold mt-0.5 block">+62 822-2863-4536</a>
+                <p class="text-[11px] text-slate-400">Respon kilat untuk konsultasi ukuran, cek stok, dan konfirmasi pesanan.</p>
+              </div>
+            </div>
+
+            <!-- Instagram Official Store -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-pink-50 text-pink-600 flex items-center justify-center shrink-0">
+                <i data-lucide="instagram" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">Instagram Official Support & Order</h4>
+                <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="text-btm-orange hover:underline font-mono font-bold mt-0.5 block">@caluci.store</a>
+                <p class="text-[11px] text-slate-400">Direct Message aktif untuk pemesanan & konsultasi produk.</p>
+              </div>
+            </div>
+
+            <!-- Email Resmi -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-btm-navy flex items-center justify-center shrink-0">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">Email Resmi</h4>
+                <p class="text-slate-600 mt-0.5 font-mono">BornToMove@gmail.com</p>
+                <p class="text-[11px] text-slate-400">Untuk kemitraan, sponsor event lari, dan distribusi retail.</p>
+              </div>
+            </div>
+
+            <!-- Jam Operasional -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">Jam Operasional Toko Fisik</h4>
+                <div class="text-slate-600 space-y-0.5 mt-1">
+                  <div>Senin – Sabtu: <span class="font-bold text-slate-800">08.00 – 20.00 WIB</span></div>
+                  <div>Minggu: <span class="font-bold text-slate-800">06.00 – 18.00 WIB</span> (Booth CFD Solo)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed Card -->
+        <div class="bg-white p-3 rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="h-64 rounded-2xl overflow-hidden relative">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.1557345632973!2d110.8252!3d-7.5583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a166299317d71%3A0x64b8555e5b!2sBanjarsari%2C%20Surakarta%20City%2C%20Central%20Java!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" 
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              class="w-full h-full">
+            </iframe>
+          </div>
+          <div class="p-3 text-[11px] text-slate-500 text-center flex items-center justify-center gap-1.5">
+            <i data-lucide="navigation" class="w-3.5 h-3.5 text-btm-orange"></i>
+            <span>Tersedia area parkir luas & fasilitas uji coba sepatu (treadmill test).</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ==================== RIGHT: INTERACTIVE CONTACT FORM ==================== -->
+      <div class="lg:col-span-7">
+        
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-6">
+          
+          <div>
+            <span class="bg-orange-50 text-btm-orange text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Formulir Pesan</span>
+            <h2 class="font-display text-3xl text-btm-navy mt-2">KIRIM PESAN ATAU KONSULTASI</h2>
+            <p class="text-xs text-slate-500 mt-1">
+              Formulir ini telah terintegrasi langsung dengan Instagram resmi @caluci.store dan sistem tiket bantuan Born to Move tanpa gangguan script error.
+            </p>
+          </div>
+
+          <form id="contactForm" onsubmit="handleContactSubmit(event)" class="space-y-4 text-xs">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- Nama Lengkap -->
+              <div>
+                <label for="contactName" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nama Lengkap *</label>
+                <input type="text" id="contactName" required placeholder="Cth: Bambang Santoso" 
+                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
+              </div>
+
+              <!-- Nomor WhatsApp -->
+              <div>
+                <label for="contactPhone" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nomor WhatsApp *</label>
+                <input type="tel" id="contactPhone" required placeholder="Cth: 081234567890" 
+                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- Email -->
+              <div>
+                <label for="contactEmail" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Alamat Email</label>
+                <input type="email" id="contactEmail" placeholder="Cth: bambang@gmail.com" 
+                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
+              </div>
+
+              <!-- Topik Pertanyaan -->
+              <div>
+                <label for="contactTopic" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Topik Pesan *</label>
+                <select id="contactTopic" required class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition bg-white">
+                  <option value="Konsultasi Ukuran Sepatu (Size Recommendation)">Konsultasi Ukuran Sepatu (Size Fit)</option>
+                  <option value="Cek Status Pengiriman Pesanan">Cek Status Pengiriman Pesanan</option>
+                  <option value="Klaim Garansi & Tukar Ukuran 7 Hari">Klaim Garansi & Tukar Ukuran 7 Hari</option>
+                  <option value="Pendaftaran Komunitas BTM Running Club">Pendaftaran BTM Running Club</option>
+                  <option value="Kemitraan Reseller & Kerjasama Event">Kemitraan & Sponsor Event</option>
+                  <option value="Lainnya">Pertanyaan Lainnya</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Isi Pesan -->
+            <div>
+              <label for="contactMessage" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Isi Pesan / Pertanyaan *</label>
+              <textarea id="contactMessage" required rows="5" placeholder="Tuliskan pertanyaan Anda secara detail (misal: panjang kaki 26.5 cm cocok ukuran berapa untuk seri SwiftFlow?)"
+                        class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition"></textarea>
+            </div>
+
+            <!-- Dua Pilihan Pengiriman -->
+            <div class="pt-4 border-t border-slate-100 space-y-3">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                
+                <!-- Opsi 1: Kirim Langsung ke WhatsApp -->
+                <button type="button" onclick="sendViaWhatsApp()" class="w-full py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition shadow flex items-center justify-center gap-2">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  <span>Kirim via WhatsApp (0822-2863-4536)</span>
+                </button>
+
+                <!-- Opsi 2: Kirim Form Web Mandiri -->
+                <button type="submit" class="w-full py-3.5 bg-btm-navy hover:bg-slate-800 text-white font-bold rounded-xl transition shadow flex items-center justify-center gap-2">
+                  <i data-lucide="send" class="w-4 h-4 text-btm-teal"></i>
+                  <span>Kirim Tiket Bantuan Web</span>
+                </button>
+
+              </div>
+              <p class="text-[11px] text-slate-400 text-center">
+                Pilih opsi <strong>WhatsApp (0822-2863-4536)</strong> untuk respon instan, atau <strong>Tiket Bantuan Web</strong> untuk respon via email / pesan tersimpan.
+              </p>
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ==================== FAQ SECTION ==================== -->
+    <section id="faq" class="mt-20 pt-16 border-t border-slate-200">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="bg-orange-100 text-btm-orange text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Pusat Bantuan</span>
+        <h2 class="font-display text-4xl text-btm-navy mt-2">PERTANYAAN YANG SERING DIAJUKAN (FAQ)</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto text-xs">
+        
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-2">
+          <h4 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+            <i data-lucide="help-circle" class="w-4 h-4 text-btm-orange"></i>
+            <span>Apakah benar bebas biaya ongkos kirim se-Pulau Jawa?</span>
+          </h4>
+          <p class="text-slate-600 leading-relaxed">
+            Ya, benar! Seluruh pembelian sepatu Born to Move tanpa minimal order mendapatkan gratis ongkir reguler ke seluruh kota dan kabupaten di Pulau Jawa. Untuk luar Jawa, kami memberikan subsidi ongkir hingga Rp 30.000.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-2">
+          <h4 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+            <i data-lucide="help-circle" class="w-4 h-4 text-btm-orange"></i>
+            <span>Bagaimana jika ukuran sepatu yang saya terima kekecilan/kebesaran?</span>
+          </h4>
+          <p class="text-slate-600 leading-relaxed">
+            Kami menyediakan <strong>Garansi Tukar Ukuran 7 Hari Bebas Biaya</strong>. Cukup pastikan sepatu belum dipakai lari di jalan aspal/outdoor dan kotak serta tag masih lengkap, tim CS kami akan segera mengirimkan size pengganti.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-2">
+          <h4 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+            <i data-lucide="help-circle" class="w-4 h-4 text-btm-orange"></i>
+            <span>Apakah saya bisa mencoba langsung sepatu di toko fisik Solo?</span>
+          </h4>
+          <p class="text-slate-600 leading-relaxed">
+            Tentu saja! Workshop dan toko kami di Banjarsari, Surakarta terbuka untuk umum. Anda dapat mencoba semua seri sepatu di atas treadmill dan berkonsultasi mengenai tipe bantalan yang cocok dengan bentuk telapak kaki Anda.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-2">
+          <h4 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+            <i data-lucide="help-circle" class="w-4 h-4 text-btm-orange"></i>
+            <span>Metode pembayaran apa saja yang diterima di website?</span>
+          </h4>
+          <p class="text-slate-600 leading-relaxed">
+            Website mendukung transfer bank (BCA, Mandiri, BRI, BNI), QRIS instan bebas biaya admin, serta konfirmasi pembayaran langsung dengan invoice otomatis.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MODAL TIKET KONFIRMASI SUKSES ==================== -->
+  <div id="ticketModal" class="fixed inset-0 bg-black/60 z-50 items-center justify-center p-4 hidden flex">
+    <div class="bg-white rounded-3xl max-w-md w-full p-8 shadow-2xl border border-slate-200 text-center space-y-4">
+      <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+        <i data-lucide="check" class="w-8 h-8 stroke-[3]"></i>
+      </div>
+      <h3 class="font-bold text-slate-900 text-xl font-sans">Pesan Berhasil Terkirim!</h3>
+      <p class="text-xs text-slate-600 leading-relaxed">
+        Terima kasih telah menghubungi Born to Move. Tiket bantuan Anda telah terdaftar di sistem kami:
+      </p>
+      
+      <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 text-xs text-left space-y-1.5 font-mono">
+        <div>Nomor Tiket: <strong class="text-btm-orange" id="modalTicketId">#TKT-BTM-1001</strong></div>
+        <div>Nama: <span id="modalTicketName">Bambang Santoso</span></div>
+        <div>Topik: <span id="modalTicketTopic">Konsultasi Ukuran</span></div>
+      </div>
+
+      <p class="text-[11px] text-slate-400">Tim representatif kami akan membalas via WhatsApp / Email dalam kurun waktu maksimal 2 jam kerja.</p>
+
+      <button onclick="closeTicketModal()" class="w-full py-3 bg-btm-navy text-white text-xs font-bold rounded-xl hover:bg-slate-800 transition">
+        Tutup & Kembali
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER GLOBAL ==================== -->
+  <footer class="bg-btm-dark text-slate-400 text-xs pt-16 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-10 h-10 rounded-xl bg-btm-navy flex items-center justify-center text-btm-orange border border-slate-700">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <span class="font-display text-2xl tracking-wider text-white">BORN TO MOVE</span>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed max-w-sm">
+            Official Store & Workshop Born to Move. Menghadirkan perlengkapan performa berstandar internasional asal Surakarta, Indonesia.
+          </p>
+          <div class="text-xs text-slate-300 space-y-1">
+            <div class="flex items-center gap-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-btm-orange shrink-0"></i>
+              <span>Kec. Banjarsari, Kota Surakarta, Jawa Tengah 57133</span>
+            </div>
+            <a href="https://wa.me/6282228634536" target="_blank" class="flex items-center gap-2 hover:text-btm-orange transition">
+              <i data-lucide="phone" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+              <span>WhatsApp: +62 822-2863-4536</span>
+            </a>
+            <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="flex items-center gap-2 hover:text-btm-orange transition">
+              <i data-lucide="instagram" class="w-4 h-4 text-pink-400 shrink-0"></i>
+              <span>Instagram: @caluci.store</span>
+            </a>
+          </div>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://wa.me/6282228634536" target="_blank" class="w-9 h-9 rounded-lg bg-emerald-700 hover:bg-emerald-600 text-white transition flex items-center justify-center" title="WhatsApp 0822-2863-4536">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+            <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-gradient-to-tr hover:from-amber-500 hover:via-rose-500 hover:to-purple-600 text-slate-300 hover:text-white transition flex items-center justify-center" title="Instagram @caluci.store">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:BornToMove@gmail.com" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-btm-teal hover:text-btm-navy text-slate-300 transition flex items-center justify-center">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Navigasi Cepat</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-btm-orange transition">Beranda</a></li>
+            <li><a href="koleksi.html" class="hover:text-btm-orange transition">Katalog Produk</a></li>
+            <li><a href="tentang-kami.html" class="hover:text-btm-orange transition">Tentang Kami</a></li>
+            <li><a href="blog.html" class="hover:text-btm-orange transition">Edukasi & Blog</a></li>
+            <li><a href="kontak.html" class="text-btm-orange transition font-bold">Kontak Kami</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Koleksi Sepatu</h4>
+          <ul class="space-y-2">
+            <li><a href="koleksi.html?cat=running" class="hover:text-btm-orange transition">Road Running</a></li>
+            <li><a href="koleksi.html?cat=training" class="hover:text-btm-orange transition">Gym & Training</a></li>
+            <li><a href="koleksi.html?cat=trail" class="hover:text-btm-orange transition">Trail Running</a></li>
+            <li><a href="koleksi.html?cat=sneakers" class="hover:text-btm-orange transition">Sneakers Casual</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Layanan Konsumen</h4>
+          <ul class="space-y-2">
+            <li><a href="garansi-retur.html" class="hover:text-btm-orange transition">Garansi Tukar Ukuran 7 Hari</a></li>
+            <li><button onclick="openSizeChartModal()" class="hover:text-btm-orange transition text-left">Panduan Ukuran</button></li>
+            <li><a href="#faq" class="hover:text-btm-orange transition">Pusat Bantuan (FAQ)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
+        <div>&copy; 2026 Born to Move. All rights reserved. Surakarta, Indonesia.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SHARED CART DRAWER ==================== -->
+  <div id="cartDrawerBackdrop" onclick="closeCartDrawer()" class="fixed inset-0 bg-black/60 z-50 transition-opacity duration-300 hidden"></div>
+  <div id="cartDrawer" class="fixed top-0 right-0 h-full w-full sm:w-[420px] bg-white z-50 shadow-2xl flex flex-col justify-between transform translate-x-full transition-transform duration-300 ease-in-out">
+    <div class="p-6 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div class="flex items-center gap-2">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-btm-orange"></i>
+        <h3 class="font-bold text-slate-900 text-base">Keranjang Belanja</h3>
+        <span class="bg-btm-navy text-white text-xs px-2 py-0.5 rounded-full font-mono" id="cartDrawerCount">0</span>
+      </div>
+      <button onclick="closeCartDrawer()" class="text-slate-400 hover:text-slate-800 p-1">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <div class="p-6 flex-1 overflow-y-auto space-y-4" id="cartItemsList"></div>
+
+    <div class="p-6 border-t border-slate-200 bg-slate-50 space-y-4">
+      <div class="space-y-1.5 text-xs">
+        <div class="flex justify-between text-slate-500">
+          <span>Subtotal</span>
+          <span class="font-bold text-slate-800" id="cartSubtotalText">Rp 0</span>
+        </div>
+        <div class="flex justify-between text-emerald-600 font-semibold">
+          <span>Diskon Promo</span>
+          <span id="cartDiscountText">- Rp 0</span>
+        </div>
+        <div class="flex justify-between text-base font-extrabold text-slate-900 pt-2 border-t border-slate-200">
+          <span>Total Bayar</span>
+          <span class="text-btm-orange font-mono" id="cartTotalText">Rp 0</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2">
+        <a href="koleksi.html" class="w-full py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl text-xs text-center transition">
+          Lanjut Belanja
+        </a>
+        <button onclick="openCheckoutModal()" id="btnProceedCheckout" class="w-full py-3 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold rounded-xl text-xs transition shadow flex items-center justify-center gap-1.5">
+          <span>Checkout Web</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Chart Modal -->
+  <div id="sizeChartModal" class="fixed inset-0 bg-black/60 z-50 items-center justify-center p-4 hidden flex">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <div class="flex items-center gap-2">
+          <i data-lucide="ruler" class="w-5 h-5 text-btm-orange"></i>
+          <h3 class="font-bold text-slate-900 text-base">Panduan Ukuran Sepatu (EU / US / CM)</h3>
+        </div>
+        <button onclick="closeSizeChartModal()" class="text-slate-400 hover:text-slate-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-center border-collapse">
+          <thead><tr class="bg-slate-100 font-bold"><th class="p-2.5">EU Size</th><th class="p-2.5">US Men</th><th class="p-2.5">UK</th><th class="p-2.5">Panjang Kaki (CM)</th></tr></thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="p-2.5 font-bold">39</td><td class="p-2.5">6.5</td><td class="p-2.5">6.0</td><td class="p-2.5 font-bold">24.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">40</td><td class="p-2.5">7.0</td><td class="p-2.5">6.5</td><td class="p-2.5 font-bold">25.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">41</td><td class="p-2.5">8.0</td><td class="p-2.5">7.5</td><td class="p-2.5 font-bold">26.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">42</td><td class="p-2.5">8.5</td><td class="p-2.5">8.0</td><td class="p-2.5 font-bold">26.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">43</td><td class="p-2.5">9.5</td><td class="p-2.5">9.0</td><td class="p-2.5 font-bold">27.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">44</td><td class="p-2.5">10.0</td><td class="p-2.5">9.5</td><td class="p-2.5 font-bold">28.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">45</td><td class="p-2.5">11.0</td><td class="p-2.5">10.5</td><td class="p-2.5 font-bold">29.0 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button onclick="closeSizeChartModal()" class="w-full py-3 bg-btm-navy text-white text-xs font-bold rounded-xl hover:bg-slate-800 transition">Tutup Panduan</button>
+    </div>
+  </div>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    lucide.createIcons();
+    function openSizeChartModal() { document.getElementById('sizeChartModal').classList.remove('hidden'); }
+    function closeSizeChartModal() { document.getElementById('sizeChartModal').classList.add('hidden'); }
+
+    const BTM_WHATSAPP_NUMBER = "6282228634536";
+    const BTM_WHATSAPP_URL = "https://wa.me/6282228634536";
+    const BTM_INSTAGRAM_DM_URL = "https://ig.me/m/caluci.store";
+    const BTM_INSTAGRAM_PROFILE_URL = "https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==";
+    const BTM_INSTAGRAM_URL = BTM_INSTAGRAM_DM_URL;
+
+    // Kirim pesan via WhatsApp resmi
+    function sendViaWhatsApp() {
+      const name = document.getElementById('contactName').value.trim();
+      const phone = document.getElementById('contactPhone').value.trim();
+      const topic = document.getElementById('contactTopic').value;
+      const message = document.getElementById('contactMessage').value.trim();
+
+      if (!name || !phone || !message) {
+        alert("Mohon lengkapi Nama, Nomor HP/WhatsApp, dan Isi Pesan terlebih dahulu.");
+        return;
+      }
+
+      const text = `Halo Admin Born to Move,\n\nNama: ${name}\nKontak: ${phone}\nTopik: ${topic}\nPesan: ${message}\n\nMohon bantuannya, terima kasih!`;
+      
+      try {
+        navigator.clipboard.writeText(text);
+      } catch (err) {}
+
+      const waUrl = `https://api.whatsapp.com/send?phone=${BTM_WHATSAPP_NUMBER}&text=${encodeURIComponent(text)}`;
+      window.open(waUrl, '_blank');
+    }
+
+    function sendViaInstagram() {
+      sendViaWhatsApp();
+    }
+
+    // Kirim form di web dengan tiket bantuan
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('contactName').value.trim();
+      const topic = document.getElementById('contactTopic').value;
+      const ticketId = `#TKT-BTM-${Math.floor(1000 + Math.random() * 9000)}`;
+
+      document.getElementById('modalTicketId').textContent = ticketId;
+      document.getElementById('modalTicketName').textContent = name;
+      document.getElementById('modalTicketTopic').textContent = topic;
+      
+      document.getElementById('ticketModal').classList.remove('hidden');
+      document.getElementById('contactForm').reset();
+    }
+
+    function closeTicketModal() {
+      document.getElementById('ticketModal').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edukasi & Tips Lari – Born to Move | Panduan Sepatu Performa</title>
+  <meta name="description" content="Pusat edukasi lari resmi Born to Move. Tips memilih ukuran sepatu, panduan latihan maraton, perawatan foam PEBAX, dan kegiatan BTM Running Club Solo.">
+  
+  <!-- Google Fonts: Inter & Bebas Neue -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            btm: {
+              navy: '#0b132b',
+              dark: '#070b19',
+              blue: '#1c2541',
+              orange: '#ff5400',
+              orangeHover: '#e04a00',
+              teal: '#00f5d4',
+              gray: '#f4f6fb',
+              muted: '#64748b'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Bebas Neue', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-btm-orange selection:text-white flex flex-col min-h-screen">
+
+  <!-- ==================== TOP BAR ==================== -->
+  <div class="bg-btm-dark text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-3">
+        <span class="bg-btm-orange text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">Running Knowledge</span>
+        <span>🏃 Tips Latihan Lari, Biomekanik, dan Panduan Sepatu Performa dari Solo</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="kontak.html" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-btm-orange"></i>
+          <span>Banjarsari, Surakarta</span>
+        </a>
+        <a href="https://wa.me/6282228634536" target="_blank" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span>WA: 0822-2863-4536</span>
+        </a>
+        <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="instagram" class="w-3.5 h-3.5 text-pink-400"></i>
+          <span>@caluci.store</span>
+        </a>
+        <button onclick="openSizeChartModal()" class="hover:text-btm-orange transition flex items-center gap-1">
+          <i data-lucide="ruler" class="w-3.5 h-3.5"></i>
+          <span>Panduan Ukuran</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-2.5 group">
+        <div class="w-11 h-11 rounded-xl bg-btm-navy flex items-center justify-center text-btm-orange group-hover:scale-105 transition shadow-md">
+          <i data-lucide="zap" class="w-6 h-6 stroke-[2.5]"></i>
+        </div>
+        <div>
+          <span class="font-display text-3xl tracking-wider text-btm-navy block leading-none">BORN TO MOVE</span>
+          <span class="text-[10px] uppercase font-bold tracking-widest text-btm-orange -mt-0.5 block">Official Store</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center gap-8 font-semibold text-sm text-slate-700">
+        <a href="index.html" class="hover:text-btm-orange transition py-1">Beranda</a>
+        <a href="koleksi.html" class="hover:text-btm-orange transition py-1">Koleksi Produk</a>
+        <a href="tentang-kami.html" class="hover:text-btm-orange transition py-1">Tentang Kami</a>
+        <a href="blog.html" class="text-btm-orange transition py-1 border-b-2 border-btm-orange">Edukasi & Blog</a>
+        <a href="garansi-retur.html" class="hover:text-btm-orange transition py-1">Garansi Retur</a>
+        <a href="kontak.html" class="hover:text-btm-orange transition py-1">Kontak</a>
+      </nav>
+
+      <!-- Right Actions (Cart & Button) -->
+      <div class="flex items-center gap-3">
+        <button onclick="openCartDrawer()" aria-label="Keranjang Belanja" class="relative p-2.5 rounded-full bg-slate-100 text-btm-navy hover:bg-btm-navy hover:text-white transition flex items-center gap-2 px-3.5">
+          <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+          <span class="hidden sm:inline text-xs font-bold font-sans">Keranjang</span>
+          <span id="cartCountBadge" class="absolute -top-1.5 -right-1.5 bg-btm-orange text-white text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow">0</span>
+        </button>
+
+        <a href="koleksi.html" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 bg-btm-orange hover:bg-btm-orangeHover text-white text-xs font-bold rounded-xl transition shadow">
+          <span>Katalog Sepatu</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO BLOG ==================== -->
+  <div class="bg-btm-navy text-white py-12 px-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center gap-2 text-xs text-slate-400 mb-3">
+        <a href="index.html" class="hover:text-white transition">Beranda</a>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+        <span class="text-btm-teal font-medium">Edukasi & Artikel Lari</span>
+      </nav>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-extrabold text-btm-orange uppercase tracking-widest block">Born to Move Knowledge Hub</span>
+          <h1 class="font-display text-4xl sm:text-5xl text-white mt-1">EDUKASI LARI & PANDUAN SEPATU</h1>
+        </div>
+        <p class="text-slate-300 text-xs sm:text-sm max-w-md">
+          Tingkatkan performa lari Anda dengan pemahaman biomekanik kaki, tips mencegah cedera, dan teknik memilih sepatu yang tepat.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN BLOG ARTICLES ==================== -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-1 w-full space-y-12">
+    
+    <!-- Filter Topik -->
+    <div class="flex flex-wrap items-center justify-center gap-2">
+      <button onclick="filterBlog('all')" id="btn-blog-all" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-btm-navy text-white shadow transition">
+        Semua Topik (6)
+      </button>
+      <button onclick="filterBlog('sepatu')" id="btn-blog-sepatu" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-200 transition">
+        Panduan Memilih Sepatu
+      </button>
+      <button onclick="filterBlog('latihan')" id="btn-blog-latihan" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-200 transition">
+        Tips Latihan & Maraton
+      </button>
+      <button onclick="filterBlog('teknologi')" id="btn-blog-teknologi" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-200 transition">
+        Teknologi Busa & Karbon
+      </button>
+      <button onclick="filterBlog('perawatan')" id="btn-blog-perawatan" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-200 transition">
+        Perawatan Sepatu
+      </button>
+    </div>
+
+    <!-- Featured Top Article -->
+    <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden hover:shadow-xl transition duration-300">
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        <div class="lg:col-span-7 h-72 lg:h-auto relative overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=80" 
+               alt="Panduan Tipe Kaki" class="w-full h-full object-cover hover:scale-105 transition duration-700 opacity-90">
+          <div class="absolute top-4 left-4 bg-btm-orange text-white text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
+            Featured Guide
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 p-8 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center gap-2 text-xs text-slate-400">
+              <span class="text-btm-teal font-bold uppercase tracking-wider text-[11px]">Panduan Memilih Sepatu</span>
+              <span>•</span>
+              <span>12 November 2026</span>
+            </div>
+            
+            <h2 class="font-bold text-slate-900 text-2xl font-sans hover:text-btm-orange transition leading-snug">
+              Cara Menentukan Tipe Kaki (Neutral, Pronation, Supination) Agar Bebas Cedera Saat Lari
+            </h2>
+
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Banyak pelari pemula mengalami nyeri lutut (runner's knee) atau shin splints bukan karena jarak larinya, melainkan karena salah memilih sepatu yang tidak sesuai dengan lengkungan telapak kaki (*foot arch*). Simak cara tes basah (*wet test*) sederhana di rumah dan rekomendasi sepatu BTM yang cocok.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-slate-500">Waktu Baca: 5 Menit</span>
+            <a href="koleksi.html?cat=running" class="inline-flex items-center gap-1.5 text-xs font-bold text-btm-orange hover:underline">
+              <span>Cek Sepatu Rekomendasi</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Articles Grid -->
+    <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Article 2 -->
+      <article data-cat="teknologi" class="article-card bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-xl transition group">
+        <div>
+          <div class="h-48 overflow-hidden relative bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Busa PEBAX vs EVA" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90">
+            <span class="absolute top-4 left-4 bg-btm-navy text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">Teknologi Busa</span>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <div class="text-[11px] text-slate-400">08 November 2026 • 4 Menit Baca</div>
+            <h3 class="font-bold text-slate-900 text-lg group-hover:text-btm-orange transition leading-snug">
+              Mengenal Busa PEBAX vs EVA: Mengapa BTM Lunar Menggunakan 100% Supercritical Foam?
+            </h3>
+            <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+              Memahami perbandingan ilmiah mengapa PEBAX supercritical mampu memberikan pengembalian energi hingga 85% dan tidak mudah kempes di kilometer 30 maraton.
+            </p>
+          </div>
+        </div>
+        <div class="p-6 pt-0">
+          <a href="produk-detail.html?id=3" class="text-xs font-bold text-btm-teal hover:text-teal-700 flex items-center gap-1">
+            <span>Lihat Sepatu BTM Lunar Pro</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Article 3 -->
+      <article data-cat="latihan" class="article-card bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-xl transition group">
+        <div>
+          <div class="h-48 overflow-hidden relative bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=600&q=80" alt="Latihan 5k ke 10k" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90">
+            <span class="absolute top-4 left-4 bg-teal-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">Program Latihan</span>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <div class="text-[11px] text-slate-400">04 November 2026 • 6 Menit Baca</div>
+            <h3 class="font-bold text-slate-900 text-lg group-hover:text-btm-orange transition leading-snug">
+              Program 8 Minggu Menuju 10K Pertama Anda Bersama BTM Running Club Solo
+            </h3>
+            <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+              Jadwal mingguan memadukan easy run di CFD Solo, latihan tempo, dan cross-training gym agar stamina meningkat tanpa risiko cidera hamstring atau betis.
+            </p>
+          </div>
+        </div>
+        <div class="p-6 pt-0">
+          <a href="tentang-kami.html#komunitas" class="text-xs font-bold text-btm-orange hover:underline flex items-center gap-1">
+            <span>Jadwal Lari Komunitas</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Article 4 -->
+      <article data-cat="perawatan" class="article-card bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-xl transition group">
+        <div>
+          <div class="h-48 overflow-hidden relative bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=80" alt="Merawat Sepatu Lari" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90">
+            <span class="absolute top-4 left-4 bg-amber-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">Perawatan Sepatu</span>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <div class="text-[11px] text-slate-400">01 November 2026 • 3 Menit Baca</div>
+            <h3 class="font-bold text-slate-900 text-lg group-hover:text-btm-orange transition leading-snug">
+              Jangan Masukkan ke Mesin Cuci! Panduan Tepat Mencuci Sepatu Lari & Sol Karbon
+            </h3>
+            <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+              Panas dan putaran mesin cuci dapat melemahkan lem sol dan merusak struktur pori-pori bantalan. Ikuti metode pembersihan sikat bulu lembut dan pengeringan angin alami.
+            </p>
+          </div>
+        </div>
+        <div class="p-6 pt-0">
+          <a href="produk-detail.html?id=1" class="text-xs font-bold text-btm-teal hover:text-teal-700 flex items-center gap-1">
+            <span>Panduan Rawat SwiftFlow</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Article 5 -->
+      <article data-cat="sepatu" class="article-card bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-xl transition group">
+        <div>
+          <div class="h-48 overflow-hidden relative bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="Sepatu Gym Zero Drop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90">
+            <span class="absolute top-4 left-4 bg-btm-navy text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">Gym & Fitness</span>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <div class="text-[11px] text-slate-400">28 Oktober 2026 • 4 Menit Baca</div>
+            <h3 class="font-bold text-slate-900 text-lg group-hover:text-btm-orange transition leading-snug">
+              Mengapa Jangan Menggunakan Sepatu Lari Empuk Saat Melakukan Squat & Deadlift?
+            </h3>
+            <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+              Busa sepatu lari yang terlalu tebal bertindak seperti kasur saat menahan beban ratusan kilo. Pelajari kenapa seri IronGrip Powerlifter dengan zero-drop memberi kestabilan sempurna.
+            </p>
+          </div>
+        </div>
+        <div class="p-6 pt-0">
+          <a href="produk-detail.html?id=6" class="text-xs font-bold text-btm-orange hover:underline flex items-center gap-1">
+            <span>Lihat IronGrip Powerlifter</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Article 6 -->
+      <article data-cat="latihan" class="article-card bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-xl transition group">
+        <div>
+          <div class="h-48 overflow-hidden relative bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=600&q=80" alt="Tips Lari Trail Gunung" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90">
+            <span class="absolute top-4 left-4 bg-emerald-700 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">Trail Adventure</span>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <div class="text-[11px] text-slate-400">22 Oktober 2026 • 5 Menit Baca</div>
+            <h3 class="font-bold text-slate-900 text-lg group-hover:text-btm-orange transition leading-snug">
+              5 Persiapan Wajib Sebelum Mencoba Lari Trail Pertama di Jalur Gunung Lawu
+            </h3>
+            <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+              Dari grip sol bergigi 5mm, pelindung toe-cap batu tajam, hingga hidrasi ransel lari: kunci menaklukkan medan off-road dengan aman.
+            </p>
+          </div>
+        </div>
+        <div class="p-6 pt-0">
+          <a href="produk-detail.html?id=8" class="text-xs font-bold text-btm-teal hover:text-teal-700 flex items-center gap-1">
+            <span>Lihat TrailPeak Explorer</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+  </main>
+
+  <!-- Shared Cart Drawer -->
+  <div id="cartDrawerBackdrop" onclick="closeCartDrawer()" class="fixed inset-0 bg-black/60 z-50 transition-opacity duration-300 hidden"></div>
+  <div id="cartDrawer" class="fixed top-0 right-0 h-full w-full sm:w-[420px] bg-white z-50 shadow-2xl flex flex-col justify-between transform translate-x-full transition-transform duration-300 ease-in-out">
+    <div class="p-6 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div class="flex items-center gap-2">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-btm-orange"></i>
+        <h3 class="font-bold text-slate-900 text-base">Keranjang Belanja</h3>
+        <span class="bg-btm-navy text-white text-xs px-2 py-0.5 rounded-full font-mono" id="cartDrawerCount">0</span>
+      </div>
+      <button onclick="closeCartDrawer()" class="text-slate-400 hover:text-slate-800 p-1">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <div class="p-6 flex-1 overflow-y-auto space-y-4" id="cartItemsList"></div>
+
+    <div class="p-6 border-t border-slate-200 bg-slate-50 space-y-4">
+      <div class="space-y-1.5 text-xs">
+        <div class="flex justify-between text-slate-500">
+          <span>Subtotal</span>
+          <span class="font-bold text-slate-800" id="cartSubtotalText">Rp 0</span>
+        </div>
+        <div class="flex justify-between text-emerald-600 font-semibold">
+          <span>Diskon Promo</span>
+          <span id="cartDiscountText">- Rp 0</span>
+        </div>
+        <div class="flex justify-between text-base font-extrabold text-slate-900 pt-2 border-t border-slate-200">
+          <span>Total Bayar</span>
+          <span class="text-btm-orange font-mono" id="cartTotalText">Rp 0</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2">
+        <a href="koleksi.html" class="w-full py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl text-xs text-center transition">
+          Lanjut Belanja
+        </a>
+        <button onclick="openCheckoutModal()" id="btnProceedCheckout" class="w-full py-3 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold rounded-xl text-xs transition shadow flex items-center justify-center gap-1.5">
+          <span>Checkout Web</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Chart Modal -->
+  <div id="sizeChartModal" class="fixed inset-0 bg-black/60 z-50 items-center justify-center p-4 hidden flex">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <div class="flex items-center gap-2">
+          <i data-lucide="ruler" class="w-5 h-5 text-btm-orange"></i>
+          <h3 class="font-bold text-slate-900 text-base">Panduan Ukuran Sepatu (EU / US / CM)</h3>
+        </div>
+        <button onclick="closeSizeChartModal()" class="text-slate-400 hover:text-slate-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-center border-collapse">
+          <thead><tr class="bg-slate-100 font-bold"><th class="p-2.5">EU Size</th><th class="p-2.5">US Men</th><th class="p-2.5">UK</th><th class="p-2.5">Panjang Kaki (CM)</th></tr></thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="p-2.5 font-bold">39</td><td class="p-2.5">6.5</td><td class="p-2.5">6.0</td><td class="p-2.5 font-bold">24.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">40</td><td class="p-2.5">7.0</td><td class="p-2.5">6.5</td><td class="p-2.5 font-bold">25.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">41</td><td class="p-2.5">8.0</td><td class="p-2.5">7.5</td><td class="p-2.5 font-bold">26.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">42</td><td class="p-2.5">8.5</td><td class="p-2.5">8.0</td><td class="p-2.5 font-bold">26.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">43</td><td class="p-2.5">9.5</td><td class="p-2.5">9.0</td><td class="p-2.5 font-bold">27.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">44</td><td class="p-2.5">10.0</td><td class="p-2.5">9.5</td><td class="p-2.5 font-bold">28.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">45</td><td class="p-2.5">11.0</td><td class="p-2.5">10.5</td><td class="p-2.5 font-bold">29.0 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button onclick="closeSizeChartModal()" class="w-full py-3 bg-btm-navy text-white text-xs font-bold rounded-xl hover:bg-slate-800 transition">Tutup Panduan</button>
+    </div>
+  </div>
+
+  <!-- Footer Global -->
+  <footer class="bg-btm-dark text-slate-400 text-xs pt-16 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-10 h-10 rounded-xl bg-btm-navy flex items-center justify-center text-btm-orange border border-slate-700">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <span class="font-display text-2xl tracking-wider text-white">BORN TO MOVE</span>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed max-w-sm">
+            Official Store & Workshop Born to Move. Menghadirkan perlengkapan performa berstandar internasional asal Surakarta, Indonesia.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://wa.me/6282228634536" target="_blank" class="w-9 h-9 rounded-lg bg-emerald-700 hover:bg-emerald-600 text-white transition flex items-center justify-center" title="WhatsApp 0822-2863-4536">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+            <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-gradient-to-tr hover:from-amber-500 hover:via-rose-500 hover:to-purple-600 text-slate-300 hover:text-white transition flex items-center justify-center" title="Instagram @caluci.store">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:BornToMove@gmail.com" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-btm-teal hover:text-btm-navy text-slate-300 transition flex items-center justify-center">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Navigasi Cepat</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-btm-orange transition">Beranda</a></li>
+            <li><a href="koleksi.html" class="hover:text-btm-orange transition">Katalog Produk</a></li>
+            <li><a href="tentang-kami.html" class="hover:text-btm-orange transition">Tentang Kami</a></li>
+            <li><a href="blog.html" class="text-btm-orange font-bold transition">Edukasi & Blog</a></li>
+            <li><a href="kontak.html" class="hover:text-btm-orange transition">Kontak Kami</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Koleksi Sepatu</h4>
+          <ul class="space-y-2">
+            <li><a href="koleksi.html?cat=running" class="hover:text-btm-orange transition">Road Running</a></li>
+            <li><a href="koleksi.html?cat=training" class="hover:text-btm-orange transition">Gym & Training</a></li>
+            <li><a href="koleksi.html?cat=trail" class="hover:text-btm-orange transition">Trail Running</a></li>
+            <li><a href="koleksi.html?cat=sneakers" class="hover:text-btm-orange transition">Sneakers Casual</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Layanan Konsumen</h4>
+          <ul class="space-y-2">
+            <li><a href="garansi-retur.html" class="hover:text-btm-orange transition">Garansi Tukar Ukuran 7 Hari</a></li>
+            <li><button onclick="openSizeChartModal()" class="hover:text-btm-orange transition text-left">Panduan Ukuran</button></li>
+            <li><a href="kontak.html#faq" class="hover:text-btm-orange transition">Pusat Bantuan (FAQ)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
+        <div>&copy; 2026 Born to Move. All rights reserved. Surakarta, Indonesia.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    lucide.createIcons();
+    function openSizeChartModal() { document.getElementById('sizeChartModal').classList.remove('hidden'); }
+    function closeSizeChartModal() { document.getElementById('sizeChartModal').classList.add('hidden'); }
+
+    function filterBlog(topic) {
+      document.querySelectorAll('.blog-filter-btn').forEach(btn => {
+        btn.className = "blog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-200 transition";
+      });
+      const activeBtn = document.getElementById(`btn-blog-${topic}`);
+      if (activeBtn) {
+        activeBtn.className = "blog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-btm-navy text-white shadow transition";
+      }
+
+      document.querySelectorAll('.article-card').forEach(card => {
+        if (topic === 'all' || card.getAttribute('data-cat') === topic) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+</body>
+</html>

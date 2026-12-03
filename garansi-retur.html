@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garansi & Tukar Ukuran 7 Hari – Born to Move</title>
+  <meta name="description" content="Kebijakan resmi garansi tukar ukuran 7 hari bebas biaya Born to Move. Belanja sepatu online tanpa takut salah size dengan proses tukar cepat dan transparan.">
+  
+  <!-- Google Fonts: Inter & Bebas Neue -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            btm: {
+              navy: '#0b132b',
+              dark: '#070b19',
+              blue: '#1c2541',
+              orange: '#ff5400',
+              orangeHover: '#e04a00',
+              teal: '#00f5d4',
+              gray: '#f4f6fb',
+              muted: '#64748b'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Bebas Neue', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-btm-orange selection:text-white flex flex-col min-h-screen">
+
+  <!-- ==================== TOP BAR ==================== -->
+  <div class="bg-btm-dark text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-3">
+        <span class="bg-btm-orange text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">Garansi 100% Aman</span>
+        <span>🛡️ Belanja Tanpa Ragu: Garansi Tukar Ukuran 7 Hari Bebas Biaya Se-Pulau Jawa</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="kontak.html" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-btm-orange"></i>
+          <span>Banjarsari, Surakarta</span>
+        </a>
+        <a href="https://wa.me/6282228634536" target="_blank" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span>WA: 0822-2863-4536</span>
+        </a>
+        <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="hover:text-btm-orange transition flex items-center gap-1.5">
+          <i data-lucide="instagram" class="w-3.5 h-3.5 text-pink-400"></i>
+          <span>@caluci.store</span>
+        </a>
+        <button onclick="openSizeChartModal()" class="hover:text-btm-orange transition flex items-center gap-1">
+          <i data-lucide="ruler" class="w-3.5 h-3.5"></i>
+          <span>Panduan Ukuran</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-2.5 group">
+        <div class="w-11 h-11 rounded-xl bg-btm-navy flex items-center justify-center text-btm-orange group-hover:scale-105 transition shadow-md">
+          <i data-lucide="zap" class="w-6 h-6 stroke-[2.5]"></i>
+        </div>
+        <div>
+          <span class="font-display text-3xl tracking-wider text-btm-navy block leading-none">BORN TO MOVE</span>
+          <span class="text-[10px] uppercase font-bold tracking-widest text-btm-orange -mt-0.5 block">Official Store</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center gap-8 font-semibold text-sm text-slate-700">
+        <a href="index.html" class="hover:text-btm-orange transition py-1">Beranda</a>
+        <a href="koleksi.html" class="hover:text-btm-orange transition py-1">Koleksi Produk</a>
+        <a href="tentang-kami.html" class="hover:text-btm-orange transition py-1">Tentang Kami</a>
+        <a href="blog.html" class="hover:text-btm-orange transition py-1">Edukasi & Blog</a>
+        <a href="garansi-retur.html" class="text-btm-orange transition py-1 border-b-2 border-btm-orange">Garansi Retur</a>
+        <a href="kontak.html" class="hover:text-btm-orange transition py-1">Kontak</a>
+      </nav>
+
+      <!-- Right Actions (Cart & Button) -->
+      <div class="flex items-center gap-3">
+        <button onclick="openCartDrawer()" aria-label="Keranjang Belanja" class="relative p-2.5 rounded-full bg-slate-100 text-btm-navy hover:bg-btm-navy hover:text-white transition flex items-center gap-2 px-3.5">
+          <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+          <span class="hidden sm:inline text-xs font-bold font-sans">Keranjang</span>
+          <span id="cartCountBadge" class="absolute -top-1.5 -right-1.5 bg-btm-orange text-white text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow">0</span>
+        </button>
+
+        <a href="koleksi.html" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 bg-btm-orange hover:bg-btm-orangeHover text-white text-xs font-bold rounded-xl transition shadow">
+          <span>Katalog Produk</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== PAGE BANNER ==================== -->
+  <div class="bg-btm-navy text-white py-12 px-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center gap-2 text-xs text-slate-400 mb-3">
+        <a href="index.html" class="hover:text-white transition">Beranda</a>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+        <span class="text-btm-teal font-medium">Garansi & Retur Ukuran</span>
+      </nav>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-extrabold text-btm-orange uppercase tracking-widest block">Customer Protection Guarantee</span>
+          <h1 class="font-display text-4xl sm:text-5xl text-white mt-1">GARANSI TUKAR UKURAN 7 HARI</h1>
+        </div>
+        <p class="text-slate-300 text-xs sm:text-sm max-w-md">
+          Belanja sepatu lari online tanpa rasa cemas salah ukuran. Kami jamin kepuasan pas di kaki Anda dengan proses tukar yang cepat, mudah, dan transparan.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-1 w-full space-y-16">
+    
+    <!-- 4 Langkah Mudah Penukaran -->
+    <section>
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="bg-teal-50 text-teal-800 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Alur Mudah</span>
+        <h2 class="font-display text-3xl sm:text-4xl text-btm-navy mt-2">4 LANGKAH MUDAH TUKAR UKURAN</h2>
+        <p class="text-slate-600 text-xs sm:text-sm mt-1">Tidak perlu prosedur berbelit. Kami prioritaskan kenyamanan berlari Anda.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Step 1 -->
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm relative space-y-3">
+          <div class="w-12 h-12 rounded-2xl bg-orange-50 text-btm-orange flex items-center justify-center font-display text-2xl font-bold">
+            01
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">Ajukan Klaim</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            Isi formulir klaim tukar ukuran di bawah ini dengan menyertakan nomor invoice pesanan Anda (#BTM-...).
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm relative space-y-3">
+          <div class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center font-display text-2xl font-bold">
+            02
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">Konfirmasi CS</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            Tim representatif kami mengonfirmasi ketersediaan size pengganti dan membuatkan nomor resi penjemputan paket.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm relative space-y-3">
+          <div class="w-12 h-12 rounded-2xl bg-blue-50 text-btm-navy flex items-center justify-center font-display text-2xl font-bold">
+            03
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">Kemas Sepatu</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            Masukkan kembali sepatu ke dalam kotak box aslinya lengkap beserta tag. Kurir akan menjemput paket ke rumah Anda.
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm relative space-y-3">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-display text-2xl font-bold">
+            04
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">Sepatu Baru Tiba</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            Sepatu pengganti dengan ukuran yang pas dikirimkan langsung ke alamat Anda dengan nomor resi pelacakan baru.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Grid: Form Pengajuan & Syarat Ketentuan -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      
+      <!-- Formulir Interaktif Pengajuan Retur -->
+      <div class="lg:col-span-7 bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-6">
+        <div>
+          <span class="bg-orange-50 text-btm-orange text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Formulir Retur Online</span>
+          <h3 class="font-display text-3xl text-btm-navy mt-2">FORMULIR KLAIM TUKAR UKURAN</h3>
+          <p class="text-xs text-slate-500 mt-1">Masukkan data pembelian Anda untuk memproses penukaran ukuran.</p>
+        </div>
+
+        <form id="returnClaimForm" onsubmit="handleClaimSubmit(event)" class="space-y-4 text-xs">
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Nomor Invoice -->
+            <div>
+              <label for="claimInvoice" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nomor Invoice Pesanan *</label>
+              <input type="text" id="claimInvoice" required placeholder="Cth: #BTM-1049" 
+                     class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition font-mono uppercase">
+            </div>
+
+            <!-- Nama Pembeli -->
+            <div>
+              <label for="claimName" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nama Lengkap Pembeli *</label>
+              <input type="text" id="claimName" required placeholder="Sesuai nama saat checkout" 
+                     class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- No WhatsApp -->
+            <div>
+              <label for="claimPhone" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nomor WhatsApp Aktif *</label>
+              <input type="tel" id="claimPhone" required placeholder="Cth: 081218620717" 
+                     class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
+            </div>
+
+            <!-- Seri Sepatu -->
+            <div>
+              <label for="claimProduct" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Seri Sepatu yang Ditukar *</label>
+              <select id="claimProduct" required class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition bg-white">
+                <optgroup label="NIKE">
+                  <option value="Nike Air Zoom Pegasus 41">Nike Air Zoom Pegasus 41 (Road Running)</option>
+                  <option value="Nike Metcon 9 Pro Trainer">Nike Metcon 9 Pro Trainer (Gym & Training)</option>
+                  <option value="Nike Pegasus Trail 5 GORE-TEX">Nike Pegasus Trail 5 GORE-TEX (Trail Running)</option>
+                  <option value="Nike Air Force 1 '07 Triple White">Nike Air Force 1 '07 (Sneakers Casual)</option>
+                  <option value="Nike LeBron XXI Queen City">Nike LeBron XXI (Basketball Shoes)</option>
+                  <option value="Nike Tiempo Legend 10 Academy IC">Nike Tiempo Legend 10 (Futsal Shoes)</option>
+                </optgroup>
+                <optgroup label="ADIDAS">
+                  <option value="Adidas Adizero Boston 12">Adidas Adizero Boston 12 (Road Running)</option>
+                  <option value="Adidas Dropset 2 Trainer">Adidas Dropset 2 Trainer (Gym & Training)</option>
+                  <option value="Adidas Terrex Agravic Speed Ultra">Adidas Terrex Agravic Speed Ultra (Trail Running)</option>
+                  <option value="Adidas Samba OG Classic">Adidas Samba OG (Sneakers Casual)</option>
+                  <option value="Adidas Harden Vol. 8 Pioneer">Adidas Harden Vol. 8 (Basketball Shoes)</option>
+                  <option value="Adidas Predator Club IN Futsal">Adidas Predator Club IN (Futsal Shoes)</option>
+                </optgroup>
+                <optgroup label="NEW BALANCE">
+                  <option value="New Balance Fresh Foam X 1080v13">New Balance 1080v13 (Road Running)</option>
+                  <option value="New Balance Minimus TR v2 Trainer">New Balance Minimus TR v2 (Gym & Training)</option>
+                  <option value="New Balance Fresh Foam X Hierro v8">New Balance Hierro v8 (Trail Running)</option>
+                  <option value="New Balance 550 White Green">New Balance 550 (Sneakers Casual)</option>
+                  <option value="New Balance TWO WXY v4">New Balance TWO WXY v4 (Basketball Shoes)</option>
+                  <option value="New Balance Audazo v6 Pro Futsal">New Balance Audazo v6 Pro (Futsal Shoes)</option>
+                </optgroup>
+                <optgroup label="PUMA">
+                  <option value="Puma Velocity Nitro 3">Puma Velocity Nitro 3 (Road Running)</option>
+                  <option value="Puma Fuse 2.0 Strength Trainer">Puma Fuse 2.0 (Gym & Training)</option>
+                  <option value="Puma Fast-Trac Nitro 2 Trail">Puma Fast-Trac Nitro 2 (Trail Running)</option>
+                  <option value="Puma Suede Classic XXI">Puma Suede Classic XXI (Sneakers Casual)</option>
+                  <option value="Puma MB.03 LaMelo Ball">Puma MB.03 LaMelo Ball (Basketball Shoes)</option>
+                  <option value="Puma Future Match IT Futsal">Puma Future Match IT (Futsal Shoes)</option>
+                </optgroup>
+                <optgroup label="HOKA">
+                  <option value="Hoka Clifton 9 Ultra Plush">Hoka Clifton 9 (Road Running)</option>
+                  <option value="Hoka Kawana 2 Multi-Fitness">Hoka Kawana 2 (Gym & Training)</option>
+                  <option value="Hoka Speedgoat 6 Vibram">Hoka Speedgoat 6 (Trail Running)</option>
+                  <option value="Hoka Transport Lifestyle">Hoka Transport (Sneakers Casual)</option>
+                  <option value="Hoka Mach X High-Energy Court">Hoka Mach X (Basketball Shoes)</option>
+                  <option value="Hoka Bondi Indoor Speed Flex">Hoka Bondi Indoor (Futsal Shoes)</option>
+                </optgroup>
+                <optgroup label="ASICS">
+                  <option value="Asics Gel-Nimbus 26 PureGEL">Asics Gel-Nimbus 26 (Road Running)</option>
+                  <option value="Asics Gel-Contend 8 Multi-Sport">Asics Gel-Contend 8 (Gym & Training)</option>
+                  <option value="Asics Gel-Trabuco 12 Trail">Asics Gel-Trabuco 12 (Trail Running)</option>
+                  <option value="Asics Gel-Kayano 14 Silver Cream">Asics Gel-Kayano 14 (Sneakers Casual)</option>
+                  <option value="Asics Nova Surge 2 Basketball">Asics Nova Surge 2 (Basketball Shoes)</option>
+                  <option value="Asics Calcetto WD 8 Wide Futsal">Asics Calcetto WD 8 (Futsal Shoes)</option>
+                </optgroup>
+              </select>
+            </div>
+          </div>
+
+          <!-- Ukuran Lama & Ukuran Baru -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="oldSize" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Ukuran Saat Ini *</label>
+              <select id="oldSize" required class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition bg-white">
+                <option value="39">Size 39 (24.5 cm)</option>
+                <option value="40">Size 40 (25.0 cm)</option>
+                <option value="41" selected>Size 41 (26.0 cm)</option>
+                <option value="42">Size 42 (26.5 cm)</option>
+                <option value="43">Size 43 (27.5 cm)</option>
+                <option value="44">Size 44 (28.0 cm)</option>
+                <option value="45">Size 45 (29.0 cm)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="newSize" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Ukuran Baru yang Diinginkan *</label>
+              <select id="newSize" required class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition bg-white">
+                <option value="39">Size 39 (24.5 cm)</option>
+                <option value="40">Size 40 (25.0 cm)</option>
+                <option value="41">Size 41 (26.0 cm)</option>
+                <option value="42" selected>Size 42 (26.5 cm)</option>
+                <option value="43">Size 43 (27.5 cm)</option>
+                <option value="44">Size 44 (28.0 cm)</option>
+                <option value="45">Size 45 (29.0 cm)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Alasan Penukaran -->
+          <div>
+            <label for="claimReason" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Alasan Penukaran Ukuran *</label>
+            <select id="claimReason" required class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition bg-white">
+              <option value="Kekecilan / jari kaki menyentuh ujung depan (Up size)">Kekecilan / jari kaki menyentuh ujung depan (Butuh Up-Size)</option>
+              <option value="Kebesaran / tumit terlepas saat melangkah (Down size)">Kebesaran / tumit terlepas saat melangkah (Butuh Down-Size)</option>
+              <option value="Terlalu sempit di bagian lebar punggung kaki (Wide Foot)">Terlalu sempit di bagian punggung kaki (Kaki Lebar)</option>
+              <option value="Lainnya">Lainnya</option>
+            </select>
+          </div>
+
+          <!-- Alamat Pengiriman Pengganti -->
+          <div>
+            <label for="claimAddress" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Alamat Pengiriman Sepatu Baru *</label>
+            <textarea id="claimAddress" required rows="3" placeholder="Tuliskan alamat lengkap pengiriman untuk sepatu baru beserta kelurahan, kecamatan, dan kode pos"
+                      class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition"></textarea>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row gap-3">
+            <button type="submit" class="flex-1 py-3.5 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold rounded-xl transition shadow flex items-center justify-center gap-2">
+              <i data-lucide="shield-check" class="w-4 h-4"></i>
+              <span>Kirim Pengajuan Klaim</span>
+            </button>
+            <button type="button" onclick="sendClaimWhatsApp()" class="py-3.5 px-6 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition shadow flex items-center justify-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Klaim via WhatsApp (0822-2863-4536)</span>
+            </button>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Syarat & Ketentuan Card -->
+      <div class="lg:col-span-5 space-y-6">
+        
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-4 text-xs">
+          <h4 class="font-bold text-slate-900 text-sm flex items-center gap-2 pb-3 border-b border-slate-100">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-600"></i>
+            <span>Syarat Kelayakan Penukaran</span>
+          </h4>
+
+          <ul class="space-y-3 text-slate-600 leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="clock" class="w-4 h-4 text-btm-orange shrink-0 mt-0.5"></i>
+              <span><strong>Maksimal 7 Hari Kalender:</strong> Pengajuan wajib diajukan maksimal 7 hari sejak kurir menyatakan paket berstatus diterima.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="home" class="w-4 h-4 text-btm-teal shrink-0 mt-0.5"></i>
+              <span><strong>Hanya Dicoba di Dalam Ruangan:</strong> Sepatu hanya boleh dicoba di lantai bersih atau karpet kamar, tidak berdebu, dan belum dipakai di jalan aspal/outdoor.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="package" class="w-4 h-4 text-btm-navy shrink-0 mt-0.5"></i>
+              <span><strong>Kelengkapan Kotak Utuh:</strong> Box sepatu, tag gantung resmi, dan pelindung sol dalam wajib dalam kondisi lengkap dan bersih.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="truck" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+              <span><strong>Ongkos Kirim Ditanggung BTM:</strong> Untuk pengiriman area se-Pulau Jawa, ongkir penjemputan dan pengiriman size baru 100% gratis.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tips Memilih Ukuran -->
+        <div class="bg-blue-50/70 p-6 rounded-3xl border border-blue-100 space-y-3 text-xs text-slate-700">
+          <h4 class="font-bold text-btm-navy text-sm flex items-center gap-2">
+            <i data-lucide="ruler" class="w-4 h-4 text-btm-orange"></i>
+            <span>Tips Menghindari Salah Ukuran</span>
+          </h4>
+          <p class="leading-relaxed">
+            Untuk sepatu lari (*running shoes*), kami menyarankan menambahkan ruang luang sebesar <strong>0.5 cm s/d 1 cm</strong> dari panjang telapak kaki asli Anda untuk mengantisipasi pemuaian kaki saat berlari di atas 5 km.
+          </p>
+          <button onclick="openSizeChartModal()" class="inline-flex items-center gap-1.5 font-bold text-btm-orange hover:underline pt-1">
+            <span>Buka Tabel Size Chart (CM)</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Modal Klaim Berhasil -->
+  <div id="claimModal" class="fixed inset-0 bg-black/60 z-50 items-center justify-center p-4 hidden flex">
+    <div class="bg-white rounded-3xl max-w-md w-full p-8 shadow-2xl border border-slate-200 text-center space-y-4">
+      <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+        <i data-lucide="check" class="w-8 h-8 stroke-[3]"></i>
+      </div>
+      <h3 class="font-bold text-slate-900 text-xl font-sans">Klaim Retur Berhasil Diajukan!</h3>
+      <p class="text-xs text-slate-600 leading-relaxed">
+        Tiket klaim garansi penukaran ukuran Anda telah dicatat oleh sistem layanan konsumen Born to Move:
+      </p>
+      
+      <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 text-xs text-left space-y-1.5 font-mono">
+        <div>Nomor Tiket Retur: <strong class="text-btm-orange" id="modalClaimId">#RET-BTM-9801</strong></div>
+        <div>Invoice Terkait: <span id="modalClaimInvoice">#BTM-1049</span></div>
+        <div>Produk: <span id="modalClaimProduct">SwiftFlow Road Runner</span></div>
+        <div>Tukar: <span id="modalClaimSizes" class="text-emerald-700 font-bold">Size 41 -> Size 42</span></div>
+      </div>
+
+      <p class="text-[11px] text-slate-400">Kurir penjemputan paket akan dijadwalkan setelah tim CS memverifikasi ketersediaan stok fisik size baru Anda.</p>
+
+      <button onclick="closeClaimModal()" class="w-full py-3 bg-btm-navy text-white text-xs font-bold rounded-xl hover:bg-slate-800 transition">
+        Selesai & Tutup
+      </button>
+    </div>
+  </div>
+
+  <!-- Size Chart Modal -->
+  <div id="sizeChartModal" class="fixed inset-0 bg-black/60 z-50 items-center justify-center p-4 hidden flex">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <div class="flex items-center gap-2">
+          <i data-lucide="ruler" class="w-5 h-5 text-btm-orange"></i>
+          <h3 class="font-bold text-slate-900 text-base">Panduan Ukuran Sepatu (EU / US / CM)</h3>
+        </div>
+        <button onclick="closeSizeChartModal()" class="text-slate-400 hover:text-slate-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-center border-collapse">
+          <thead><tr class="bg-slate-100 font-bold"><th class="p-2.5">EU Size</th><th class="p-2.5">US Men</th><th class="p-2.5">UK</th><th class="p-2.5">Panjang Kaki (CM)</th></tr></thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="p-2.5 font-bold">39</td><td class="p-2.5">6.5</td><td class="p-2.5">6.0</td><td class="p-2.5 font-bold">24.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">40</td><td class="p-2.5">7.0</td><td class="p-2.5">6.5</td><td class="p-2.5 font-bold">25.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">41</td><td class="p-2.5">8.0</td><td class="p-2.5">7.5</td><td class="p-2.5 font-bold">26.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">42</td><td class="p-2.5">8.5</td><td class="p-2.5">8.0</td><td class="p-2.5 font-bold">26.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">43</td><td class="p-2.5">9.5</td><td class="p-2.5">9.0</td><td class="p-2.5 font-bold">27.5 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">44</td><td class="p-2.5">10.0</td><td class="p-2.5">9.5</td><td class="p-2.5 font-bold">28.0 cm</td></tr>
+            <tr><td class="p-2.5 font-bold">45</td><td class="p-2.5">11.0</td><td class="p-2.5">10.5</td><td class="p-2.5 font-bold">29.0 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button onclick="closeSizeChartModal()" class="w-full py-3 bg-btm-navy text-white text-xs font-bold rounded-xl hover:bg-slate-800 transition">Tutup Panduan</button>
+    </div>
+  </div>
+
+  <!-- Shared Cart Drawer -->
+  <div id="cartDrawerBackdrop" onclick="closeCartDrawer()" class="fixed inset-0 bg-black/60 z-50 transition-opacity duration-300 hidden"></div>
+  <div id="cartDrawer" class="fixed top-0 right-0 h-full w-full sm:w-[420px] bg-white z-50 shadow-2xl flex flex-col justify-between transform translate-x-full transition-transform duration-300 ease-in-out">
+    <div class="p-6 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div class="flex items-center gap-2">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-btm-orange"></i>
+        <h3 class="font-bold text-slate-900 text-base">Keranjang Belanja</h3>
+        <span class="bg-btm-navy text-white text-xs px-2 py-0.5 rounded-full font-mono" id="cartDrawerCount">0</span>
+      </div>
+      <button onclick="closeCartDrawer()" class="text-slate-400 hover:text-slate-800 p-1">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <div class="p-6 flex-1 overflow-y-auto space-y-4" id="cartItemsList"></div>
+
+    <div class="p-6 border-t border-slate-200 bg-slate-50 space-y-4">
+      <div class="space-y-1.5 text-xs">
+        <div class="flex justify-between text-slate-500">
+          <span>Subtotal</span>
+          <span class="font-bold text-slate-800" id="cartSubtotalText">Rp 0</span>
+        </div>
+        <div class="flex justify-between text-emerald-600 font-semibold">
+          <span>Diskon Promo</span>
+          <span id="cartDiscountText">- Rp 0</span>
+        </div>
+        <div class="flex justify-between text-base font-extrabold text-slate-900 pt-2 border-t border-slate-200">
+          <span>Total Bayar</span>
+          <span class="text-btm-orange font-mono" id="cartTotalText">Rp 0</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2">
+        <a href="koleksi.html" class="w-full py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl text-xs text-center transition">
+          Lanjut Belanja
+        </a>
+        <button onclick="openCheckoutModal()" id="btnProceedCheckout" class="w-full py-3 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold rounded-xl text-xs transition shadow flex items-center justify-center gap-1.5">
+          <span>Checkout Web</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Global -->
+  <footer class="bg-btm-dark text-slate-400 text-xs pt-16 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-10 h-10 rounded-xl bg-btm-navy flex items-center justify-center text-btm-orange border border-slate-700">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <span class="font-display text-2xl tracking-wider text-white">BORN TO MOVE</span>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed max-w-sm">
+            Official Store & Workshop Born to Move. Menghadirkan perlengkapan performa berstandar internasional asal Surakarta, Indonesia.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://wa.me/6282228634536" target="_blank" class="w-9 h-9 rounded-lg bg-emerald-700 hover:bg-emerald-600 text-white transition flex items-center justify-center" title="WhatsApp 0822-2863-4536">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+            <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-gradient-to-tr hover:from-amber-500 hover:via-rose-500 hover:to-purple-600 text-slate-300 hover:text-white transition flex items-center justify-center" title="Instagram @caluci.store">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:BornToMove@gmail.com" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-btm-teal hover:text-btm-navy text-slate-300 transition flex items-center justify-center">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Navigasi Cepat</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-btm-orange transition">Beranda</a></li>
+            <li><a href="koleksi.html" class="hover:text-btm-orange transition">Katalog Produk</a></li>
+            <li><a href="tentang-kami.html" class="hover:text-btm-orange transition">Tentang Kami</a></li>
+            <li><a href="blog.html" class="hover:text-btm-orange transition">Edukasi & Blog</a></li>
+            <li><a href="kontak.html" class="hover:text-btm-orange transition">Kontak Kami</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Koleksi Sepatu</h4>
+          <ul class="space-y-2">
+            <li><a href="koleksi.html?cat=running" class="hover:text-btm-orange transition">Road Running</a></li>
+            <li><a href="koleksi.html?cat=training" class="hover:text-btm-orange transition">Gym & Training</a></li>
+            <li><a href="koleksi.html?cat=trail" class="hover:text-btm-orange transition">Trail Running</a></li>
+            <li><a href="koleksi.html?cat=sneakers" class="hover:text-btm-orange transition">Sneakers Casual</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4">Layanan Konsumen</h4>
+          <ul class="space-y-2">
+            <li><a href="garansi-retur.html" class="text-btm-orange font-bold transition">Garansi Tukar Ukuran 7 Hari</a></li>
+            <li><button onclick="openSizeChartModal()" class="hover:text-btm-orange transition text-left">Panduan Ukuran</button></li>
+            <li><a href="kontak.html#faq" class="hover:text-btm-orange transition">Pusat Bantuan (FAQ)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
+        <div>&copy; 2026 Born to Move. All rights reserved. Surakarta, Indonesia.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    lucide.createIcons();
+    function openSizeChartModal() { document.getElementById('sizeChartModal').classList.remove('hidden'); }
+    function closeSizeChartModal() { document.getElementById('sizeChartModal').classList.add('hidden'); }
+
+    // Handler form retur
+    function handleClaimSubmit(e) {
+      e.preventDefault();
+      const invoice = document.getElementById('claimInvoice').value.trim();
+      const product = document.getElementById('claimProduct').value;
+      const oldSize = document.getElementById('oldSize').value;
+      const newSize = document.getElementById('newSize').value;
+      const claimId = `#RET-BTM-${Math.floor(1000 + Math.random() * 9000)}`;
+
+      document.getElementById('modalClaimId').textContent = claimId;
+      document.getElementById('modalClaimInvoice').textContent = invoice;
+      document.getElementById('modalClaimProduct').textContent = product;
+      document.getElementById('modalClaimSizes').textContent = `Size ${oldSize} -> Size ${newSize}`;
+
+      document.getElementById('claimModal').classList.remove('hidden');
+      document.getElementById('returnClaimForm').reset();
+    }
+
+    function closeClaimModal() {
+      document.getElementById('claimModal').classList.add('hidden');
+    }
+
+    // Ajukan Klaim via WhatsApp Resmi
+    function sendClaimWhatsApp() {
+      const invoice = document.getElementById('claimInvoice').value.trim();
+      const name = document.getElementById('claimName').value.trim();
+      const product = document.getElementById('claimProduct').value;
+      const oldSize = document.getElementById('oldSize').value;
+      const newSize = document.getElementById('newSize').value;
+      const reason = document.getElementById('claimReason').value;
+
+      if (!invoice || !name) {
+        alert("Mohon isi minimal Nomor Invoice dan Nama Lengkap Anda.");
+        return;
+      }
+
+      const text = `Halo Admin Born to Move,\n\nSaya ingin mengajukan Tukar Ukuran 7 Hari:\nNo. Invoice: ${invoice}\nNama: ${name}\nProduk: ${product}\nUkuran Saat Ini: Size ${oldSize}\nUkuran Pengganti: Size ${newSize}\nAlasan: ${reason}\n\nMohon petunjuk penjemputan paketnya, terima kasih!`;
+
+      try {
+        navigator.clipboard.writeText(text);
+      } catch (e) {}
+
+      const waUrl = `https://api.whatsapp.com/send?phone=6282228634536&text=${encodeURIComponent(text)}`;
+      window.open(waUrl, '_blank');
+    }
+    const sendClaimInstagram = sendClaimWhatsApp;
+  </script>
+</body>
+</html>
