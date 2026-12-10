@@ -655,17 +655,21 @@
   <script src="js/cart.js"></script>
   <script>
     let currentProduct = null;
+    let currentGalleryImages = [];
     let selectedDetailSize = null;
     let selectedDetailQty = 1;
 
     function renderProductDetails() {
+      if (typeof BTM_PRODUCTS === 'undefined' || !BTM_PRODUCTS.length) return;
+
       // Ambil id dari URL: ?id=X
       const urlParams = new URLSearchParams(window.location.search);
-      const idParam = parseInt(urlParams.get('id'), 10) || 1;
+      const idParam = parseInt(urlParams.get('id'), 10);
 
       currentProduct = BTM_PRODUCTS.find(p => p.id === idParam) || BTM_PRODUCTS[0];
-      selectedDetailSize = currentProduct.sizes[0];
+      selectedDetailSize = (currentProduct.sizes && currentProduct.sizes[0]) || '40';
       selectedDetailQty = 1;
+      document.getElementById('productQtyDisplay').textContent = selectedDetailQty;
 
       // Update Page Meta
       document.getElementById('pageTitle').textContent = `${currentProduct.name} (${currentProduct.brand}) – Born to Move`;
@@ -685,14 +689,19 @@
       document.getElementById('productOriginalPrice').textContent = formatRupiah(currentProduct.originalPrice);
       document.getElementById('productDiscountBadge').textContent = `Hemat ${currentProduct.discountPercent}%`;
 
-      // Photo Gallery
+      // Photo Gallery (gabungkan mainImage & gallery tanpa duplikat, pakai index agar aman dari karakter petik)
+      currentGalleryImages = Array.from(new Set([
+        currentProduct.mainImage,
+        ...(Array.isArray(currentProduct.gallery) ? currentProduct.gallery : [])
+      ].filter(Boolean)));
+
       const mainImg = document.getElementById('mainGalleryImage');
-      mainImg.src = currentProduct.mainImage;
+      mainImg.src = currentGalleryImages[0] || '';
       mainImg.alt = currentProduct.name;
 
       const thumbsContainer = document.getElementById('galleryThumbnailsContainer');
-      thumbsContainer.innerHTML = currentProduct.gallery.map((imgUrl, index) => `
-        <button onclick="switchMainImage('${imgUrl}', this)" class="gallery-thumb border-2 ${index === 0 ? 'border-btm-orange' : 'border-slate-200'} rounded-2xl overflow-hidden p-1 bg-white hover:border-btm-orange transition h-20 flex items-center justify-center">
+      thumbsContainer.innerHTML = currentGalleryImages.map((imgUrl, index) => `
+        <button type="button" onclick="switchMainImageByIndex(${index}, this)" class="gallery-thumb border-2 ${index === 0 ? 'border-btm-orange' : 'border-slate-200'} rounded-2xl overflow-hidden p-1 bg-white hover:border-btm-orange transition h-20 flex items-center justify-center">
           <img src="${imgUrl}" alt="Thumbnail ${index + 1}" class="w-full h-full object-contain">
         </button>
       `).join('');
@@ -701,11 +710,11 @@
       renderSizeButtons();
 
       // Tab Contents
-      document.getElementById('fullProductDescription').textContent = currentProduct.description;
+      document.getElementById('fullProductDescription').textContent = currentProduct.description || '-';
       
       // Features List
       const featuresContainer = document.getElementById('productFeaturesList');
-      featuresContainer.innerHTML = currentProduct.features.map(feat => `
+      featuresContainer.innerHTML = (currentProduct.features || []).map(feat => `
         <li class="flex items-start gap-2 bg-slate-50 p-3 rounded-xl border border-slate-100">
           <i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
           <span>${feat}</span>
@@ -714,7 +723,7 @@
 
       // Specs Table
       const specsBody = document.getElementById('specsTableBody');
-      specsBody.innerHTML = Object.entries(currentProduct.specs).map(([key, val]) => {
+      specsBody.innerHTML = Object.entries(currentProduct.specs || {}).map(([key, val]) => {
         // Label formatting
         const label = key.replace(/([A-Z])/g, ' $1').replace(/^./, str => str.toUpperCase());
         return `
@@ -726,9 +735,10 @@
       }).join('');
 
       // Reviews
-      document.getElementById('tabReviewsCount').textContent = currentProduct.reviews.length;
+      const reviews = currentProduct.reviews || [];
+      document.getElementById('tabReviewsCount').textContent = reviews.length;
       const reviewsContainer = document.getElementById('reviewsListContainer');
-      reviewsContainer.innerHTML = currentProduct.reviews.map(rev => `
+      reviewsContainer.innerHTML = reviews.map(rev => `
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
           <div class="flex items-center justify-between">
             <div class="flex items-center gap-2">
@@ -752,27 +762,33 @@
       if (window.lucide) lucide.createIcons();
     }
 
-    function switchMainImage(url, btn) {
+    function switchMainImageByIndex(index, btn) {
+      const url = currentGalleryImages[index];
+      if (!url) return;
       document.getElementById('mainGalleryImage').src = url;
       document.querySelectorAll('.gallery-thumb').forEach(b => {
         b.className = "gallery-thumb border-2 border-slate-200 rounded-2xl overflow-hidden p-1 bg-white hover:border-btm-orange transition h-20 flex items-center justify-center";
       });
-      btn.className = "gallery-thumb border-2 border-btm-orange rounded-2xl overflow-hidden p-1 bg-white hover:border-btm-orange transition h-20 flex items-center justify-center";
+      if (btn) {
+        btn.className = "gallery-thumb border-2 border-btm-orange rounded-2xl overflow-hidden p-1 bg-white hover:border-btm-orange transition h-20 flex items-center justify-center";
+      }
     }
 
     function renderSizeButtons() {
       const container = document.getElementById('productSizeButtonsContainer');
-      container.innerHTML = currentProduct.sizes.map(size => {
+      const sizes = currentProduct.sizes || [];
+      container.innerHTML = sizes.map(size => {
         const isSelected = selectedDetailSize === size;
         return `
-          <button onclick="selectDetailSize('${size}')" class="px-4 py-2.5 text-xs font-bold rounded-xl border transition ${isSelected ? 'bg-btm-navy text-white border-btm-navy shadow-md' : 'bg-white text-slate-700 border-slate-200 hover:border-slate-400'}">
+          <button type="button" onclick="selectDetailSize('${size}')" class="px-4 py-2.5 text-xs font-bold rounded-xl border transition ${isSelected ? 'bg-btm-navy text-white border-btm-navy shadow-md' : 'bg-white text-slate-700 border-slate-200 hover:border-slate-400'}">
             Size ${size}
           </button>
         `;
       }).join('');
 
       document.getElementById('activeSizeDisplay').textContent = `Size ${selectedDetailSize}`;
-      const stock = currentProduct.stock[selectedDetailSize] || 5;
+      const stockMap = currentProduct.stock || {};
+      const stock = stockMap[selectedDetailSize] !== undefined ? stockMap[selectedDetailSize] : 5;
       document.getElementById('stockIndicator').textContent = `Tersisa ${stock} pasang siap kirim`;
     }
 
@@ -787,21 +803,19 @@
     }
 
     function handleAddToCartClick() {
+      if (!currentProduct) return;
       btmAddToCart(currentProduct.id, selectedDetailSize, selectedDetailQty);
     }
 
     function handleBuyNowClick() {
+      if (!currentProduct) return;
       btmAddToCart(currentProduct.id, selectedDetailSize, selectedDetailQty);
       openCheckoutModal();
     }
 
-    const BTM_WHATSAPP_NUMBER = "6282228634536";
-    const BTM_WHATSAPP_URL = "https://wa.me/6282228634536";
-    const BTM_INSTAGRAM_DM_URL = "https://ig.me/m/caluci.store";
-    const BTM_INSTAGRAM_PROFILE_URL = "https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==";
-    const BTM_INSTAGRAM_URL = BTM_INSTAGRAM_DM_URL;
-
+    // Konstanta BTM_WHATSAPP_NUMBER, BTM_WHATSAPP_URL, dan BTM_INSTAGRAM_* sudah didefinisikan di js/cart.js
     function handleWhatsAppAsk() {
+      if (!currentProduct) return;
       const text = `Halo Admin Born to Move, saya ingin bertanya tentang ketersediaan stok produk ${currentProduct.name} (Size: ${selectedDetailSize}). Apakah masih ready stock untuk dipesan?`;
       try {
         navigator.clipboard.writeText(text);
@@ -855,10 +869,6 @@
           </div>
           <a href="produk-detail.html?id=${p.id}" class="block w-full py-2 bg-slate-100 hover:bg-btm-navy hover:text-white text-center font-bold text-xs rounded-xl transition">
             Lihat Detail Sepatu
-          </a>
-        </div>
-      `).join('');
-    }
           </a>
         </div>
       `).join('');
