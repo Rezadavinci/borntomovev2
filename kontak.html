@@ -133,25 +133,211 @@
           <h1 class="font-display text-4xl sm:text-5xl text-white mt-1">HUBUNGI TIM BORN TO MOVE</h1>
         </div>
         <p class="text-slate-300 text-xs sm:text-sm max-w-md">
-          Kami siap membantu kebutuhan konsultasi ukuran sepatu, pengecekan pesanan, klaim garansi tukar ukuran, maupun kerjasama komunitas.
+          Pilih jalur kontak sesuai kebutuhan Anda: <strong>Kontak Produk</strong> untuk tanya stok &amp; pemesanan, atau <strong>Kontak Service</strong> untuk garansi, retur, dan bantuan pesanan.
         </p>
       </div>
     </div>
   </div>
 
-  <!-- ==================== MAIN CONTACT GRID ==================== -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-1 w-full">
+  <!-- ==================== MAIN CONTACT GRID (2 DIVISI: PRODUK & SERVICE) ==================== -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-1 w-full space-y-12">
     
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+    <!-- 2 Bagian Kontak: 1 untuk Produk, 1 untuk Service -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+
+      <!-- ==================== BAGIAN 1: KONTAK PRODUK ==================== -->
+      <section id="kontak-produk" class="bg-white rounded-3xl border-2 border-orange-100 shadow-sm overflow-hidden">
+        <div class="bg-gradient-to-r from-btm-navy to-btm-blue p-6 text-white">
+          <div class="flex items-center justify-between gap-3">
+            <span class="bg-btm-orange text-white text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Kontak 1 • Divisi Produk</span>
+            <i data-lucide="shopping-bag" class="w-5 h-5 text-btm-orange"></i>
+          </div>
+          <h2 class="font-display text-3xl mt-3 tracking-wide">KONTAK PRODUK &amp; PEMESANAN</h2>
+          <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+            Khusus konsultasi stok sepatu, rekomendasi ukuran (size fit), pemilihan kategori olahraga, hingga pemesanan satuan maupun komunitas.
+          </p>
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-6">
+          <!-- Saluran Langsung Kontak Produk -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <a href="https://wa.me/6282228634536?text=Halo%20Kontak%20Produk%20Born%20to%20Move%2C%20saya%20ingin%20bertanya%20mengenai%20stok%20%26%20pemesanan%20sepatu." target="_blank"
+               class="flex items-center gap-3 p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 hover:bg-emerald-100 transition">
+              <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div class="font-bold text-slate-900">WA Sales Produk</div>
+                <div class="font-mono font-bold text-emerald-700">+62 822-2863-4536</div>
+              </div>
+            </a>
+
+            <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank"
+               class="flex items-center gap-3 p-3.5 rounded-2xl bg-pink-50 border border-pink-200 hover:bg-pink-100 transition">
+              <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 text-white flex items-center justify-center shrink-0">
+                <i data-lucide="instagram" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div class="font-bold text-slate-900">DM Katalog Produk</div>
+                <div class="font-mono font-bold text-btm-orange">@caluci.store</div>
+              </div>
+            </a>
+          </div>
+
+          <!-- Form Khusus Kontak Produk -->
+          <form id="productContactForm" onsubmit="handleContactSubmit(event, 'produk')" class="space-y-4 text-xs pt-2 border-t border-slate-100">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="prodContactName" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nama Lengkap *</label>
+                <input type="text" id="prodContactName" required placeholder="Cth: Bambang Santoso"
+                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
+              </div>
+              <div>
+                <label for="prodContactPhone" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nomor WhatsApp *</label>
+                <input type="tel" id="prodContactPhone" required placeholder="Cth: 081234567890"
+                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="prodContactTopic" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Keperluan Produk *</label>
+                <select id="prodContactTopic" required class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition bg-white">
+                  <option value="Cek Stok & Ketersediaan Sepatu">Cek Stok &amp; Ketersediaan Sepatu</option>
+                  <option value="Konsultasi Ukuran Sepatu (Size Fit)">Konsultasi Ukuran Sepatu (Size Fit)</option>
+                  <option value="Rekomendasi Sepatu Olahraga">Rekomendasi Tipe Sepatu</option>
+                  <option value="Pemesanan Komunitas / Reseller">Pemesanan Komunitas / Reseller</option>
+                </select>
+              </div>
+              <div>
+                <label for="prodContactItem" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Seri Sepatu (Opsional)</label>
+                <input type="text" id="prodContactItem" placeholder="Cth: Nike Pegasus 41 / Hoka Clifton"
+                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
+              </div>
+            </div>
+
+            <div>
+              <label for="prodContactMessage" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Detail Pertanyaan Produk *</label>
+              <textarea id="prodContactMessage" required rows="4" placeholder="Contoh: Panjang kaki saya 26.5 cm, kira-kira cocok size berapa untuk seri Road Running?"
+                        class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition"></textarea>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <button type="button" onclick="sendProductViaWhatsApp()" class="w-full py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition shadow flex items-center justify-center gap-2">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>WA Kontak Produk</span>
+              </button>
+              <button type="submit" class="w-full py-3.5 bg-btm-orange hover:bg-btm-orangeHover text-white font-bold rounded-xl transition shadow flex items-center justify-center gap-2">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Kirim Tiket Produk</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ==================== BAGIAN 2: KONTAK SERVICE ==================== -->
+      <section id="kontak-service" class="bg-white rounded-3xl border-2 border-teal-100 shadow-sm overflow-hidden">
+        <div class="bg-gradient-to-r from-slate-900 to-teal-900 p-6 text-white">
+          <div class="flex items-center justify-between gap-3">
+            <span class="bg-btm-teal text-btm-navy text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Kontak 2 • Divisi Service</span>
+            <i data-lucide="wrench" class="w-5 h-5 text-btm-teal"></i>
+          </div>
+          <h2 class="font-display text-3xl mt-3 tracking-wide">KONTAK SERVICE &amp; GARANSI</h2>
+          <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+            Khusus layanan purna jual: klaim garansi tukar ukuran 7 hari, lacak resi pengiriman, kendala pesanan, dan panduan perawatan/repair sepatu.
+          </p>
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-6">
+          <!-- Saluran Langsung Kontak Service -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <a href="https://wa.me/6282228634536?text=Halo%20Kontak%20Service%20Born%20to%20Move%2C%20saya%20membutuhkan%20bantuan%20layanan%20purna%20jual%20%2F%20garansi%20pesanan." target="_blank"
+               class="flex items-center gap-3 p-3.5 rounded-2xl bg-teal-50 border border-teal-200 hover:bg-teal-100 transition">
+              <div class="w-9 h-9 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0">
+                <i data-lucide="headphones" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div class="font-bold text-slate-900">WA Customer Service</div>
+                <div class="font-mono font-bold text-teal-700">+62 822-2863-4536</div>
+              </div>
+            </a>
+
+            <a href="garansi-retur.html"
+               class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 hover:bg-slate-100 transition">
+              <div class="w-9 h-9 rounded-xl bg-btm-navy text-btm-teal flex items-center justify-center shrink-0">
+                <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div class="font-bold text-slate-900">Portal Garansi &amp; Retur</div>
+                <div class="font-semibold text-btm-orange">Tukar Ukuran 7 Hari &rarr;</div>
+              </div>
+            </a>
+          </div>
+
+          <!-- Form Khusus Kontak Service -->
+          <form id="serviceContactForm" onsubmit="handleContactSubmit(event, 'service')" class="space-y-4 text-xs pt-2 border-t border-slate-100">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="srvContactName" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nama Lengkap *</label>
+                <input type="text" id="srvContactName" required placeholder="Cth: Bagus Pratama"
+                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-teal-600 transition">
+              </div>
+              <div>
+                <label for="srvContactPhone" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nomor WhatsApp *</label>
+                <input type="tel" id="srvContactPhone" required placeholder="Cth: 081234567890"
+                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-teal-600 transition">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="srvContactTopic" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Jenis Layanan Service *</label>
+                <select id="srvContactTopic" required class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-teal-600 transition bg-white">
+                  <option value="Klaim Garansi & Tukar Ukuran 7 Hari">Klaim Garansi &amp; Tukar Ukuran 7 Hari</option>
+                  <option value="Cek Status Pengiriman / Resi">Cek Status Pengiriman / Resi</option>
+                  <option value="Komplain / Kendala Pesanan">Komplain / Kendala Pesanan</option>
+                  <option value="Layanan Perawatan & Repair Sepatu">Perawatan &amp; Repair Sepatu</option>
+                </select>
+              </div>
+              <div>
+                <label for="srvContactOrderId" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">No. Invoice (Opsional)</label>
+                <input type="text" id="srvContactOrderId" placeholder="Cth: #BTM-20261210-1234"
+                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-teal-600 transition">
+              </div>
+            </div>
+
+            <div>
+              <label for="srvContactMessage" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Detail Kendala / Permintaan Service *</label>
+              <textarea id="srvContactMessage" required rows="4" placeholder="Jelaskan kendala pengiriman, penukaran ukuran, atau kebutuhan perawatan sepatu Anda..."
+                        class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-teal-600 transition"></textarea>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <button type="button" onclick="sendServiceViaWhatsApp()" class="w-full py-3.5 bg-teal-600 hover:bg-teal-700 text-white font-bold rounded-xl transition shadow flex items-center justify-center gap-2">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>WA Kontak Service</span>
+              </button>
+              <button type="submit" class="w-full py-3.5 bg-btm-navy hover:bg-slate-800 text-white font-bold rounded-xl transition shadow flex items-center justify-center gap-2">
+                <i data-lucide="send" class="w-4 h-4 text-btm-teal"></i>
+                <span>Kirim Tiket Service</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ==================== INFORMASI TOKO FISIK & PETA ==================== -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
       
-      <!-- ==================== LEFT: CONTACT INFO & MAP ==================== -->
-      <div class="lg:col-span-5 space-y-6">
-        
-        <!-- Contact Cards -->
-        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-6">
+      <!-- Left: Info Toko Fisik -->
+      <div class="lg:col-span-5">
+        <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-6 h-full">
           <h3 class="font-bold text-slate-900 text-base flex items-center gap-2 pb-3 border-b border-slate-100">
             <i data-lucide="store" class="w-5 h-5 text-btm-orange"></i>
-            <span>Informasi Toko & Workshop Resmi</span>
+            <span>Informasi Toko &amp; Workshop Resmi</span>
           </h3>
 
           <div class="space-y-4 text-xs">
@@ -161,7 +347,7 @@
                 <i data-lucide="map-pin" class="w-4 h-4"></i>
               </div>
               <div>
-                <h4 class="font-bold text-slate-900 text-sm">Alamat Toko & Laboratorium</h4>
+                <h4 class="font-bold text-slate-900 text-sm">Alamat Toko &amp; Laboratorium</h4>
                 <p class="text-slate-600 mt-0.5 leading-relaxed">
                   Jl. Kapten Mulyadi No. 45, Kecamatan Banjarsari, Kota Surakarta, Jawa Tengah 57133, Indonesia.
                 </p>
@@ -169,30 +355,6 @@
                   <span>Buka di Google Maps</span>
                   <i data-lucide="external-link" class="w-3 h-3"></i>
                 </a>
-              </div>
-            </div>
-
-            <!-- WhatsApp Official Store -->
-            <div class="flex items-start gap-3.5">
-              <div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
-                <i data-lucide="phone" class="w-4 h-4"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-slate-900 text-sm">WhatsApp Direct Order & CS</h4>
-                <a href="https://wa.me/6282228634536" target="_blank" class="text-emerald-700 hover:underline font-mono font-bold mt-0.5 block">+62 822-2863-4536</a>
-                <p class="text-[11px] text-slate-400">Respon kilat untuk konsultasi ukuran, cek stok, dan konfirmasi pesanan.</p>
-              </div>
-            </div>
-
-            <!-- Instagram Official Store -->
-            <div class="flex items-start gap-3.5">
-              <div class="w-9 h-9 rounded-xl bg-pink-50 text-pink-600 flex items-center justify-center shrink-0">
-                <i data-lucide="instagram" class="w-4 h-4"></i>
-              </div>
-              <div>
-                <h4 class="font-bold text-slate-900 text-sm">Instagram Official Support & Order</h4>
-                <a href="https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==" target="_blank" class="text-btm-orange hover:underline font-mono font-bold mt-0.5 block">@caluci.store</a>
-                <p class="text-[11px] text-slate-400">Direct Message aktif untuk pemesanan & konsultasi produk.</p>
               </div>
             </div>
 
@@ -223,10 +385,12 @@
             </div>
           </div>
         </div>
+      </div>
 
-        <!-- Google Maps Embed Card -->
-        <div class="bg-white p-3 rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
-          <div class="h-64 rounded-2xl overflow-hidden relative">
+      <!-- Right: Google Maps Embed Card -->
+      <div class="lg:col-span-7">
+        <div class="bg-white p-3 rounded-3xl border border-slate-200 shadow-sm overflow-hidden h-full flex flex-col justify-between">
+          <div class="h-72 lg:h-full min-h-[260px] rounded-2xl overflow-hidden relative">
             <iframe 
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.1557345632973!2d110.8252!3d-7.5583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a166299317d71%3A0x64b8555e5b!2sBanjarsari%2C%20Surakarta%20City%2C%20Central%20Java!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" 
               width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
@@ -235,98 +399,9 @@
           </div>
           <div class="p-3 text-[11px] text-slate-500 text-center flex items-center justify-center gap-1.5">
             <i data-lucide="navigation" class="w-3.5 h-3.5 text-btm-orange"></i>
-            <span>Tersedia area parkir luas & fasilitas uji coba sepatu (treadmill test).</span>
+            <span>Tersedia area parkir luas &amp; fasilitas uji coba sepatu (treadmill test).</span>
           </div>
         </div>
-
-      </div>
-
-      <!-- ==================== RIGHT: INTERACTIVE CONTACT FORM ==================== -->
-      <div class="lg:col-span-7">
-        
-        <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-6">
-          
-          <div>
-            <span class="bg-orange-50 text-btm-orange text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Formulir Pesan</span>
-            <h2 class="font-display text-3xl text-btm-navy mt-2">KIRIM PESAN ATAU KONSULTASI</h2>
-            <p class="text-xs text-slate-500 mt-1">
-              Formulir ini telah terintegrasi langsung dengan Instagram resmi @caluci.store dan sistem tiket bantuan Born to Move tanpa gangguan script error.
-            </p>
-          </div>
-
-          <form id="contactForm" onsubmit="handleContactSubmit(event)" class="space-y-4 text-xs">
-            
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <!-- Nama Lengkap -->
-              <div>
-                <label for="contactName" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nama Lengkap *</label>
-                <input type="text" id="contactName" required placeholder="Cth: Bambang Santoso" 
-                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
-              </div>
-
-              <!-- Nomor WhatsApp -->
-              <div>
-                <label for="contactPhone" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nomor WhatsApp *</label>
-                <input type="tel" id="contactPhone" required placeholder="Cth: 081234567890" 
-                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
-              </div>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <!-- Email -->
-              <div>
-                <label for="contactEmail" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Alamat Email</label>
-                <input type="email" id="contactEmail" placeholder="Cth: bambang@gmail.com" 
-                       class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition">
-              </div>
-
-              <!-- Topik Pertanyaan -->
-              <div>
-                <label for="contactTopic" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Topik Pesan *</label>
-                <select id="contactTopic" required class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition bg-white">
-                  <option value="Konsultasi Ukuran Sepatu (Size Recommendation)">Konsultasi Ukuran Sepatu (Size Fit)</option>
-                  <option value="Cek Status Pengiriman Pesanan">Cek Status Pengiriman Pesanan</option>
-                  <option value="Klaim Garansi & Tukar Ukuran 7 Hari">Klaim Garansi & Tukar Ukuran 7 Hari</option>
-                  <option value="Pendaftaran Komunitas BTM Running Club">Pendaftaran BTM Running Club</option>
-                  <option value="Kemitraan Reseller & Kerjasama Event">Kemitraan & Sponsor Event</option>
-                  <option value="Lainnya">Pertanyaan Lainnya</option>
-                </select>
-              </div>
-            </div>
-
-            <!-- Isi Pesan -->
-            <div>
-              <label for="contactMessage" class="block font-bold text-slate-700 uppercase tracking-wider mb-1.5">Isi Pesan / Pertanyaan *</label>
-              <textarea id="contactMessage" required rows="5" placeholder="Tuliskan pertanyaan Anda secara detail (misal: panjang kaki 26.5 cm cocok ukuran berapa untuk seri SwiftFlow?)"
-                        class="w-full p-3 rounded-xl border border-slate-200 focus:outline-none focus:border-btm-orange transition"></textarea>
-            </div>
-
-            <!-- Dua Pilihan Pengiriman -->
-            <div class="pt-4 border-t border-slate-100 space-y-3">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                
-                <!-- Opsi 1: Kirim Langsung ke WhatsApp -->
-                <button type="button" onclick="sendViaWhatsApp()" class="w-full py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition shadow flex items-center justify-center gap-2">
-                  <i data-lucide="message-circle" class="w-4 h-4"></i>
-                  <span>Kirim via WhatsApp (0822-2863-4536)</span>
-                </button>
-
-                <!-- Opsi 2: Kirim Form Web Mandiri -->
-                <button type="submit" class="w-full py-3.5 bg-btm-navy hover:bg-slate-800 text-white font-bold rounded-xl transition shadow flex items-center justify-center gap-2">
-                  <i data-lucide="send" class="w-4 h-4 text-btm-teal"></i>
-                  <span>Kirim Tiket Bantuan Web</span>
-                </button>
-
-              </div>
-              <p class="text-[11px] text-slate-400 text-center">
-                Pilih opsi <strong>WhatsApp (0822-2863-4536)</strong> untuk respon instan, atau <strong>Tiket Bantuan Web</strong> untuk respon via email / pesan tersimpan.
-              </p>
-            </div>
-
-          </form>
-
-        </div>
-
       </div>
 
     </div>
@@ -398,6 +473,7 @@
       
       <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 text-xs text-left space-y-1.5 font-mono">
         <div>Nomor Tiket: <strong class="text-btm-orange" id="modalTicketId">#TKT-BTM-1001</strong></div>
+        <div>Divisi: <strong class="text-btm-navy" id="modalTicketDivision">Kontak Produk</strong></div>
         <div>Nama: <span id="modalTicketName">Bambang Santoso</span></div>
         <div>Topik: <span id="modalTicketTopic">Konsultasi Ukuran</span></div>
       </div>
@@ -566,54 +642,86 @@
   <script src="js/cart.js"></script>
   <script>
     lucide.createIcons();
-    function openSizeChartModal() { document.getElementById('sizeChartModal').classList.remove('hidden'); }
-    function closeSizeChartModal() { document.getElementById('sizeChartModal').classList.add('hidden'); }
 
-    const BTM_WHATSAPP_NUMBER = "6282228634536";
-    const BTM_WHATSAPP_URL = "https://wa.me/6282228634536";
-    const BTM_INSTAGRAM_DM_URL = "https://ig.me/m/caluci.store";
-    const BTM_INSTAGRAM_PROFILE_URL = "https://www.instagram.com/caluci.store?evlk=MWZ4MjRxaXlyMWV5eA==";
-    const BTM_INSTAGRAM_URL = BTM_INSTAGRAM_DM_URL;
+    const BTM_PRODUCT_WA_NUMBER = BTM_WHATSAPP_NUMBER;
+    const BTM_SERVICE_WA_NUMBER = BTM_WHATSAPP_NUMBER;
 
-    // Kirim pesan via WhatsApp resmi
-    function sendViaWhatsApp() {
-      const name = document.getElementById('contactName').value.trim();
-      const phone = document.getElementById('contactPhone').value.trim();
-      const topic = document.getElementById('contactTopic').value;
-      const message = document.getElementById('contactMessage').value.trim();
+    const CONTACT_DIVISIONS = {
+      produk: {
+        label: 'Kontak Produk (Sales & Konsultasi)',
+        waNumber: BTM_PRODUCT_WA_NUMBER,
+        formId: 'productContactForm',
+        nameId: 'prodContactName',
+        phoneId: 'prodContactPhone',
+        topicId: 'prodContactTopic',
+        extraId: 'prodContactItem',
+        extraLabel: 'Seri Sepatu',
+        messageId: 'prodContactMessage',
+        ticketPrefix: 'PRD'
+      },
+      service: {
+        label: 'Kontak Service (Garansi & CS)',
+        waNumber: BTM_SERVICE_WA_NUMBER,
+        formId: 'serviceContactForm',
+        nameId: 'srvContactName',
+        phoneId: 'srvContactPhone',
+        topicId: 'srvContactTopic',
+        extraId: 'srvContactOrderId',
+        extraLabel: 'No. Invoice',
+        messageId: 'srvContactMessage',
+        ticketPrefix: 'SRV'
+      }
+    };
+
+    function sendDivisionViaWhatsApp(divisionKey) {
+      const cfg = CONTACT_DIVISIONS[divisionKey];
+      if (!cfg) return;
+
+      const name = document.getElementById(cfg.nameId).value.trim();
+      const phone = document.getElementById(cfg.phoneId).value.trim();
+      const topic = document.getElementById(cfg.topicId).value;
+      const extra = document.getElementById(cfg.extraId).value.trim();
+      const message = document.getElementById(cfg.messageId).value.trim();
 
       if (!name || !phone || !message) {
-        alert("Mohon lengkapi Nama, Nomor HP/WhatsApp, dan Isi Pesan terlebih dahulu.");
+        alert("Mohon lengkapi Nama, Nomor HP/WhatsApp, dan Detail Pesan terlebih dahulu.");
         return;
       }
 
-      const text = `Halo Admin Born to Move,\n\nNama: ${name}\nKontak: ${phone}\nTopik: ${topic}\nPesan: ${message}\n\nMohon bantuannya, terima kasih!`;
-      
+      const extraLine = extra ? `${cfg.extraLabel}: ${extra}\n` : '';
+      const text = `Halo Tim ${cfg.label} Born to Move,\n\nNama: ${name}\nKontak: ${phone}\nTopik: ${topic}\n${extraLine}Pesan: ${message}\n\nMohon bantuannya, terima kasih!`;
+
       try {
         navigator.clipboard.writeText(text);
       } catch (err) {}
 
-      const waUrl = `https://api.whatsapp.com/send?phone=${BTM_WHATSAPP_NUMBER}&text=${encodeURIComponent(text)}`;
+      const waUrl = `https://api.whatsapp.com/send?phone=${cfg.waNumber}&text=${encodeURIComponent(text)}`;
       window.open(waUrl, '_blank');
     }
 
-    function sendViaInstagram() {
-      sendViaWhatsApp();
+    function sendProductViaWhatsApp() {
+      sendDivisionViaWhatsApp('produk');
     }
 
-    // Kirim form di web dengan tiket bantuan
-    function handleContactSubmit(e) {
+    function sendServiceViaWhatsApp() {
+      sendDivisionViaWhatsApp('service');
+    }
+
+    // Kirim form di web dengan tiket bantuan per divisi (produk / service)
+    function handleContactSubmit(e, divisionKey = 'produk') {
       e.preventDefault();
-      const name = document.getElementById('contactName').value.trim();
-      const topic = document.getElementById('contactTopic').value;
-      const ticketId = `#TKT-BTM-${Math.floor(1000 + Math.random() * 9000)}`;
+      const cfg = CONTACT_DIVISIONS[divisionKey] || CONTACT_DIVISIONS.produk;
+      const name = document.getElementById(cfg.nameId).value.trim();
+      const topic = document.getElementById(cfg.topicId).value;
+      const ticketId = `#TKT-${cfg.ticketPrefix}-${Math.floor(1000 + Math.random() * 9000)}`;
 
       document.getElementById('modalTicketId').textContent = ticketId;
+      document.getElementById('modalTicketDivision').textContent = cfg.label;
       document.getElementById('modalTicketName').textContent = name;
       document.getElementById('modalTicketTopic').textContent = topic;
-      
+
       document.getElementById('ticketModal').classList.remove('hidden');
-      document.getElementById('contactForm').reset();
+      document.getElementById(cfg.formId).reset();
     }
 
     function closeTicketModal() {
